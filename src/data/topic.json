@@ -1,0 +1,66 @@
+{
+  "geometry_processing": {
+    "name": "Geometry Processing",
+    "description": "几何处理：分析、变换和处理已有三维几何。边界：以观测恢复形状归3D Reconstruction；生成新形状归3D Generation"
+  },
+  "3d_reconstruction": {
+    "name": "3D Reconstruction",
+    "description": "三维重建：从图像、深度或扫描观测恢复及对齐几何。边界：自主扫描若主要贡献为机器人决策归Robotics；场景语义分析归3D Scene Understanding"
+  },
+  "3d_generation": {
+    "name": "3D Generation",
+    "description": "三维生成：生成新的三维形状、结构或表示。边界：从实际观测恢复目标归3D Reconstruction"
+  },
+  "neural_rendering": {
+    "name": "Neural Rendering",
+    "description": "神经渲染：学习场景外观表示并合成视图。边界：材质纹理本身的生成和迁移归Texture & Material"
+  },
+  "texture_material": {
+    "name": "Texture & Material",
+    "description": "纹理与材质：纹理或材质的合成、分析及迁移。边界：整体图像风格或内容编辑归Image Generation & Editing"
+  },
+  "image_generation_editing": {
+    "name": "Image Generation & Editing",
+    "description": "图像生成与编辑：生成或编辑图像、草图、图标等视觉内容。边界：三维形状生成归3D Generation；纹理合成归Texture & Material"
+  },
+  "3d_scene_understanding": {
+    "name": "3D Scene Understanding",
+    "description": "三维场景理解：识别三维对象、场景语义、结构和功能。边界：几何恢复归3D Reconstruction；以语言问答推理为主归Large Language Models"
+  },
+  "crowd_analysis": {
+    "name": "Crowd Analysis",
+    "description": "人群分析：从观测估计人群数量、位置及轨迹。边界：生成人群行为归Human Motion & Crowd Simulation"
+  },
+  "visual_recognition": {
+    "name": "Visual Recognition",
+    "description": "视觉识别：图像目标的识别、检测与分割。边界：人群任务归Crowd Analysis；三维任务归3D Scene Understanding；通用鲁棒学习归Robust Learning & Domain Adaptation"
+  },
+  "large_language_models": {
+    "name": "Large Language Models",
+    "description": "大语言模型：语言模型的表示、推理、记忆和语言任务。边界：仅使用文本作为生成条件，不足以归入本topic"
+  },
+  "robotics": {
+    "name": "Robotics",
+    "description": "机器人：机器人自主感知、运动决策及物体操纵。边界：以静态重建质量为主归3D Reconstruction；动作内容生成归Human Motion & Crowd Simulation"
+  },
+  "human_motion_crowd_simulation": {
+    "name": "Human Motion & Crowd Simulation",
+    "description": "人体运动与人群仿真：生成或模拟人体动作、人-物交互及群体行为。边界：观测人群定位跟踪归Crowd Analysis；机器人控制归Robotics"
+  },
+  "information_visualization": {
+    "name": "Information Visualization",
+    "description": "信息可视化：数据的视觉编码、表达与感知评估。边界：结构化平面布局生成归Layout Generation"
+  },
+  "layout_generation": {
+    "name": "Layout Generation",
+    "description": "布局生成：结构化二维布局的生成与组合。边界：由扫描观测恢复平面图归3D Reconstruction"
+  },
+  "robust_learning_domain_adaptation": {
+    "name": "Robust Learning & Domain Adaptation",
+    "description": "鲁棒学习与领域适应：以学习算法的可靠性和跨分布泛化为主要问题。边界：仅采用鲁棒学习技术处理某应用时，按核心应用选topic"
+  },
+  "representation_learning": {
+    "name": "Representation Learning",
+    "description": "表征学习：以通用表征机制本身为主要研究问题。边界：具体语言表征任务优先Large Language Models；具体三维表示生成优先3D Generation"
+  }
+}

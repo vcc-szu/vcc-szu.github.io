@@ -1,0 +1,136 @@
+.site-footer p{margin:0}.site-footer img{vertical-align:middle}.site-footer{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.site-footer .footer1 {
+  display: none;
+}
+.site-footer .footer {
+  display: block;
+  background: #414042;
+  overflow: hidden;
+  padding: 43px 0;
+  text-align: center;
+}
+.site-footer .foot_ct {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer .foot_link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer .foot_link p.text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 18px;
+  color: #fff;
+  text-align: LEFT;
+}
+.site-footer .foot_link p.shu {
+  width: 1px;
+  height: 23px;
+  line-height: 23px;
+  color: #666666;
+  margin: 0 22px;
+}
+
+.site-footer .copyright {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 54px;
+}
+.site-footer .copyright span {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 18px;
+  margin: 0 20px;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+.site-footer .copyright .copyright-img {
+  width: 52px;
+  height: 52px;
+}
+
+@media only screen and (max-width:1000px){
+  .site-footer .footer {
+    display: none;
+  }
+  .site-footer .footer1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 216px;
+    background: #930040;
+    box-sizing: border-box;
+    padding: 19px 35px 35px;
+    margin-top: 60px;
+  }
+  .site-footer .foot_ct {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .site-footer .foot-img {
+    position: absolute;
+    left: 0;
+    top: -70px;
+    z-index: 9;
+  }
+  .site-footer .foot-img img {
+    width: 150px;
+    height: 170px;
+  }
+  .site-footer .foot_link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .site-footer .foot_link p.title {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 21px;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .site-footer .foot_link p.text {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 19px;
+    color: #fff;
+  }
+
+  .site-footer .copyright {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 26px;
+  }
+  .site-footer .copyright span {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 15px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    display: inline-block;
+    margin: 0;
+  }
+  .site-footer .copyright .copyright-img {
+    width: 33px;
+    height: 34px;
+    opacity: 0.7;
+  }
+
+}/* Restore the Bootstrap baseline used by vcc.tech inside the copied footer. */
+.site-footer{font-size:14px;line-height:1.42857143;font-weight:400;color:#333;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+.site-footer .row{margin:0}
+.site-footer p{padding:0}
+.site-footer a{color:#337ab7;text-decoration:none;background-color:transparent}
+.site-footer img{border:0;max-width:100%;image-rendering:-webkit-optimize-contrast;backface-visibility:hidden}
+.site-footer .copyright-imgs{display:inline;line-height:20px;flex-shrink:0}
+/* Keep the content-to-footer gap consistent, including the mobile footer. */
+@media(max-width:1000px){.site-footer .footer1{margin-top:0}.site-footer .foot-img{top:0}.site-footer .foot-img img{width:100px;height:auto;max-height:112px;object-fit:contain}}

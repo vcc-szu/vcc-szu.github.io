@@ -1,0 +1,4231 @@
+{
+  "papers": [
+    {
+      "id": "dc185460-2389-591d-840c-c2392fd44d80",
+      "title": "Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation",
+      "authors": [
+        "Dongsheng Wang",
+        "Dawei Su",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ICML 2026",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "3d_question_answering"
+      ],
+      "teaser": "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2606.03100",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/alivecat05/KeyVT",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/KeyVT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-0.jpg",
+        "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-1.jpg",
+        "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-2.jpg"
+      ]
+    },
+    {
+      "id": "b5a92688-2316-5dbb-8b56-2a6def60c3ba",
+      "title": "Tail Cues, Principal Corrections: Plug-and-Play Rectification for Open-Set Test-Time Adaptation",
+      "authors": [
+        "Yingkai Yang",
+        "Chaoqi Chen",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS 2026",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "test_time_adaptation"
+      ],
+      "teaser": "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-0.jpg",
+      "links": [
+        {
+          "link": "http://arxiv.org/abs/2610.36870",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "http://github.com/ekyle0522/TALOR",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/Talor",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-0.jpg",
+        "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-1.jpg",
+        "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-2.jpg"
+      ]
+    },
+    {
+      "id": "acc4f485-e9a5-52ae-83ce-6811ec8a4354",
+      "title": "SynMVCrowd: A Large Synthetic Benchmark for Multi-View Crowd Counting and Localization",
+      "authors": [
+        "Qi Zhang",
+        "Daijie Chen",
+        "Yunfei Gong",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "IJCV 2026",
+      "topic": "crowd_analysis",
+      "tags": [
+        "crowd_counting",
+        "crowd_localization",
+        "benchmark",
+        "dataset"
+      ],
+      "teaser": "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-0.jpg",
+      "links": [
+        {
+          "link": "http://arxiv.org/abs/2603.23956",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zqyq/SynMVCrowd",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/SynMVCrowd",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-0.jpg",
+        "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-1.jpg",
+        "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-2.jpg"
+      ]
+    },
+    {
+      "id": "7272e466-4577-5368-95a2-dfa516fc4465",
+      "title": "StrokeFusion: Vector Sketch Generation via Joint Stroke-UDF Encoding and Latent Sequence Diffusion",
+      "authors": [
+        "Jin Zhou",
+        "Yi Zhou",
+        "Hongliang Yang",
+        "Pengfei Xu",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "AAAI 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "sketch_generation",
+        "diffusion_models"
+      ],
+      "teaser": "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2503.23752",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/doudin404/StrokeFusion",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/StrokeFusion",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-0.jpg",
+        "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-1.jpg",
+        "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-2.jpg"
+      ]
+    },
+    {
+      "id": "386567e3-d0cf-5b8e-9a09-cc8cea24b2eb",
+      "title": "SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space",
+      "authors": [
+        "Jin Zhou",
+        "Hongliang Yang",
+        "Pengfei Xu",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM SIGGRAPH Asia 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "sketch_generation",
+        "zero_shot_learning"
+      ],
+      "teaser": "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-0.jpg",
+      "links": [
+        {
+          "link": "https://dl.acm.org/doi/10.1145/3829340.3842307",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2608.21659",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/doudin404/SketchFlow",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://doudin404.github.io/SketchFlow/",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://github.com/doudin404/SketchFlow/releases/tag/v1.0.0",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/SketchFlow",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-0.jpg",
+        "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-1.jpg",
+        "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-2.jpg"
+      ]
+    },
+    {
+      "id": "8a75028d-c8e3-56ae-9216-efa365fc10e5",
+      "title": "SemPA: Improving Sentence Embeddings of Large Language Models through Semantic Preference Alignment",
+      "authors": [
+        "Ziyang Chen",
+        "Zhenxuan Huang",
+        "Yile Wang",
+        "Weiqin Wang",
+        "Lu Yin",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACL 2026 Findings",
+      "topic": "large_language_models",
+      "tags": [
+        "text_embedding"
+      ],
+      "teaser": "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.18653/v1/2026.findings-acl.1858",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2601.05075",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "http://github.com/szu-tera/SemPA",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/SemPA",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-0.jpg",
+        "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-1.jpg",
+        "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-2.jpg"
+      ]
+    },
+    {
+      "id": "b0714a8a-b3de-5532-8406-776e2bf9daa2",
+      "title": "Segmenting Geometric Textures of 3D Meshes",
+      "authors": [
+        "Weidan Xiong",
+        "Kaijie Qu",
+        "Shihao Feng",
+        "Shunqi Fan",
+        "Rongyu Xiong",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "PG 2026 Best Conference Paper Honorable Mention",
+      "topic": "geometry_processing",
+      "tags": [
+        "texture_analysis"
+      ],
+      "teaser": "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2611.08897",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/ALingll/GTSeg",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/GeoTex",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-0.jpg",
+        "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-1.jpg",
+        "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-2.jpg"
+      ]
+    },
+    {
+      "id": "6f77d436-dfad-57fe-8b34-8b326ab3f965",
+      "title": "PointLLM-R: Enhancing 3D Point Cloud Reasoning via Chain-of-Thought",
+      "authors": [
+        "Chaoqi Chen",
+        "Qile Xu",
+        "Wenjun Zhou",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM SIGGRAPH 2026",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "3d_question_answering",
+        "llm_reasoning"
+      ],
+      "teaser": "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2605.22013",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Xqle/PointLLM-R",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/PointLLM-R",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-0.jpg",
+        "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-1.jpg",
+        "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-2.jpg"
+      ]
+    },
+    {
+      "id": "3b90b08b-fc7c-55be-8f8a-79a7ef56e93d",
+      "title": "OBBSeg: Irregular Lesion Segmentation under Oriented Bounding Box Annotations",
+      "authors": [
+        "Jun Wei",
+        "Xinchang Liu",
+        "Yu Liu",
+        "Chuhua Yang",
+        "Shuhui Wang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ECCV 2026",
+      "topic": "visual_recognition",
+      "tags": [
+        "medical_image_segmentation"
+      ],
+      "teaser": "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2607.06007",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/StarLxc3/OBBSeg",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/OBBSeg",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-0.jpg",
+        "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-1.jpg",
+        "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-2.jpg"
+      ]
+    },
+    {
+      "id": "5998f235-a272-5aed-8004-e48af5ae5e95",
+      "title": "NILE: Nested Interleaving of Low-Dimensional Elements",
+      "authors": [
+        "Abdalla G. M. Ahmed",
+        "Matt Pharr",
+        "Victor Ostromoukhov",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM TOG & SIGGRAPH 2026",
+      "topic": "geometry_processing",
+      "tags": [
+        "point_sampling"
+      ],
+      "teaser": "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-0.jpg",
+      "links": [
+        {
+          "link": "https://research.nvidia.com/labs/rtr/publication/ahmed2026nile/nile.pdf",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://github.com/abdallagafar/nile",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/NILE",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-0.jpg",
+        "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-1.jpg",
+        "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-2.jpg"
+      ]
+    },
+    {
+      "id": "91b0fc36-fd12-5f89-9991-c6da24ed649b",
+      "title": "Multi-view Optimal Transport for Multi-view Crowd Localization and Tracking",
+      "authors": [
+        "Kaiyi Zhang",
+        "Qi Zhang",
+        "Jixuan Chen",
+        "Antoni B. Chan",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "IJCV 2026",
+      "topic": "crowd_analysis",
+      "tags": [
+        "crowd_localization",
+        "crowd_tracking",
+        "optimal_transport"
+      ],
+      "teaser": "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-0.jpg",
+      "links": [
+        {
+          "link": "https://link.springer.com/article/10.1007/s11263-026-03093-7",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zqyq/MVOT-Track",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/MVOT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-0.jpg",
+        "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-1.jpg",
+        "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-2.jpg"
+      ]
+    },
+    {
+      "id": "ad27689c-2763-55ba-864c-d5c2510cab47",
+      "title": "Multi-view Crowd Tracking Transformer with View-Ground Interactions Under Large Real-World Scenes",
+      "authors": [
+        "Qi Zhang",
+        "Jixuan Chen",
+        "Kaiyi Zhang",
+        "Xinquan Yu",
+        "Antoni B. Chan",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "topic": "crowd_analysis",
+      "tags": [
+        "crowd_tracking",
+        "transformers"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/zqyq/MVTrackTrans",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/MVTracking",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5",
+      "title": "Improving Sparse Autoencoder with Dynamic Attention",
+      "authors": [
+        "Dongsheng Wang",
+        "Jinsen Zhang",
+        "Dawei Su",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "topic": "representation_learning",
+      "tags": [
+        "sparse_autoencoding"
+      ],
+      "teaser": "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2604.14925",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/qyj-bkjx/Sparsemax-SAE",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/SAEs",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-0.jpg",
+        "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-1.jpg",
+        "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-2.jpg"
+      ]
+    },
+    {
+      "id": "01c49737-2fae-5831-91bb-e9e972a100a8",
+      "title": "Iconix: Controlling Semantics and Style in Progressive Icon Grids Generation",
+      "authors": [
+        "Zhida Sun",
+        "Xiaodong Wang",
+        "Zhenyao Zhang",
+        "Min Lu",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM CHI 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "icon_generation"
+      ],
+      "teaser": "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-0.jpg",
+      "links": [
+        {
+          "link": "https://www.arxiv.org/abs/2602.00738",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Young-Allen/Iconix",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/Iconix",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-0.jpg",
+        "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-1.jpg",
+        "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-2.jpg"
+      ]
+    },
+    {
+      "id": "f5c0f442-6922-5896-8b4d-8145a8c66732",
+      "title": "EnvSocial-Diff: A Diffusion-Based Crowd Simulation Model with Environmental Conditioning and Individual-Group Interaction",
+      "authors": [
+        "Bingxue Zhao",
+        "Qi Zhang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "topic": "human_motion_crowd_simulation",
+      "tags": [
+        "crowd_simulation",
+        "diffusion_models"
+      ],
+      "teaser": "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-0.jpg",
+      "links": [
+        {
+          "link": "http://arxiv.org/abs/2603.23874",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zqyq/EnvSocial-Diff",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/CrowdSim",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-0.jpg",
+        "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-1.jpg",
+        "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-2.jpg"
+      ]
+    },
+    {
+      "id": "f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0",
+      "title": "EmoStyle: Emotion-Driven Image Stylization",
+      "authors": [
+        "Jingyuan Yang",
+        "Zihuan Bai",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_stylization",
+        "visual_emotion_generation"
+      ],
+      "teaser": "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2512.05478",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/JingyuanYY/EmoStyle",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/EmoStyle",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-0.jpg",
+        "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-1.jpg",
+        "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-2.jpg"
+      ]
+    },
+    {
+      "id": "573ba555-2de7-59f3-b790-64f1a2f208a3",
+      "title": "EmoStory: Emotion-Aware Story Generation",
+      "authors": [
+        "Jingyuan Yang",
+        "Rucong Chen",
+        "Weibin Luo",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ICME 2026 (Oral)",
+      "topic": "large_language_models",
+      "tags": [],
+      "teaser": "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-0.jpg",
+      "links": [
+        {
+          "link": "http://arxiv.org/abs/2603.10349",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/JingyuanYY/EmoStory",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/Emo-Story",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-0.jpg",
+        "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-1.jpg",
+        "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-2.jpg"
+      ]
+    },
+    {
+      "id": "13b6e077-c703-5c95-a9d9-b2fa56a4697f",
+      "title": "EmoCtrl: Controllable Emotional Image Content Generation",
+      "authors": [
+        "Jingyuan Yang",
+        "Weibin Luo",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM MM 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_generation",
+        "visual_emotion_generation"
+      ],
+      "teaser": "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3767308.3835112",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2512.22437",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/JingyuanYY/EmoCtrl",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/EmoCtrl",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-0.jpg",
+        "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-1.jpg",
+        "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-2.jpg"
+      ]
+    },
+    {
+      "id": "763be4bd-9b42-5252-82c5-a892f8fe4db7",
+      "title": "DySem: Uncovering Dynamic Semantic Components of Large Language Models for Calculating Semantic Textual Similarity",
+      "authors": [
+        "Kaijie Zheng",
+        "Weiqin Wang",
+        "Yile Wang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "EMNLP 2026 Main Conference",
+      "topic": "large_language_models",
+      "tags": [
+        "semantic_textual_similarity"
+      ],
+      "teaser": "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.18653/2026.emnlp-main.2596",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2605.29751",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/szu-tera/DySem",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/DySem",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-0.jpg",
+        "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-1.jpg",
+        "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-2.jpg"
+      ]
+    },
+    {
+      "id": "4fca0a0e-00d8-542d-bc2f-f87a64bcd669",
+      "title": "Cycle-Consistent Tuning for Layered Image Decomposition",
+      "authors": [
+        "Zheng Gu",
+        "Min Lu",
+        "Zhida Sun",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_decomposition"
+      ],
+      "teaser": "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2602.20989",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/edward3862/ImgDecom",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/ImgDecom",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-0.jpg",
+        "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-1.jpg",
+        "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-2.jpg"
+      ]
+    },
+    {
+      "id": "5aa43752-b7ce-5ed8-9f11-eae784c4e4db",
+      "title": "CRAB: Cuboid-based Representation for As-built BIM from Point Clouds",
+      "authors": [
+        "Haoran Xiong",
+        "Jing Wang",
+        "Shanshan Pan",
+        "Zihao Yan",
+        "Minglun Gong",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM SIGGRAPH Asia 2026",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "building_reconstruction",
+        "shape_abstraction"
+      ],
+      "teaser": "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2610.29257",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/pdf/2610.29257",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://huggingface.co/datasets/congyuxiaoyoudao/CrabSet",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "https://huggingface.co/spaces/congyuxiaoyoudao/CRAB",
+          "tip": "论文相关资源链接3"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/CRAB",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-0.jpg",
+        "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-1.jpg",
+        "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-2.jpg"
+      ]
+    },
+    {
+      "id": "a6ea338b-0d09-5052-b6f5-10b54c3bd5ae",
+      "title": "CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels",
+      "authors": [
+        "Mengke Li",
+        "Haiquan Ling",
+        "Lihao Chen",
+        "Yang Lu",
+        "Yiqun Zhang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ICML 2026",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "long_tailed_recognition",
+        "learning_with_noisy_labels"
+      ],
+      "teaser": "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2605.23254",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/qwq123-study/CARE",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/CARE",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-0.jpg",
+        "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-1.jpg",
+        "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-2.jpg"
+      ]
+    },
+    {
+      "id": "ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73",
+      "title": "Beyond Majority Voting: Towards Fine-Grained and More Reliable Reward Signal for Test-Time Reinforcement Learning",
+      "authors": [
+        "Weiqin Wang",
+        "Yile Wang",
+        "Kehao Chen",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACL 2026 Main Conference",
+      "topic": "large_language_models",
+      "tags": [
+        "llm_reasoning",
+        "reinforcement_learning"
+      ],
+      "teaser": "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.18653/v1/2026.acl-long.1727",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2512.15146",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/szu-tera/SCOPE",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/SCOPE",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-0.jpg",
+        "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-1.jpg",
+        "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-2.jpg"
+      ]
+    },
+    {
+      "id": "c3412a32-4bd2-503f-aa76-a3b0f4f0becd",
+      "title": "Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation",
+      "authors": [
+        "Yingkai Yang",
+        "Chaoqi Chen",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "continual_test_time_adaptation"
+      ],
+      "teaser": "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2604.21772",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/ekyle0522/DOCO",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/OpenSet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-0.jpg",
+        "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-1.jpg",
+        "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-2.jpg"
+      ]
+    },
+    {
+      "id": "ab725327-b57b-5d42-b5e1-6abedd89b13a",
+      "title": "Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting",
+      "authors": [
+        "Yixin Yang",
+        "BojianWu",
+        "Yang Zhou",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "topic": "neural_rendering",
+      "tags": [
+        "radiance_field_modeling",
+        "gaussian_splatting"
+      ],
+      "teaser": "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2602.19916",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/XiaoXinyyx/AuGS_Code",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/AuGS",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-0.jpg",
+        "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-1.jpg",
+        "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-2.jpg"
+      ]
+    },
+    {
+      "id": "c8a12d50-d4ab-5b79-9102-7b72c6114fd2",
+      "title": "Assessment of Generative Named Entity Recognition in the Era of Large Language Models",
+      "authors": [
+        "Qi Zhan",
+        "Yile Wang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "EMNLP 2026 Findings",
+      "topic": "large_language_models",
+      "tags": [
+        "named_entity_recognition",
+        "empirical_study"
+      ],
+      "teaser": "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2601.17898",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/szutera/LLMs4NER",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://github.com/szu-tera/LLMs4NER",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/GNER",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-0.jpg",
+        "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-1.jpg",
+        "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-2.jpg"
+      ]
+    },
+    {
+      "id": "a806a25a-4054-5a6a-986c-45b255619bcc",
+      "title": "AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models",
+      "authors": [
+        "Zhanyu Shen",
+        "Sijie Cheng",
+        "Zhicheng Guo",
+        "Weiqin Wang",
+        "Yile Wang",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACL 2026 Findings",
+      "topic": "large_language_models",
+      "tags": [
+        "llm_memory"
+      ],
+      "teaser": "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2604.17377",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/szu-tera/AnchorMem",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/AnchorMem",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-0.jpg",
+        "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-1.jpg",
+        "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-2.jpg"
+      ]
+    },
+    {
+      "id": "397c061d-da9d-5511-8593-b30434f6169e",
+      "title": "Abstraction in Style: Image Style Transfer Beyond Texture and Color",
+      "authors": [
+        "Min Lu",
+        "Yuanfeng He",
+        "Anthony Chen",
+        "Jianhuang He",
+        "Pu Wang",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM SIGGRAPH 2026",
+      "topic": "image_generation_editing",
+      "tags": [
+        "style_transfer"
+      ],
+      "teaser": "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2603.29924",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/SZUVIZ/Abstraction-in-Style",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2026/AiS",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-0.jpg",
+        "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-1.jpg",
+        "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-2.jpg"
+      ]
+    },
+    {
+      "id": "ac09f1c4-f620-5b78-800a-37e4bb941b25",
+      "title": "View Transformation Robustness for Multi-View 3D Object Reconstruction with Reconstruction Error-Guided View Selection",
+      "authors": [
+        "Qi Zhang",
+        "Zhouhang Luo",
+        "Tao Yu",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "AAAI 2025",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "surface_reconstruction",
+        "multi_view_learning"
+      ],
+      "teaser": "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2412.11428",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "http://github.com/zqyq/VTR",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/VTR",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-0.jpg",
+        "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-1.jpg",
+        "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-2.jpg"
+      ]
+    },
+    {
+      "id": "ed5100b9-6dd5-5dbd-8598-dc0382356eb7",
+      "title": "StructLayoutFormer: Conditional Structured Layout Generation via Structure Serialization and Disentanglement",
+      "authors": [
+        "Xin Hu",
+        "Pengfei Xu",
+        "Jin Zhou",
+        "Hongbo Fu",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "IEEE TVCG 2025",
+      "topic": "layout_generation",
+      "tags": [
+        "structured_layout_generation",
+        "representation_disentanglement"
+      ],
+      "teaser": "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-0.jpg",
+      "links": [
+        {
+          "link": "https://pengfeixu.com/assets/files/StructLayoutFormer.pdf",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://github.com/Teagrus/StructLayoutFormer",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/StructLayoutFormer",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-0.jpg",
+        "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-1.jpg",
+        "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-2.jpg"
+      ]
+    },
+    {
+      "id": "e783110d-ce82-5fa0-a1df-2c50046e181e",
+      "title": "Ranked Voting Based Self-Consistency of Large Language Models",
+      "authors": [
+        "WeiqinWang",
+        "Yile Wang",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025 Findings",
+      "topic": "large_language_models",
+      "tags": [
+        "llm_reasoning"
+      ],
+      "teaser": "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2505.10772",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/szu-tera/RankedVotingSC",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/RankedVotingSC",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-0.jpg",
+        "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-1.jpg",
+        "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-2.jpg"
+      ]
+    },
+    {
+      "id": "5ff88166-29f5-54ba-9947-46cb838623f8",
+      "title": "Out-of-Distribution Detection with Prototypical Outlier Proxy",
+      "authors": [
+        "Mingrong Gong",
+        "Chaoqi Chen",
+        "Qingqiang Sun",
+        "Yue Wang",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "AAAI 2025",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "out_of_distribution_detection"
+      ],
+      "teaser": "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1609/aaai.v39i16.33850",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2412.16884",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "http://github.com/GMR523/POP",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/POP",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-0.jpg",
+        "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-1.jpg",
+        "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-2.jpg"
+      ]
+    },
+    {
+      "id": "fc0a4d1b-6718-5e17-b5db-f287fc0413ed",
+      "title": "LDIR: Low-Dimensional Dense and Interpretable Text Embeddings with Relative Representations",
+      "authors": [
+        "Yile Wang",
+        "Zhanyu Shen",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025 Findings",
+      "topic": "large_language_models",
+      "tags": [
+        "text_embedding",
+        "representation_compression"
+      ],
+      "teaser": "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2505.10354",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/szu-tera/LDIR",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/LDIR",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-0.jpg",
+        "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-1.jpg",
+        "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-2.jpg"
+      ]
+    },
+    {
+      "id": "982fbc06-a545-5e6f-8dff-32ff978242de",
+      "title": "HoLa: B-Rep Generation Using a Holistic Latent Representation",
+      "authors": [
+        "Yilin Liu",
+        "Duoteng Xu",
+        "Xingyao Yu",
+        "Xiang Xu",
+        "Daniel Cohen-Or",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "ACM TOG & SIGGRAPH 2025",
+      "topic": "3d_generation",
+      "tags": [
+        "b_rep_generation"
+      ],
+      "teaser": "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2504.14257",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/yilinliu77/HoLa-Brep",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://mp.weixin.qq.com/s/eiwO_14e9EWWyjnfAN7zTg",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/HolaBRep",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-0.jpg",
+        "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-1.jpg",
+        "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-2.jpg"
+      ]
+    },
+    {
+      "id": "6f5d9a4e-9d74-5495-9011-bb26b4bb7426",
+      "title": "EmoEdit: Evoking Emotions through Image Manipulation",
+      "authors": [
+        "Jingyuan Yang",
+        "Jiawei Feng",
+        "Weibin Luo",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "CVPR 2025",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_editing",
+        "visual_emotion_generation"
+      ],
+      "teaser": "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2405.12661",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/JingyuanYY/EmoEdit",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://mp.weixin.qq.com/s/EQGA5NXOzArFRYQ63IQ1kA",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/EmoEdit",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-0.jpg",
+        "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-1.jpg",
+        "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-2.jpg"
+      ]
+    },
+    {
+      "id": "57782b18-7005-5ac6-810c-5a74b3a9d0ae",
+      "title": "Creative Blends of Visual Concepts",
+      "authors": [
+        "Zhida Sun",
+        "Zhenyao Zhang",
+        "Yue Zhang",
+        "Min Lu",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "ACM CHI 2025",
+      "topic": "image_generation_editing",
+      "tags": [
+        "visual_concept_blending"
+      ],
+      "teaser": "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3706598.3713683",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2502.16062",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/ZhenyaoZhang/Creative-Blends-of-Visual-Concepts",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/CreativeBlends",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-0.jpg",
+        "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-1.jpg",
+        "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-2.jpg"
+      ]
+    },
+    {
+      "id": "31b9f1ea-0876-556b-84fa-6c577ecd2873",
+      "title": "CLR-Wire: Towards Continuous Latent Representations for 3D Curve Wireframe Generation",
+      "authors": [
+        "Xueqi Ma",
+        "Yilin Liu",
+        "Tianlong Gao",
+        "Qirui Huang",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "ACM SIGGRAPH 2025",
+      "topic": "3d_generation",
+      "tags": [
+        "wireframe_generation"
+      ],
+      "teaser": "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2504.19174",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/qixuema/CLR-Wire",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/CLRWire",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-0.jpg",
+        "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-1.jpg",
+        "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-2.jpg"
+      ]
+    },
+    {
+      "id": "0e5d00c9-f44f-5a1b-a135-15b11eaad183",
+      "title": "Attention Distillation: A Unified Approach to Visual Characteristics Transfer",
+      "authors": [
+        "Yang Zhou",
+        "Xu Gao",
+        "Zichong Chen",
+        "Hui Huang"
+      ],
+      "year": 2025,
+      "venue": "CVPR 2025",
+      "topic": "image_generation_editing",
+      "tags": [
+        "style_transfer"
+      ],
+      "teaser": "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2502.20235",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/xugao97/AttentionDistillation",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://huggingface.co/spaces/ccchenzc/AttentionDistillation",
+          "tip": "论文相关资源链接3"
+        },
+        {
+          "link": "http://mp.weixin.qq.com/s/QTfTH8K84J3X0iG1MsEtbA",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "http://mp.weixin.qq.com/s?__biz=MzA5MzYwNjA4MQ==&mid=2650097295&idx=1&sn=7993471fb2c88bde237aa469fa5409a6&scene=21#wechat_redirect",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "https://vcc.tech/research/2025/AttDistill",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-0.jpg",
+        "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-1.jpg",
+        "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-2.jpg"
+      ]
+    },
+    {
+      "id": "91ee5e34-ed2d-506a-a267-6a43384afcae",
+      "title": "Sticky Links: Encoding Quantitative Data of Graph Edges",
+      "authors": [
+        "Min Lu",
+        "Xiangfang Zeng",
+        "Joel Lanir",
+        "Xiaoqin Sun",
+        "Guozheng Li",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "IEEE TVCG 2024",
+      "topic": "information_visualization",
+      "tags": [
+        "graph_visualization"
+      ],
+      "teaser": "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/SZUVIZ/StickyLinks",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/StickyLinks",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-0.jpg",
+        "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-1.jpg",
+        "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-2.jpg"
+      ]
+    },
+    {
+      "id": "1d9b7573-6db0-55ee-8a6e-85b309b3ba2a",
+      "title": "Split-and-Fit: Learning B-Reps via Structure-Aware Voronoi Partitioning",
+      "authors": [
+        "Yilin Liu",
+        "Jiale Chen",
+        "Shanshan Pan",
+        "Daniel Cohen-Or",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "ACM TOG & SIGGRAPH 2024",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "surface_reconstruction"
+      ],
+      "teaser": "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2406.05261",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/yilinliu77/NVDNet",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/BRepVP",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-0.jpg",
+        "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-1.jpg",
+        "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-2.jpg"
+      ]
+    },
+    {
+      "id": "207d6dae-60a8-51f7-9373-2ce9c8a00ad7",
+      "title": "Point-StyleGAN: Multi-Scale Point Cloud Synthesis with Style Modulation",
+      "authors": [
+        "Yang Zhou",
+        "Cheng Xu",
+        "Zhiqiang Lin",
+        "Xinwei He",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "CAGD & GMP 2024",
+      "topic": "3d_generation",
+      "tags": [
+        "point_cloud_generation",
+        "gans"
+      ],
+      "teaser": "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-0.jpg",
+      "links": [
+        {
+          "link": "http://github.com/xuchengvcc/PointStyleGAN",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/PointStyleGAN",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-0.jpg",
+        "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-1.jpg",
+        "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-2.jpg"
+      ]
+    },
+    {
+      "id": "30d6cbd1-2514-5f7d-bb86-143378fd0066",
+      "title": "Multi-View People Detection in Large Scenes via Supervised View-Wise Contribution Weighting",
+      "authors": [
+        "Qi Zhang",
+        "Yunfei Gong",
+        "Daijie Chen",
+        "Antoni B. Chan",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "AAAI 2024",
+      "topic": "crowd_analysis",
+      "tags": [
+        "multi_view_people_detection"
+      ],
+      "teaser": "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1609/aaai.v38i7.28553",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2405.19943",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/zqyq/Multi-view-People-Detection-in-Large-Scenes-via-View-wise-Contribution-Weighting",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/MVD",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-0.jpg",
+        "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-1.jpg",
+        "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-2.jpg"
+      ]
+    },
+    {
+      "id": "fdaed1a3-fe1e-5c4b-a2dd-751bafd684db",
+      "title": "Mahalanobis Distance-Based Multi-View Optimal Transport for Multi-View Crowd Localization",
+      "authors": [
+        "Qi Zhang",
+        "Kaiyi Zhang",
+        "Antoni B. Chan",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "ECCV 2024",
+      "topic": "crowd_analysis",
+      "tags": [
+        "crowd_localization",
+        "optimal_transport"
+      ],
+      "teaser": "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2409.01726",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zqyq/Mahalanobis-Distance-based-Multi-view-Optimal-Transport-for-Multi-view-Crowd-Localization",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/MVOT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-0.jpg",
+        "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-1.jpg",
+        "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-2.jpg"
+      ]
+    },
+    {
+      "id": "72de798a-42a8-5720-b143-03559de2bccb",
+      "title": "MATTopo: Topology-Preserving Medial Axis Transform with Restricted Power Diagram",
+      "authors": [
+        "Ningna Wang",
+        "Hui Huang",
+        "Shibo Song",
+        "Bin Wang",
+        "Wenping Wang",
+        "Xiaohu Guo"
+      ],
+      "year": 2024,
+      "venue": "ACM TOG & SIGGRAPH Asia 2024",
+      "topic": "geometry_processing",
+      "tags": [
+        "skeleton_extraction"
+      ],
+      "teaser": "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2403.18761",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/ningnawang/MATTopo",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/MatTopo",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-0.jpg",
+        "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-1.jpg",
+        "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-2.jpg"
+      ]
+    },
+    {
+      "id": "0c1beb10-eac8-5117-8dea-da8705e8c8b3",
+      "title": "LGTM: Local-to-Global Text-Driven Human Motion Diffusion Models",
+      "authors": [
+        "Haowen Sun",
+        "Ruikun Zheng",
+        "Haibin Huang",
+        "Chongyang Ma",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2024,
+      "venue": "ACM TOG & SIGGRAPH 2024",
+      "topic": "human_motion_crowd_simulation",
+      "tags": [
+        "human_motion_generation",
+        "diffusion_models"
+      ],
+      "teaser": "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2405.03485",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/L-Sun/LGTM",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/LGTM",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-0.jpg",
+        "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-1.jpg",
+        "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-2.jpg"
+      ]
+    },
+    {
+      "id": "a27a2735-1db4-5791-9cc3-5972696827d6",
+      "title": "InterFusion: Text-Driven Generation of 3D Human-Object Interaction",
+      "authors": [
+        "Sisi Dai",
+        "Wenhao Li",
+        "Haowen Sun",
+        "Haibin Huang",
+        "Chongyang Ma",
+        "Hui Huang",
+        "Kai Xu",
+        "Ruizhen Hu"
+      ],
+      "year": 2024,
+      "venue": "ECCV 2024",
+      "topic": "human_motion_crowd_simulation",
+      "tags": [
+        "human_object_interaction_generation"
+      ],
+      "teaser": "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2403.15612",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/sisidai/InterFusion",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/InterFusion",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-0.jpg",
+        "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-1.jpg",
+        "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-2.jpg"
+      ]
+    },
+    {
+      "id": "a6c37170-9adc-5a33-8791-d8e9e2949722",
+      "title": "Generating Non-Stationary Textures Using Self-Rectification",
+      "authors": [
+        "Yang Zhou",
+        "Rongjun Xiao",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "CVPR 2024",
+      "topic": "texture_material",
+      "tags": [
+        "texture_synthesis"
+      ],
+      "teaser": "assets/papers/a6c37170-9adc-5a33-8791-d8e9e2949722-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2401.02847",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/xiaorongjun000/Self-Rectification",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/TexRec",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/a6c37170-9adc-5a33-8791-d8e9e2949722-0.jpg"
+      ]
+    },
+    {
+      "id": "2469549e-a4a0-5969-8379-8d3fa11ae8fc",
+      "title": "Generating 3D House Wireframes with Semantics",
+      "authors": [
+        "Xueqi Ma",
+        "Yilin Liu",
+        "Wenjun Zhou",
+        "Ruowei Wang",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "ECCV 2024",
+      "topic": "3d_generation",
+      "tags": [
+        "wireframe_generation"
+      ],
+      "teaser": "assets/papers/2469549e-a4a0-5969-8379-8d3fa11ae8fc-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2407.12267",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/3d-house-wireframe/3d-house-wireframe-dataset",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/3DWire",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/2469549e-a4a0-5969-8379-8d3fa11ae8fc-0.jpg"
+      ]
+    },
+    {
+      "id": "c603a09d-5010-5212-830e-31313b881f84",
+      "title": "Feature Fusion from Head to Tail for Long-Tailed Visual Recognition",
+      "authors": [
+        "Mengke Li",
+        "Zhikai Hu",
+        "Yang Lu",
+        "Weichao Lan",
+        "Yiu-ming Cheung",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "AAAI 2024",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "long_tailed_recognition"
+      ],
+      "teaser": "assets/papers/c603a09d-5010-5212-830e-31313b881f84-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1609/aaai.v38i12.29262",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2306.06963",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/Keke921/H2T",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://github.com/Keke921",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/H2T",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c603a09d-5010-5212-830e-31313b881f84-0.jpg",
+        "assets/papers/c603a09d-5010-5212-830e-31313b881f84-1.jpg",
+        "assets/papers/c603a09d-5010-5212-830e-31313b881f84-2.jpg"
+      ]
+    },
+    {
+      "id": "91ed7aa3-4e91-586e-9fab-12b53bc814a8",
+      "title": "FRI-Net: Floorplan Reconstruction via Room-Wise Implicit Representation",
+      "authors": [
+        "Honghao Xu",
+        "Juzhan Xu",
+        "Zeyu Huang",
+        "Pengfei Xu",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2024,
+      "venue": "ECCV 2024",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "floorplan_reconstruction",
+        "implicit_neural_representations"
+      ],
+      "teaser": "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1007/978-3-031-73411-3_1",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2407.10687",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/Daisy-1227/FRI-Net",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/FRI-Net",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-0.jpg",
+        "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-1.jpg",
+        "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-2.jpg"
+      ]
+    },
+    {
+      "id": "eac33d6f-1596-5093-9d5b-d13208566840",
+      "title": "EmoGen: Emotional Image Content Generation with Text-to-Image Diffusion Models",
+      "authors": [
+        "Jingyuan Yang",
+        "Jiawei Feng",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "CVPR 2024",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_generation",
+        "visual_emotion_generation",
+        "diffusion_models"
+      ],
+      "teaser": "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2401.04608",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/JingyuanYY/EmoGen",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/EmoGen",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-0.jpg",
+        "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-1.jpg",
+        "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-2.jpg"
+      ]
+    },
+    {
+      "id": "46ab7d22-513d-51f7-aa4a-b29629b487a4",
+      "title": "Deformable One-Shot Face Stylization via DINO Semantic Guidance",
+      "authors": [
+        "Yang Zhou",
+        "Zichong Chen",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "CVPR 2024",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_stylization",
+        "one_shot_learning"
+      ],
+      "teaser": "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/cvpr52733.2024.00744",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2403.00459",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/zichongc/DoesFS",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/DoesFS",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-0.jpg",
+        "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-1.jpg",
+        "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-2.jpg"
+      ]
+    },
+    {
+      "id": "c0512142-c900-50ad-abae-b59fbef432ec",
+      "title": "Adjusting Logit in Gaussian Form for Long-Tailed Visual Recognition",
+      "authors": [
+        "Mengke Li",
+        "Yiu-ming Cheung",
+        "Yang Lu",
+        "Zhikai Hu",
+        "Weichao Lan",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "IEEE Transactions on Artificial Intelligence 2024",
+      "topic": "robust_learning_domain_adaptation",
+      "tags": [
+        "long_tailed_recognition"
+      ],
+      "teaser": "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2305.10648",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Keke921/GCLLoss",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://github.com/Keke921",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/GCL",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-0.jpg",
+        "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-1.jpg",
+        "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-2.jpg"
+      ]
+    },
+    {
+      "id": "7e3ba415-0ec9-5864-8156-cd29168d6b74",
+      "title": "Adapt PointFormer: 3D Point Cloud Analysis via Adapting 2D Visual Transformers",
+      "authors": [
+        "Mengke Li",
+        "Da Li",
+        "Guoqing Yang",
+        "Yiu-ming Cheung",
+        "Hui Huang"
+      ],
+      "year": 2024,
+      "venue": "ECAI 2024",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "transformers"
+      ],
+      "teaser": "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2407.13200",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/944104439/APF",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2024/PointFormer",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-0.jpg",
+        "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-1.jpg",
+        "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-2.jpg"
+      ]
+    },
+    {
+      "id": "c8c6b8f0-be43-53d6-af17-2a02509c8248",
+      "title": "UrbanBIS: A Large-Scale Benchmark for Fine-Grained Urban Building Instance Segmentation",
+      "authors": [
+        "Guoqing Yang",
+        "Fuyou Xue",
+        "Qi Zhang",
+        "Ke Xie",
+        "Chi-Wing Fu",
+        "Hui Huang"
+      ],
+      "year": 2023,
+      "venue": "SIGGRAPH 2023",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "3d_instance_segmentation",
+        "dataset",
+        "benchmark"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/fullcyxuc/B-Seg",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "03f1be7d-d33f-558a-8de2-66330a0b5241",
+      "title": "TwinTex: Geometry-Aware Texture Generation for Abstracted 3D Architectural Models",
+      "authors": [
+        "Weidan Xiong",
+        "Hongqian Zhang",
+        "Botao Peng",
+        "Ziyu Hu",
+        "Yongli Wu",
+        "Jianwei Guo",
+        "Hui Huang"
+      ],
+      "year": 2023,
+      "venue": "ACM TOG & SIGGRAPH Asia 2023",
+      "topic": "texture_material",
+      "tags": [
+        "texture_generation"
+      ],
+      "teaser": "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3618328",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2309.11258",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/Ligo04/TwinTex",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://www.dropbox.com/scl/fi/ai99p8eopfgw1u619tror/ema_0.9999_151161.pt?rlkey=zuhnhgsdkz97thvb0m2bx9zzp&dl=0",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/TwinTex",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-0.jpg",
+        "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-1.jpg",
+        "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-2.jpg"
+      ]
+    },
+    {
+      "id": "1ec4f117-1c3b-5159-b37f-54eaaed2c98f",
+      "title": "Semi-Weakly Supervised Object Kinematic Motion Prediction",
+      "authors": [
+        "Gengxin Liu",
+        "Qian Sun",
+        "Haibin Huang",
+        "Chongyang Ma",
+        "Yulan Guo",
+        "Li Yi",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2023,
+      "venue": "CVPR 2023",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "object_motion_prediction",
+        "weakly_supervised_learning"
+      ],
+      "teaser": "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2303.17774",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/GengxinLiu/SWMP",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/SWMP",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-0.jpg",
+        "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-1.jpg",
+        "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-2.jpg"
+      ]
+    },
+    {
+      "id": "c73c2d9a-0e23-5301-95e2-1363391d93ba",
+      "title": "ScanBot: Autonomous Reconstruction via Deep Reinforcement Learning",
+      "authors": [
+        "Hezhi Cao",
+        "Xi Xia",
+        "Guan Wu",
+        "Ruizhen Hu",
+        "Ligang Liu"
+      ],
+      "year": 2023,
+      "venue": "SIGGRAPH 2023",
+      "topic": "robotics",
+      "tags": [
+        "autonomous_scanning",
+        "active_reconstruction",
+        "reinforcement_learning"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/HezhiCao/Scanbot",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "d171fad8-f510-57db-afac-bf8ee476c52b",
+      "title": "Neural Texture Synthesis with Guided Correspondence",
+      "authors": [
+        "Yang Zhou",
+        "Kaijian Chen",
+        "Rongjun Xiao",
+        "Hui Huang"
+      ],
+      "year": 2023,
+      "venue": "CVPR 2023",
+      "topic": "texture_material",
+      "tags": [
+        "texture_synthesis"
+      ],
+      "teaser": "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/cvpr52729.2023.01735",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/EliotChenKJ/Guided-Correspondence-Loss",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/DeepTex",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-0.jpg",
+        "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-1.jpg",
+        "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-2.jpg"
+      ]
+    },
+    {
+      "id": "8c1e4312-d3e4-566f-9217-b0ea48e0071a",
+      "title": "Neural Packing: From Visual Sensing to Reinforcement Learning",
+      "authors": [
+        "Juzhan Xu",
+        "Minglun Gong",
+        "Hao Zhang",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2023,
+      "venue": "ACM TOG & SIGGRAPH Asia 2023",
+      "topic": "robotics",
+      "tags": [
+        "robotic_packing",
+        "reinforcement_learning"
+      ],
+      "teaser": "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2311.09233",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Juzhan/Neural-Packing",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/TAPNet++",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-0.jpg",
+        "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-1.jpg",
+        "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-2.jpg"
+      ]
+    },
+    {
+      "id": "1cf34bbb-3beb-55ef-963d-7957b41e5db5",
+      "title": "NIFT: Neural Interaction Field and Template for Object Manipulation",
+      "authors": [
+        "Zeyu Huang",
+        "Juzhan Xu",
+        "Sisi Dai",
+        "Kai Xu",
+        "Hao Zhang",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2023,
+      "venue": "ICRA 2023",
+      "topic": "robotics",
+      "tags": [
+        "object_manipulation"
+      ],
+      "teaser": "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/icra48891.2023.10160666",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2210.10992",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/zzilch/NIFT",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/NIFT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-0.jpg",
+        "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-1.jpg",
+        "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-2.jpg"
+      ]
+    },
+    {
+      "id": "ed4e3d18-85e8-5311-8ed9-4ea4510d0248",
+      "title": "Interaction-Driven Active 3D Reconstruction with Object Interiors",
+      "authors": [
+        "Zihao Yan",
+        "Fubao Su",
+        "Mingyang Wang",
+        "Ruizhen Hu",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2023,
+      "venue": "ACM TOG & SIGGRAPH Asia 2023",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "active_reconstruction"
+      ],
+      "teaser": "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3618327",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2310.14700",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/Salingo/Interaction-Driven-Reconstruction",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/InterRecon",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-0.jpg",
+        "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-1.jpg",
+        "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-2.jpg"
+      ]
+    },
+    {
+      "id": "c9ee126d-e5d0-59de-8bfd-e68a198c362c",
+      "title": "EmoSet: A Large-Scale Visual Emotion Dataset with Rich Attributes",
+      "authors": [
+        "Jingyuan Yang",
+        "Qirui Huang",
+        "Tingting Ding",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2023,
+      "venue": "ICCV 2023",
+      "topic": "visual_recognition",
+      "tags": [
+        "dataset"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/JingyuanYY/EmoSet",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "38e0c46b-0f73-5ae4-a475-bcf70106f1f7",
+      "title": "Active Self-Training for Weakly Supervised 3D Scene Semantic Segmentation",
+      "authors": [
+        "Gengxin Liu",
+        "Oliver van Kaick",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2023,
+      "venue": "CVM 2023",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "3d_semantic_segmentation",
+        "weakly_supervised_learning"
+      ],
+      "teaser": "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2209.07069",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/GengxinLiu/ActiveST",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/ActiveST",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-0.jpg",
+        "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-1.jpg",
+        "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-2.jpg"
+      ]
+    },
+    {
+      "id": "2876e2d4-e55f-56cb-b04d-f38231bf4e42",
+      "title": "ARO-Net: Learning Implicit Fields from Anchored Radial Observations",
+      "authors": [
+        "Yizhi Wang",
+        "Zeyu Huang",
+        "Ariel Shamir",
+        "Hui Huang",
+        "Hao Zhang",
+        "Ruizhen Hu"
+      ],
+      "year": 2023,
+      "venue": "CVPR 2023",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "implicit_neural_representations"
+      ],
+      "teaser": "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/cvpr52729.2023.00348",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2212.10275",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "http://github.com/yizhiwang96/ARO-Net",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2023/ARO-Net",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-0.jpg",
+        "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-1.jpg",
+        "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-2.jpg"
+      ]
+    },
+    {
+      "id": "d00f381d-7982-5f71-8d60-8b405c676380",
+      "title": "Shape Completion with Points in the Shadow",
+      "authors": [
+        "Bowen Zhang",
+        "Xi Zhao",
+        "He Wang",
+        "Ruizhen Hu"
+      ],
+      "year": 2022,
+      "venue": "SIGGRAPH Asia 2022",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_completion"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/zhangbowen-wx/Shape-Completion-with-Points-in-the-Shadow",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "18a39ba9-f8bd-5d18-95bd-ebfe5554e254",
+      "title": "Self-Supervised Color-Concept Association via Image Colorization",
+      "authors": [
+        "Ruizhen Hu",
+        "Ziqi Ye",
+        "Bin Chen",
+        "Oliver van Kaick",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "IEEE TVCG & InfoVis 2022",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_colorization",
+        "self_supervised_learning"
+      ],
+      "teaser": "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/tvcg.2022.3209481",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/ZiqiYe77/CCAIC",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/ColorConcept",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-0.jpg",
+        "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-1.jpg",
+        "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-2.jpg"
+      ]
+    },
+    {
+      "id": "d4bd5087-88e4-5a73-bcde-2668c639cf0c",
+      "title": "Photo-to-Shape Material Transfer for Diverse Structures",
+      "authors": [
+        "Ruizhen Hu",
+        "Xiangyu Su",
+        "Xiangkai Chen",
+        "Oliver van Kaick",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "ACM TOG & SIGGRAPH 2022",
+      "topic": "texture_material",
+      "tags": [
+        "material_transfer"
+      ],
+      "teaser": "assets/papers/d4bd5087-88e4-5a73-bcde-2668c639cf0c-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2205.04018",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/XiangyuSu611/TMT",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/TMT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/d4bd5087-88e4-5a73-bcde-2668c639cf0c-0.jpg",
+        "assets/papers/d4bd5087-88e4-5a73-bcde-2668c639cf0c-2.jpg"
+      ]
+    },
+    {
+      "id": "6aa29dce-da12-5303-a7b6-3e21d8323978",
+      "title": "Learning High-DOF Reaching-and-Grasping via Dynamic Representation of Gripper-Object Interaction",
+      "authors": [
+        "Qijin She",
+        "Ruizhen Hu",
+        "Juzhan Xu",
+        "Min Liu",
+        "Kai Xu",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "ACM TOG & SIGGRAPH 2022",
+      "topic": "robotics",
+      "tags": [
+        "robotic_grasping"
+      ],
+      "teaser": "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2204.13998",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/qijinshe/IBS-Grasping",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/Grasping",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-0.jpg",
+        "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-1.jpg",
+        "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-2.jpg"
+      ]
+    },
+    {
+      "id": "05b09c4c-a3c4-52b4-bce6-7aaec115c733",
+      "title": "Hierarchical Layout Blending with Recursive Optimal Correspondence",
+      "authors": [
+        "Pengfei Xu",
+        "Yifan Li",
+        "Zhijin Yang",
+        "Weiran Shi",
+        "Hongbo Fu",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "ACM TOG & SIGGRAPH Asia 2022",
+      "topic": "layout_generation",
+      "tags": [
+        "layout_blending"
+      ],
+      "teaser": "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/lyf7115/LayoutBlending",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/HierarchiLayout",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-0.jpg",
+        "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-1.jpg",
+        "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-2.jpg"
+      ]
+    },
+    {
+      "id": "8589e613-b6e9-5ade-abc3-e573d0f33827",
+      "title": "Enhancing Static Charts with Data-Driven Animations",
+      "authors": [
+        "Min Lu",
+        "Noa Fish",
+        "Shuaiqi Wang",
+        "Joel Lanir",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "IEEE TVCG 2022",
+      "topic": "information_visualization",
+      "tags": [
+        "chart_animation"
+      ],
+      "teaser": "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1109/tvcg.2020.3037300",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/vizgroup/DynamicEffect",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/ANT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-0.jpg",
+        "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-1.jpg",
+        "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-2.jpg"
+      ]
+    },
+    {
+      "id": "c1ad788c-eb33-553a-9a82-9649252a9988",
+      "title": "Consistent Two-Flow Network for Tele-Registration of Point Clouds",
+      "authors": [
+        "Zihao Yan",
+        "Zimu Yi",
+        "Ruizhen Hu",
+        "Niloy J. Mitra",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "IEEE TVCG 2022",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "point_cloud_registration"
+      ],
+      "teaser": "assets/papers/c1ad788c-eb33-553a-9a82-9649252a9988-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2106.00329",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Salingo/CTF-Net",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/CTFNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c1ad788c-eb33-553a-9a82-9649252a9988-0.jpg",
+        "assets/papers/c1ad788c-eb33-553a-9a82-9649252a9988-1.jpg"
+      ]
+    },
+    {
+      "id": "233d26d2-99d8-56d8-97d8-c6b8a2669a59",
+      "title": "Capturing, Reconstructing, and Simulating: The UrbanScene3D Dataset",
+      "authors": [
+        "Liqiang Lin",
+        "Yilin Liu",
+        "Yue Hu",
+        "Xingguang Yan",
+        "Ke Xie",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "ECCV 2022",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "scene_reconstruction",
+        "dataset"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/yilinliu77/UrbanScene3D",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "7925666e-cc18-5c66-aee3-180046a921d7",
+      "title": "Autonomous Outdoor Scanning via Online Topological and Geometric Path Optimization",
+      "authors": [
+        "Pengdi Huang",
+        "Liqiang Lin",
+        "Kai Xu",
+        "Hui Huang"
+      ],
+      "year": 2022,
+      "venue": "IEEE Transactions on Intelligent Transportation Systems 2022",
+      "topic": "robotics",
+      "tags": [
+        "autonomous_scanning",
+        "path_planning"
+      ],
+      "teaser": "assets/papers/7925666e-cc18-5c66-aee3-180046a921d7-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2012.12642",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/alualu628628/Autonomous-Outdoor-Scanning-via-Online-Topological-and-Geometric-Path-Optimization",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2022/Husky",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/7925666e-cc18-5c66-aee3-180046a921d7-0.jpg",
+        "assets/papers/7925666e-cc18-5c66-aee3-180046a921d7-1.jpg"
+      ]
+    },
+    {
+      "id": "c3d8a3b0-b755-51c6-b3ff-ed79b68c3f55",
+      "title": "Asynchronous Collaborative Autoscanning with Mode Switching for Multi-Robot Scene Reconstruction",
+      "authors": [
+        "Junfu Guo",
+        "Changhao Li",
+        "Xi Xia",
+        "Ruizhen Hu",
+        "Ligang Liu"
+      ],
+      "year": 2022,
+      "venue": "SIGGRAPH Asia 2022",
+      "topic": "robotics",
+      "tags": [
+        "autonomous_scanning",
+        "scene_reconstruction"
+      ],
+      "teaser": null,
+      "links": [
+        {
+          "link": "https://github.com/GuoJunfu-tech/sem_co_scan",
+          "tip": "论文GitHub仓库"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "d332e7f3-b105-5fe2-8b90-e40c5bbab64a",
+      "title": "UprightRL: Upright Orientation Estimation of 3D Shapes via Reinforcement Learning",
+      "authors": [
+        "Luanmin Chen",
+        "Juzhan Xu",
+        "Chuan Wang",
+        "Haibin Huang",
+        "Hui Huang",
+        "Ruizhen Hu"
+      ],
+      "year": 2021,
+      "venue": "CGF & PG 2021",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_orientation",
+        "reinforcement_learning"
+      ],
+      "teaser": "assets/papers/d332e7f3-b105-5fe2-8b90-e40c5bbab64a-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1905.10520",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/RunningChen/UprightRL",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2021/UprightRL",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/d332e7f3-b105-5fe2-8b90-e40c5bbab64a-0.jpg",
+        "assets/papers/d332e7f3-b105-5fe2-8b90-e40c5bbab64a-1.jpg"
+      ]
+    },
+    {
+      "id": "8680fe82-4df3-58e5-9722-126cc6f86db7",
+      "title": "TreePartNet: Neural Decomposition of Point Clouds for 3D Tree Reconstruction",
+      "authors": [
+        "Yanchao Liu",
+        "Jianwei Guo",
+        "Bedrich Benes",
+        "Oliver Deussen",
+        "Xiaopeng Zhang",
+        "Hui Huang"
+      ],
+      "year": 2021,
+      "venue": "ACM TOG & SIGGRAPH Asia 2021",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_decomposition"
+      ],
+      "teaser": "assets/papers/8680fe82-4df3-58e5-9722-126cc6f86db7-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/marktube/TreePartNet",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2021/TreePartNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/8680fe82-4df3-58e5-9722-126cc6f86db7-0.jpg",
+        "assets/papers/8680fe82-4df3-58e5-9722-126cc6f86db7-2.jpg"
+      ]
+    },
+    {
+      "id": "214c98f0-5989-5e75-838d-c97dbeb1f3e9",
+      "title": "Shape-Driven Coordinate Ordering for Star Glyph Sets via Reinforcement Learning",
+      "authors": [
+        "Ruizhen Hu",
+        "Bin Chen",
+        "Juzhan Xu",
+        "Oliver van Kaick",
+        "Oliver Deussen",
+        "Hui Huang"
+      ],
+      "year": 2021,
+      "venue": "IEEE TVCG 2021",
+      "topic": "information_visualization",
+      "tags": [
+        "glyph_design",
+        "reinforcement_learning"
+      ],
+      "teaser": "assets/papers/214c98f0-5989-5e75-838d-c97dbeb1f3e9-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2103.02380",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Bachery/Shape-driven-Coordinate-Ordering",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2021/STAR",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/214c98f0-5989-5e75-838d-c97dbeb1f3e9-0.jpg",
+        "assets/papers/214c98f0-5989-5e75-838d-c97dbeb1f3e9-1.jpg"
+      ]
+    },
+    {
+      "id": "106f03a8-1374-5395-accb-1ec8a06e248a",
+      "title": "Modeling Just Noticeable Differences in Charts",
+      "authors": [
+        "Min Lu",
+        "Joel Lanir",
+        "Chufeng Wang",
+        "Yucong Yao",
+        "Wen Zhang",
+        "Oliver Deussen",
+        "Hui Huang"
+      ],
+      "year": 2021,
+      "venue": "IEEE TVCG & InfoVis 2021",
+      "topic": "information_visualization",
+      "tags": [
+        "chart_perception"
+      ],
+      "teaser": "assets/papers/106f03a8-1374-5395-accb-1ec8a06e248a-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/deardeer/JND-in-Charts",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2021/JND",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/106f03a8-1374-5395-accb-1ec8a06e248a-0.jpg",
+        "assets/papers/106f03a8-1374-5395-accb-1ec8a06e248a-1.jpg"
+      ]
+    },
+    {
+      "id": "9455f75d-1b68-58b0-956a-ebaef2655f5a",
+      "title": "TAP-Net: Transport-and-Pack Using Reinforcement Learning",
+      "authors": [
+        "Ruizhen Hu",
+        "Juzhan Xu",
+        "Bin Chen",
+        "Minglun Gong",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2020,
+      "venue": "ACM TOG & SIGGRAPH Asia 2020",
+      "topic": "robotics",
+      "tags": [
+        "robotic_packing",
+        "reinforcement_learning"
+      ],
+      "teaser": "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2009.01469",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Juzhan/TAP-Net",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2020/TAP",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-0.jpg",
+        "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-1.jpg",
+        "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-2.jpg"
+      ]
+    },
+    {
+      "id": "f3cd735d-cc13-51c7-853e-4453389544c3",
+      "title": "Inverse Procedural Modeling of Branching Structures by Inferring L-Systems",
+      "authors": [
+        "Jianwei Guo",
+        "Haiyong Jiang",
+        "Bedrich Benes",
+        "Oliver Deussen",
+        "Xiaopeng Zhang",
+        "Dani Lischinski",
+        "Hui Huang"
+      ],
+      "year": 2020,
+      "venue": "ACM Transactions on Graphics (Present at SIGGRAPH 2020)",
+      "topic": "3d_generation",
+      "tags": [
+        "procedural_modeling"
+      ],
+      "teaser": "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/jianweiguo/IPML2d",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2020/IPML",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-0.jpg",
+        "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-1.jpg",
+        "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-2.jpg"
+      ]
+    },
+    {
+      "id": "2515ca56-be19-5da1-b5f2-ac8a244c2003",
+      "title": "Graph2Plan: Learning Floorplan Generation from Layout Graphs",
+      "authors": [
+        "Ruizhen Hu",
+        "Zeyu Huang",
+        "Yuhan Tang",
+        "Oliver Van Kaick",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2020,
+      "venue": "ACM TOG & SIGGRAPH 2020",
+      "topic": "layout_generation",
+      "tags": [
+        "floorplan_generation"
+      ],
+      "teaser": "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2004.13204",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/HanHan55/Graph2plan",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2020/Graph2Plan",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-0.jpg",
+        "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-1.jpg",
+        "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-2.jpg"
+      ]
+    },
+    {
+      "id": "642a2765-b9b0-55a2-8d2a-f31fa4f9cceb",
+      "title": "Exploring Visual Information Flows in Infographics",
+      "authors": [
+        "Min Lu",
+        "Chufeng Wang",
+        "Joel Lanir",
+        "Nanxuan Zhao",
+        "Hanspeter Pfister",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2020,
+      "venue": "ACM CHI 2020",
+      "topic": "information_visualization",
+      "tags": [
+        "infographic_analysis"
+      ],
+      "teaser": "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/wangchufeng/Narrative-flow-web",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2020/VIF",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-0.jpg",
+        "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-1.jpg",
+        "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-2.jpg"
+      ]
+    },
+    {
+      "id": "547b7507-ece7-5d6f-99f5-e67ba96828a8",
+      "title": "Differentiable Refraction-Tracing for Mesh Reconstruction of Transparent Objects",
+      "authors": [
+        "Jiahui Lyu",
+        "Bojian Wu",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2020,
+      "venue": "ACM TOG & SIGGRAPH Asia 2020",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "transparent_object_reconstruction"
+      ],
+      "teaser": "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2009.09144",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/lvjiahui/DRT",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://drive.google.com/drive/folders/1XEQVU4zESIoXF0HcibexAs7vuT-0RAiB?usp=sharing",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://pan.baidu.com/s/1u7oB4FIyeRAhT1Bi0UkWPg?pwd=sw65",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "https://www.dropbox.com/sh/gvcgi6jycdz61kp/AAC5OIrUUnZ_hHE0TfAnYlh-a?dl=0",
+          "tip": "论文相关资源链接3"
+        },
+        {
+          "link": "https://vcc.tech/research/2020/DRT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-0.jpg",
+        "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-1.jpg",
+        "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-2.jpg"
+      ]
+    },
+    {
+      "id": "e9ce0851-c8f8-58d0-8673-3eeb537715e8",
+      "title": "ZigZagNet: Fusing Top-Down and Bottom-Up Context for Object Segmentation",
+      "authors": [
+        "Di Lin",
+        "Dingguo Shen",
+        "Siting Shen",
+        "Yuanfeng Ji",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "CVPR 2019",
+      "topic": "visual_recognition",
+      "tags": [
+        "object_segmentation"
+      ],
+      "teaser": "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/sitingshen/Detectron-ZZNet",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/ZZNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-0.jpg",
+        "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-1.jpg",
+        "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-2.jpg"
+      ]
+    },
+    {
+      "id": "96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2",
+      "title": "Winglets: Visualizing Association with Uncertainty in Multi-Class Scatterplots",
+      "authors": [
+        "Min Lu",
+        "Shuaiqi Wang",
+        "Joel Lanir",
+        "Noa Fish",
+        "Yang Yue",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "IEEE TVCG & InfoVis 2019",
+      "topic": "information_visualization",
+      "tags": [
+        "scatterplot_visualization"
+      ],
+      "teaser": "assets/papers/96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/DarkDisasters/Winglets",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/Winglets",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2-0.jpg",
+        "assets/papers/96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2-1.jpg"
+      ]
+    },
+    {
+      "id": "1b0f31a1-8eee-5970-b0f9-edfb36faeb2b",
+      "title": "SAGNet: Structure-Aware Generative Network for 3D-Shape Modeling",
+      "authors": [
+        "Zhijie Wu",
+        "Xiang Wang",
+        "Di Lin",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "ACM TOG & SIGGRAPH 2019",
+      "topic": "3d_generation",
+      "tags": [
+        "3d_shape_generation"
+      ],
+      "teaser": "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1808.03981",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zhijieW-94/SAGNet",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/SAGNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-0.jpg",
+        "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-1.jpg",
+        "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-2.jpg"
+      ]
+    },
+    {
+      "id": "d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78",
+      "title": "RPM-Net: Recurrent Prediction of Motion and Parts from Point Cloud",
+      "authors": [
+        "Zihao Yan",
+        "Ruizhen Hu",
+        "Xingguang Yan",
+        "Luanmin Chen",
+        "Oliver van Kaick",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "ACM TOG & SIGGRAPH Asia 2019",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "object_motion_prediction",
+        "object_part_segmentation"
+      ],
+      "teaser": "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/2006.14865",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Salingo/RPM-Net",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://www.dropbox.com/scl/fi/fbtky0skzy2er77b0bbs3/RPM-Net_data.zip?rlkey=3odn1pjvjdighjp5c69o852cq&dl=0",
+          "tip": "论文相关资源链接1"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/RPMNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-0.jpg",
+        "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-1.jpg",
+        "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-2.jpg"
+      ]
+    },
+    {
+      "id": "7b00f880-6878-5443-bfde-21efd831259c",
+      "title": "Point Pattern Synthesis via Irregular Convolution",
+      "authors": [
+        "Peihan Tu",
+        "Dani Lischinski",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "CGF & SGP 2019",
+      "topic": "geometry_processing",
+      "tags": [
+        "point_sampling"
+      ],
+      "teaser": "assets/papers/7b00f880-6878-5443-bfde-21efd831259c-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1111/cgf.13793",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/tph9608/Point-Synthesis",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/PointSyn",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/7b00f880-6878-5443-bfde-21efd831259c-0.jpg",
+        "assets/papers/7b00f880-6878-5443-bfde-21efd831259c-1.jpg"
+      ]
+    },
+    {
+      "id": "c6591dc3-c6a5-59e4-9057-5e509a497b37",
+      "title": "Patch-Based Progressive 3D Point Set Upsampling",
+      "authors": [
+        "Wang Yifan",
+        "Shihao Wu",
+        "Hui Huang",
+        "Daniel Cohen-Or",
+        "Olga Sorkine-Hornung"
+      ],
+      "year": 2019,
+      "venue": "CVPR 2019",
+      "topic": "geometry_processing",
+      "tags": [
+        "point_cloud_upsampling"
+      ],
+      "teaser": "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1811.11286",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/yifita/3PU",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/MPU",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-0.jpg",
+        "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-1.jpg",
+        "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-2.jpg"
+      ]
+    },
+    {
+      "id": "0d7bb6bb-41ca-5bac-bf09-2375298fc7f7",
+      "title": "LOGAN: Unpaired Shape Transform in Latent Overcomplete Space",
+      "authors": [
+        "Kangxue Yin",
+        "Zhiqin Chen",
+        "Hui Huang",
+        "Daniel Cohen-Or",
+        "Hao Zhang"
+      ],
+      "year": 2019,
+      "venue": "ACM TOG & SIGGRAPH Asia 2019",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_transformation"
+      ],
+      "teaser": "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1903.10170",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/kangxue/LOGAN",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/LOGAN",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-0.jpg",
+        "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-1.jpg",
+        "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-2.jpg"
+      ]
+    },
+    {
+      "id": "2f91205a-c731-50f0-bfec-149db81572ea",
+      "title": "ETNet: Error Transition Network for Arbitrary Style Transfer",
+      "authors": [
+        "Chunjin Song",
+        "Zhijie Wu",
+        "Yang Zhou",
+        "Minglun Gong",
+        "Hui Huang"
+      ],
+      "year": 2019,
+      "venue": "NeurIPS 2019",
+      "topic": "image_generation_editing",
+      "tags": [
+        "style_transfer"
+      ],
+      "teaser": "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1910.12056",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/zhijieW94/ETNet",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2019/ETNet",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-0.jpg",
+        "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-1.jpg",
+        "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-2.jpg"
+      ]
+    },
+    {
+      "id": "6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9",
+      "title": "Specular-to-Diffuse Translation for Multi-View Reconstruction",
+      "authors": [
+        "Shihao Wu",
+        "Hui Huang",
+        "Tiziano Portenier",
+        "Matan Sela",
+        "Daniel Cohen-Or",
+        "Ron Kimmel",
+        "Matthias Zwicker"
+      ],
+      "year": 2018,
+      "venue": "ECCV 2018",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "surface_reconstruction"
+      ],
+      "teaser": "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1807.05439",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/wsh312/S2Dnet/",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/S2D",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-0.jpg",
+        "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-1.jpg",
+        "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-2.jpg"
+      ]
+    },
+    {
+      "id": "115fcc60-c74a-5845-ba6f-61792309ff35",
+      "title": "Semantic Object Reconstruction via Casual Handheld Scanning",
+      "authors": [
+        "Ruizhen Hu",
+        "Cheng Wen",
+        "Oliver Van Kaick",
+        "Luanmin Chen",
+        "Di Lin",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH Asia 2018",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "surface_reconstruction"
+      ],
+      "teaser": "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-0.jpg",
+      "links": [
+        {
+          "link": "https://dl.acm.org/doi/epdf/10.1145/3272127.3275024",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/wenc13/Semantic-Object-Reconstruction",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/SR",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-0.jpg",
+        "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-1.jpg",
+        "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-2.jpg"
+      ]
+    },
+    {
+      "id": "9f126677-b2e6-514a-8b2d-54f5212365a9",
+      "title": "Predictive and Generative Neural Networks for Object Functionality",
+      "authors": [
+        "Ruizhen Hu",
+        "Zihao Yan",
+        "Jingwen Zhang",
+        "Oliver van Kaick",
+        "Ariel Shamir",
+        "Hao Zhang",
+        "Hui Huang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH 2018",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "object_functionality_prediction"
+      ],
+      "teaser": "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3197517.3201287",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/2006.15520",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/Salingo/PGDNN",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/ICON4",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-0.jpg",
+        "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-1.jpg",
+        "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-2.jpg"
+      ]
+    },
+    {
+      "id": "ae492fdb-6154-559b-a518-c71ee5250bfe",
+      "title": "P2P-NET: Bidirectional Point Displacement Net for Shape Transform",
+      "authors": [
+        "Kangxue Yin",
+        "Hui Huang",
+        "Daniel Cohen-Or",
+        "Hao Zhang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH 2018",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_transformation"
+      ],
+      "teaser": "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1803.09263",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/kangxue/P2P-NET",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/P2P",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-0.jpg",
+        "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-1.jpg",
+        "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-2.jpg"
+      ]
+    },
+    {
+      "id": "90d8b5bd-c1c4-5844-b269-de1aed52523d",
+      "title": "Non-Stationary Texture Synthesis by Adversarial Expansion",
+      "authors": [
+        "Yang Zhou",
+        "Zhen Zhu",
+        "Xiang Bai",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH 2018",
+      "topic": "texture_material",
+      "tags": [
+        "texture_synthesis"
+      ],
+      "teaser": "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3197517.3201285",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://arxiv.org/abs/1805.04487",
+          "tip": "论文备用链接"
+        },
+        {
+          "link": "https://github.com/jessemelpolio/non-stationary_texture_syn",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "http://vcc.szu.edu.cn/resources/SuppleMaterials-TexSyn18/Supplementary.html",
+          "tip": "论文相关资源链接4"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/TexSyn",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-0.jpg",
+        "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-1.jpg",
+        "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-2.jpg"
+      ]
+    },
+    {
+      "id": "71f93a01-8454-5bee-b073-126b7b66dcbe",
+      "title": "Global-to-Local Generative Model for 3D Shapes",
+      "authors": [
+        "Hao Wang",
+        "Nadav Schor",
+        "Ruizhen Hu",
+        "​Haibin Huang",
+        "Daniel Cohen-Or",
+        "Hui Huang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH Asia 2018",
+      "topic": "3d_generation",
+      "tags": [
+        "3d_shape_generation"
+      ],
+      "teaser": "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3272127.3275025",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Hao-HUST/G2LGAN",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/G2L",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-0.jpg",
+        "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-1.jpg",
+        "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-2.jpg"
+      ]
+    },
+    {
+      "id": "decfa3e0-8d66-5260-9c8f-9587f35aa5e5",
+      "title": "Full 3D Reconstruction of Transparent Objects",
+      "authors": [
+        "Bojian Wu",
+        "Yang Zhou",
+        "Yiming Qian",
+        "Minglun Gong",
+        "Hui Huang"
+      ],
+      "year": 2018,
+      "venue": "ACM TOG & SIGGRAPH 2018",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "transparent_object_reconstruction"
+      ],
+      "teaser": "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-0.jpg",
+      "links": [
+        {
+          "link": "https://arxiv.org/abs/1805.03482",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/bojianwu/transrecon",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2018/FRT",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-0.jpg",
+        "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-1.jpg",
+        "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-2.jpg"
+      ]
+    },
+    {
+      "id": "e6ddfdbc-c732-57eb-91e2-02f3621b8c32",
+      "title": "Group Representation of Global Intrinsic Symmetries",
+      "authors": [
+        "Hui Wang and  Hui Huang"
+      ],
+      "year": 2017,
+      "venue": "CGF & PG 2017",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_symmetry"
+      ],
+      "teaser": "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/wanghuiSTDU/Group-Representation-of-Global-Intrinsic-Symmetry",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2017/Symmetry",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-0.jpg",
+        "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-1.jpg",
+        "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-2.jpg"
+      ]
+    },
+    {
+      "id": "bfa6f835-47a1-5f89-a87d-3c3887d90613",
+      "title": "Co-Locating Style-Defining Elements on 3D Shapes",
+      "authors": [
+        "Ruizhen Hu",
+        "Wenchao Li",
+        "Oliver Van Kaick",
+        "Hui Huang",
+        "Melinos Averkiou",
+        "Daniel Cohen-Or",
+        "Hao Zhang"
+      ],
+      "year": 2017,
+      "venue": "ACM Transactions on Graphics (Presented at SIGGRAPH 2017)",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_correspondence"
+      ],
+      "teaser": "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/nitinagarwal/style_clustering",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2017/style",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-0.jpg",
+        "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-1.jpg",
+        "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-2.jpg"
+      ]
+    },
+    {
+      "id": "63a193b8-f531-5c59-924f-0d83c8d3e19c",
+      "title": "Analysis and Controlled Synthesis of Inhomogeneous Textures",
+      "authors": [
+        "Yang Zhou",
+        "Huajie Shi",
+        "Dani Lischinski",
+        "Minglun Gong",
+        "Johannes Kopf",
+        "Hui Huang"
+      ],
+      "year": 2017,
+      "venue": "CGF & EUROGRAPHICS 2017",
+      "topic": "texture_material",
+      "tags": [
+        "texture_synthesis",
+        "texture_analysis"
+      ],
+      "teaser": "assets/papers/63a193b8-f531-5c59-924f-0d83c8d3e19c-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/shihuajie/Analysis-and-Controlled-Synthesis-of-Inhomogeneous-Textures",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2017/TexSynth",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/63a193b8-f531-5c59-924f-0d83c8d3e19c-0.jpg",
+        "assets/papers/63a193b8-f531-5c59-924f-0d83c8d3e19c-2.jpg"
+      ]
+    },
+    {
+      "id": "a33a2f33-1b78-5417-b6aa-056206960edf",
+      "title": "An Adaptive Point Sampler on a Regular Lattice",
+      "authors": [
+        "Abdalla Ahmed",
+        "Till Nies",
+        "Hui Huang",
+        "Oliver Deussen"
+      ],
+      "year": 2017,
+      "venue": "ACM TOG & SIGGRAPH 2017",
+      "topic": "geometry_processing",
+      "tags": [
+        "point_sampling"
+      ],
+      "teaser": "assets/papers/a33a2f33-1b78-5417-b6aa-056206960edf-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/3072959.3073588",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/1iyiwei/bluegrid",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2017/Sampler/",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/a33a2f33-1b78-5417-b6aa-056206960edf-0.jpg",
+        "assets/papers/a33a2f33-1b78-5417-b6aa-056206960edf-1.jpg"
+      ]
+    },
+    {
+      "id": "6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3",
+      "title": "Low-Discrepancy Blue Noise Sampling",
+      "authors": [
+        "Abdalla Ahmed",
+        "H. Perrier",
+        "D. Coeurjolly",
+        "V. Ostromoukhov",
+        "Jianwei Guo",
+        "Dongming Yan",
+        "Hui Huang",
+        "Oliver Deussen"
+      ],
+      "year": 2016,
+      "venue": "ACM TOG & SIGGRAPH Asia 2016",
+      "topic": "geometry_processing",
+      "tags": [
+        "point_sampling"
+      ],
+      "teaser": "assets/papers/6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/2980179.2980218",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/dcoeurjo/LowDiscBlueNoise",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "http://134.34.231.68/AeNg3quo/HTML_bundle/index.html",
+          "tip": "论文相关资源链接9"
+        },
+        {
+          "link": "https://vcc.tech/research/2016/LDBN",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3-0.jpg",
+        "assets/papers/6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3-1.jpg"
+      ]
+    },
+    {
+      "id": "9e27329c-d8d3-5d5e-9c92-92d42ba0056a",
+      "title": "Learning How Objects Function via Co-Analysis of Interactions",
+      "authors": [
+        "Ruizhen Hu",
+        "Oliver van Kaick",
+        "Bojian Wu",
+        "Hui Huang",
+        "Ariel Shamir",
+        "Hao Zhang"
+      ],
+      "year": 2016,
+      "venue": "ACM TOG & SIGGRAPH 2016",
+      "topic": "3d_scene_understanding",
+      "tags": [
+        "object_functionality_prediction"
+      ],
+      "teaser": "assets/papers/9e27329c-d8d3-5d5e-9c92-92d42ba0056a-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/debayan/FAT",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2016/ICON2",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/9e27329c-d8d3-5d5e-9c92-92d42ba0056a-0.jpg",
+        "assets/papers/9e27329c-d8d3-5d5e-9c92-92d42ba0056a-1.jpg"
+      ]
+    },
+    {
+      "id": "4423520a-fb4f-5440-a88e-8f265491b02b",
+      "title": "3D Attention-Driven Depth Acquisition for Object Identification",
+      "authors": [
+        "Kai Xu",
+        "Yifei Shi",
+        "Lintao Zheng",
+        "Junyu Zhang",
+        "Min Liu",
+        "Hui Huang",
+        "Hao Su",
+        "Daniel Cohen-Or",
+        "Baoquan Chen"
+      ],
+      "year": 2016,
+      "venue": "ACM TOG & SIGGRAPH Asia 2016",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "active_reconstruction"
+      ],
+      "teaser": "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/kevin-kaixu/multi_view_ram",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2016/PR3",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-0.jpg",
+        "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-1.jpg",
+        "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-2.jpg"
+      ]
+    },
+    {
+      "id": "7b3c7d0f-7d51-50e8-af26-16dc4f1552bd",
+      "title": "Generalized Cylinder Decomposition",
+      "authors": [
+        "Yang Zhou",
+        "Kangxue Yin",
+        "Hui Huang",
+        "Hao Zhang",
+        "Minglun Gong",
+        "Daniel Cohen-Or"
+      ],
+      "year": 2015,
+      "venue": "ACM TOG & SIGGRAPH Asia 2015",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_decomposition"
+      ],
+      "teaser": "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-0.jpg",
+      "links": [
+        {
+          "link": "https://doi.org/10.1145/2816795.2818074",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/Lizrep/GCD",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2015/GCD",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-0.jpg",
+        "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-1.jpg",
+        "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-2.jpg"
+      ]
+    },
+    {
+      "id": "e6377a65-e63f-5ea7-b7de-9e79477334a9",
+      "title": "Foldabilizing Furniture",
+      "authors": [
+        "Honghua Li",
+        "Ruizhen Hu",
+        "Ibraheem Alhashim",
+        "Hao Zhang"
+      ],
+      "year": 2015,
+      "venue": "ACM TOG & SIGGRAPH 2015",
+      "topic": "geometry_processing",
+      "tags": [
+        "shape_transformation"
+      ],
+      "teaser": "assets/papers/e6377a65-e63f-5ea7-b7de-9e79477334a9-0.jpg",
+      "links": [
+        {
+          "link": "https://dl.acm.org/doi/abs/10.1145/2766912",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "http://honghuali.github.io/projects/foldem/",
+          "tip": "论文相关资源链接16"
+        }
+      ],
+      "images": [
+        "assets/papers/e6377a65-e63f-5ea7-b7de-9e79477334a9-0.jpg"
+      ]
+    },
+    {
+      "id": "124a13e2-6415-5344-93ae-709ccfb7d59e",
+      "title": "Quality-Driven Poisson-Guided Autoscanning",
+      "authors": [
+        "Shihao Wu",
+        "Wei Sun",
+        "Pinxin Long",
+        "Hui Huang",
+        "Daniel Cohen-Or",
+        "Minglun Gong",
+        "Oliver Deussen",
+        "Baoquan Chen"
+      ],
+      "year": 2014,
+      "venue": "ACM TOG & SIGGRAPH Asia 2014",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "autonomous_scanning",
+        "active_reconstruction"
+      ],
+      "teaser": "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-0.jpg",
+      "links": [
+        {
+          "link": "https://dl.acm.org/doi/10.1145/2661229.2661242",
+          "tip": "论文主要链接"
+        },
+        {
+          "link": "https://github.com/sunwaylive/quality-driven-poisson-guided-autoscanning",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2014/Autoscan",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-0.jpg",
+        "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-1.jpg",
+        "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-2.jpg"
+      ]
+    },
+    {
+      "id": "28e5e09e-b388-5057-a30d-dcfbef76cf56",
+      "title": "“Mind the Gap”: Tele-Registration for Structure-Driven Image Completion",
+      "authors": [
+        "Hui Huang",
+        "Kangxue Yin",
+        "Minglun Gong",
+        "Dani Lischinski",
+        "Daniel Cohen-Or",
+        "Uri Ascher",
+        "Baoquan Chen"
+      ],
+      "year": 2013,
+      "venue": "ACM TOG & SIGGRAPH Asia 2013",
+      "topic": "image_generation_editing",
+      "tags": [
+        "image_completion"
+      ],
+      "teaser": "assets/papers/28e5e09e-b388-5057-a30d-dcfbef76cf56-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/kangxue/Tele-Registration",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "http://www.cs.bgu.ac.il/~asharf/",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "http://kangxue.org/Tele-Registration/",
+          "tip": "论文相关资源链接9"
+        },
+        {
+          "link": "https://vcc.tech/research/2013/Tele2D",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/28e5e09e-b388-5057-a30d-dcfbef76cf56-0.jpg",
+        "assets/papers/28e5e09e-b388-5057-a30d-dcfbef76cf56-1.jpg"
+      ]
+    },
+    {
+      "id": "965fa848-ab6e-507f-a38b-16524fcf8c39",
+      "title": "L1-Medial Skeleton of Point Cloud",
+      "authors": [
+        "Hui Huang",
+        "Shihao Wu",
+        "Daniel Cohen-Or",
+        "Minglun Gong",
+        "Hao Zhang",
+        "Guiqing Li",
+        "Baoquan Chen"
+      ],
+      "year": 2013,
+      "venue": "ACM TOG & SIGGRAPH 2013",
+      "topic": "geometry_processing",
+      "tags": [
+        "skeleton_extraction"
+      ],
+      "teaser": "assets/papers/965fa848-ab6e-507f-a38b-16524fcf8c39-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/facontidavide/PointCloudProcessing",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://www.youtube.com/watch?v=Iwej0LqV68U",
+          "tip": "论文相关资源链接7"
+        },
+        {
+          "link": "https://www.youtube.com/watch?v=zGv6TnD5joY",
+          "tip": "论文相关资源链接8"
+        },
+        {
+          "link": "https://www.dropbox.com/s/qb1sf04efa829nz/Point%20Cloud%20Procesing%201.0.zip?dl=0",
+          "tip": "论文相关资源链接9"
+        },
+        {
+          "link": "http://web.siat.ac.cn/~huihuang/Skeleton/Skeleton_page.html",
+          "tip": "论文相关资源链接2"
+        },
+        {
+          "link": "https://vcc.tech/research/2013/L1skeleton",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/965fa848-ab6e-507f-a38b-16524fcf8c39-0.jpg",
+        "assets/papers/965fa848-ab6e-507f-a38b-16524fcf8c39-2.jpg"
+      ]
+    },
+    {
+      "id": "dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa",
+      "title": "Consolidation of Unorganized Point Clouds for Surface Reconstruction",
+      "authors": [
+        "Hui Huang",
+        "Dan Li",
+        "Hao Zhang",
+        "Uri Ascher",
+        "Daniel Cohen-Or"
+      ],
+      "year": 2009,
+      "venue": "ACM TOG & SIGGRAPH Asia 2009",
+      "topic": "3d_reconstruction",
+      "tags": [
+        "surface_reconstruction"
+      ],
+      "teaser": "assets/papers/dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa-0.jpg",
+      "links": [
+        {
+          "link": "https://github.com/jinseokbae/WLOP-based-PointCloudDenoiser",
+          "tip": "论文GitHub仓库"
+        },
+        {
+          "link": "https://vcc.tech/research/2013/EAR",
+          "tip": "论文相关资源链接5"
+        },
+        {
+          "link": "https://vcc.tech/research/2009/WLOP",
+          "tip": "VCC论文页"
+        }
+      ],
+      "images": [
+        "assets/papers/dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa-0.jpg",
+        "assets/papers/dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa-1.jpg"
+      ]
+    }
+  ]
+}
