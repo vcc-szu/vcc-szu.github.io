@@ -3,7 +3,10 @@
   "posts": [
     {
       "url": "https://github.com/orgs/vcc-szu/discussions/1",
-      "featured": true
+      "tags": [
+        "指引",
+        "GitHub"
+      ]
     }
   ]
 }

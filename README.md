@@ -12,3 +12,5 @@ Source repository: https://github.com/vcc-szu/vcc-szu.github.io
 
 ## Posts
 Edit data/posts.json to select organization discussion URLs in display order. The featured flag adds a label. GitHub Actions synchronizes public discussion summaries at deployment and daily. Locally run node scripts/sync-posts.mjs with gh authenticated before npm run dev. Discussion content remains on GitHub.
+
+Each posts.json entry supports tags: an array of text labels, e.g. ["Guide", "GitHub"]. Tags are collected automatically for Posts filters; multiple selected tags must all match. Search includes title, full text, author and tags.

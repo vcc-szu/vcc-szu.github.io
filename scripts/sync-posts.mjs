@@ -11,7 +11,7 @@ for(const item of config.posts){
  if(result.errors||!result.data?.repository?.discussion||result.data.repository.isPrivate)throw new Error('Public discussion unavailable');
  const d=result.data.repository.discussion;
  const text=d.bodyText.replace(/\s+/g,' ').trim();
- posts.push({id:match[1],...d,bodyText:undefined,excerpt:text.slice(0,240)+(text.length>240?'…':''),featured:!!item.featured});
+ posts.push({id:match[1],...d,bodyText:undefined,excerpt:text.slice(0,240)+(text.length>240?'…':''),tags:[...new Set((item.tags||[]).map(tag=>{if(typeof tag!=='string')throw new Error('Post tags must be strings');return tag.trim()}).filter(Boolean))]});
 }
 await mkdir('public/data',{recursive:true});
 await writeFile('public/data/discussions.json',JSON.stringify({posts},null,2)+'\n');
