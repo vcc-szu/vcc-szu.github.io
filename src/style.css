@@ -169,3 +169,5 @@ html{scroll-padding-top:100px}
 .pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-top:28px;color:#777;font-size:14px}.pagination button{background:#f6eef1;color:#930040;border:1px solid #eadce2;border-radius:5px;padding:9px 16px;cursor:pointer}.pagination button:disabled{opacity:.4;cursor:default}
 
 @media(max-width:767px){.header-inner{padding-bottom:44px;min-height:120px}.header-inner>.brand{top:38px}#main-navigation{display:flex;position:absolute;top:auto;bottom:0;left:0;right:0;flex-direction:row;justify-content:center;gap:24px;padding:0;border:0;background:transparent;box-shadow:none}#main-navigation a{font-size:13px;padding:12px 0}#main-navigation a:after{left:50%;transform:translateX(-50%);bottom:5px}.wechat-card{top:120px}}
+
+.pagination{gap:8px}.pagination button{border:0;background:transparent;border-radius:0;padding:8px 10px;color:inherit;font:inherit}.pagination button:hover:not(:disabled){color:#930040}.pagination button:disabled{opacity:.25}.pagination>span{font-variant-numeric:tabular-nums}
