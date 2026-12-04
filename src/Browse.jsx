@@ -11,6 +11,7 @@ export function BrowseProvider({children}){
   let frame=0;
   const update=()=>{
    frame=0;
+   if(location.hash.startsWith('#post/')){setHash('#posts');return;}
    const targets=[...document.querySelectorAll('#highlight,#papers,.topic-group[id],#posts')];
    if(!targets.length)return;
    const line=100;

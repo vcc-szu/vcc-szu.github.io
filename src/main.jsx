@@ -38,9 +38,10 @@ function WechatMenu(){
 function App(){
  const [hash,setHash]=useState(location.hash);
  useEffect(()=>{const update=()=>{setHash(location.hash);if(location.hash.startsWith('#post/'))window.scrollTo(0,0)};addEventListener('hashchange',update);return()=>removeEventListener('hashchange',update)},[]);
- return hash.startsWith('#post/')?<Posts readerId={hash.slice(6)}/>:<Home/>;
+ return <Home readerId={hash.startsWith('#post/')?hash.slice(6):null}/>;
 }
-function Home() {
+function Home({readerId}) {
+ useEffect(()=>{if(readerId){window.scrollTo({top:0,behavior:'instant'});return;}const id=location.hash.slice(1);const frame=requestAnimationFrame(()=>{if(id)document.getElementById(id)?.scrollIntoView()});return()=>cancelAnimationFrame(frame)},[readerId]);
 
  const [headerHidden,setHeaderHidden]=useState(false);
 
@@ -83,7 +84,7 @@ function Home() {
   <div className="header-actions"><WechatMenu/><a className="github-button repo-link" href="https://vcc.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit VCC laboratory website" title="VCC Home"><LabIcon/><span>VCC Home</span></a><a className="github-button repo-link" href="/feed.xml" aria-label="Subscribe via RSS" title="RSS feed"><RssIcon/><span>RSS</span></a>
   <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a></div>
 
- </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><Posts/></section></main><Footer/>
+ </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><Posts/></section></main>}<Footer/>
 
  <FloatingBrowse/></>;
 
