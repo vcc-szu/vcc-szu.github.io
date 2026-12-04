@@ -14,7 +14,7 @@ import Banner from './Banner';
 
 import Papers from './Papers';
 
-import {BrowseProvider,Navigation,FloatingBrowse} from './Browse';
+import {BrowseProvider,Navigation} from './Browse';
 
 import './footer.css';
 
@@ -86,7 +86,7 @@ function Home({readerId}) {
 
  </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><Posts/></section></main>}<Footer/>
 
- <FloatingBrowse/></>;
+ </>;
 
 }
 

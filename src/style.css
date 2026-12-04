@@ -165,3 +165,7 @@ html{scroll-padding-top:100px}
 @media(max-width:767px){.posts-filter>summary{font-size:12px;padding:8px}}
 
 .post-tags span,.posts-tag-options button{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-size:12px;font-weight:400;line-height:20px;white-space:nowrap}.post-tags span{display:block;padding:3px 8px}.posts-tag-options{align-items:baseline}.posts-tag-options button{padding:3px 10px}
+
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-top:28px;color:#777;font-size:14px}.pagination button{background:#f6eef1;color:#930040;border:1px solid #eadce2;border-radius:5px;padding:9px 16px;cursor:pointer}.pagination button:disabled{opacity:.4;cursor:default}
+
+@media(max-width:767px){.header-inner{padding-bottom:44px;min-height:120px}.header-inner>.brand{top:38px}#main-navigation{display:flex;position:absolute;top:auto;bottom:0;left:0;right:0;flex-direction:row;justify-content:center;gap:24px;padding:0;border:0;background:transparent;box-shadow:none}#main-navigation a{font-size:13px;padding:12px 0}#main-navigation a:after{left:50%;transform:translateX(-50%);bottom:5px}.wechat-card{top:120px}}
