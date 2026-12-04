@@ -150,3 +150,6 @@ html{scroll-padding-top:100px}
 @media(max-width:767px){.header-actions{position:relative;grid-column:3;grid-row:1}.header-actions .github-button{width:36px;height:44px;padding:6px}.header-inner>.brand{width:min(226px,calc(100% - 168px))}}
 
 @media(max-width:767px){.header-inner>.brand{left:0;transform:translateY(-50%);width:min(226px,calc(100% - 124px))}}
+
+.wechat-menu{position:relative}.wechat-card{position:absolute;top:100%;right:0;width:260px;padding:22px 18px 18px;background:#fff;color:#545454;border:1px solid #eee;border-radius:8px;box-shadow:0 8px 30px #0003;text-align:center;z-index:1000}.wechat-card img{display:block;width:220px;max-width:100%;height:auto;margin:auto}.wechat-card p{font-size:16px;margin:12px 0 6px}.wechat-card small{font-size:12px;color:#777}.wechat-close{position:absolute;right:5px;top:2px;border:0;background:transparent;font-size:24px;color:#666;cursor:pointer}
+@media(max-width:767px){.header-actions{gap:2px}.header-inner>.brand{width:min(226px,calc(100% - 160px))}.wechat-card{position:fixed;top:76px;right:5vw;width:min(280px,90vw)}.wechat-card img{width:240px}}
