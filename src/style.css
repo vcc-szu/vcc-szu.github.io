@@ -148,3 +148,5 @@ html{scroll-padding-top:100px}
 
 .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}.header-actions .github-button{margin-left:0}
 @media(max-width:767px){.header-actions{position:relative;grid-column:3;grid-row:1}.header-actions .github-button{width:36px;height:44px;padding:6px}.header-inner>.brand{width:min(226px,calc(100% - 168px))}}
+
+@media(max-width:767px){.header-inner>.brand{left:0;transform:translateY(-50%);width:min(226px,calc(100% - 124px))}}
