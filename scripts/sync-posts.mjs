@@ -10,8 +10,8 @@ for(const item of config.posts){
  const result=JSON.parse(execFileSync('gh',['api','graphql','-f',`query=${query}`,'-f',`owner=${owner}`,'-f',`name=${name}`,'-F',`number=${match[1]}`],{encoding:'utf8'}));
  if(result.errors||!result.data?.repository?.discussion||result.data.repository.isPrivate)throw new Error('Public discussion unavailable');
  const d=result.data.repository.discussion;
- const text=d.bodyText.replace(/\s+/g,' ').trim();
- posts.push({id:match[1],...d,bodyText:undefined,excerpt:text.slice(0,240)+(text.length>240?'…':''),tags:[...new Set((item.tags||[]).map(tag=>{if(typeof tag!=='string')throw new Error('Post tags must be strings');return tag.trim()}).filter(Boolean))]});
+ if(item.summary!==undefined&&typeof item.summary!=='string')throw new Error('Post summary must be a string');
+ posts.push({id:match[1],...d,bodyText:undefined,summary:(item.summary||'').trim(),tags:[...new Set((item.tags||[]).map(tag=>{if(typeof tag!=='string')throw new Error('Post tags must be strings');return tag.trim()}).filter(Boolean))]});
 }
 await mkdir('public/data',{recursive:true});
 await writeFile('public/data/discussions.json',JSON.stringify({posts},null,2)+'\n');

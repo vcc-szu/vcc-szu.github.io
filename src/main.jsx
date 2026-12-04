@@ -1,3 +1,4 @@
+import MobilePage from './MobilePage';
 import Posts from './Posts';
 import {loadData} from './data.js';
 import React, { useEffect, useRef, useState } from 'react';
@@ -41,13 +42,16 @@ function App(){
  return <Home readerId={hash.startsWith('#post/')?hash.slice(6):null}/>;
 }
 function Home({readerId}) {
- useEffect(()=>{if(readerId){window.scrollTo({top:0,behavior:'instant'});return;}const id=location.hash.slice(1);const frame=requestAnimationFrame(()=>{if(id)document.getElementById(id)?.scrollIntoView()});return()=>cancelAnimationFrame(frame)},[readerId]);
+ const [mobile,setMobile]=useState(()=>matchMedia('(max-width:767px)').matches);
+ useEffect(()=>{const media=matchMedia('(max-width:767px)');const change=()=>setMobile(media.matches);media.addEventListener('change',change);return()=>media.removeEventListener('change',change)},[]);
+ useEffect(()=>{if(readerId){window.scrollTo({top:0,behavior:'instant'});return;}if(matchMedia('(max-width:767px)').matches){window.scrollTo({top:0,behavior:'instant'});return;}const id=location.hash.slice(1);const frame=requestAnimationFrame(()=>{if(id)document.getElementById(id)?.scrollIntoView()});return()=>cancelAnimationFrame(frame)},[readerId]);
 
  const [headerHidden,setHeaderHidden]=useState(false);
 
  const headerRef=useRef(null);
 
  useEffect(()=>{
+  if(mobile){setHeaderHidden(false);return;}
 
   let previous=window.scrollY,anchor=window.scrollY,frame=0;
 
@@ -73,8 +77,9 @@ function Home({readerId}) {
 
   return()=>{window.removeEventListener('scroll',scroll);window.removeEventListener('hashchange',reveal);if(frame)cancelAnimationFrame(frame)};
 
- },[]);
+ },[mobile]);
 
+ if(mobile)return <MobilePage readerId={readerId}/>;
  return <><header ref={headerRef} className={`header smart-header${headerHidden ? ' is-hidden' : ''}`} onFocusCapture={() => setHeaderHidden(false)}><div className="header-inner">
 
   <a className="brand" href="#highlight" aria-label="VCC Awesome home"><img src={`${import.meta.env.BASE_URL}assets/vcc-logo.png`} alt="VCC"/></a>
