@@ -61,7 +61,7 @@ function App() {
 
   <nav id="main-navigation" aria-label="Main navigation"><Navigation/></nav>
 
-  <a className="github-button repo-link" href="https://github.com/mchhui/vcc-szu-awesome" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a>
+  <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a>
 
  </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="姝ｆ枃闈㈡澘"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><section id="posts" className="toolchain-section"><h2>Posts</h2><p className="posts-description">Posts including news, announcements, tech manuals, shared tools and so on are coming soon.</p></section></section></main><div style={{textAlign:"center",padding:"16px"}}><a href="/feed.xml" aria-label="Subscribe to VCC papers via RSS">RSS · Subscribe to papers</a></div><Footer/>
 
