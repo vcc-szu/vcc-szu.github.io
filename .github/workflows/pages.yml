@@ -6,7 +6,7 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   actions: read
   discussions: read
   pages: write
@@ -30,6 +30,18 @@ jobs:
       - run: node scripts/sync-posts.mjs
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Generate awesome README
+        run: node scripts/generate-readme.mjs
+      - name: Commit updated README
+        shell: bash
+        run: |
+          if ! git diff --quiet -- README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "docs: refresh awesome lists"
+            git push origin HEAD:main
+          fi
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
