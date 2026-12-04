@@ -35,7 +35,12 @@ function WechatMenu(){
  </div>;
 }
 
-function App() {
+function App(){
+ const [hash,setHash]=useState(location.hash);
+ useEffect(()=>{const update=()=>{setHash(location.hash);if(location.hash.startsWith('#post/'))window.scrollTo(0,0)};addEventListener('hashchange',update);return()=>removeEventListener('hashchange',update)},[]);
+ return hash.startsWith('#post/')?<Posts readerId={hash.slice(6)}/>:<Home/>;
+}
+function Home() {
 
  const [headerHidden,setHeaderHidden]=useState(false);
 
