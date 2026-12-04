@@ -1,8 +1,9 @@
+import {catalog,topics,tags,access} from './data.js';
 import React,{useEffect,useState} from 'react';
-import catalog from './data/paper_catalog.json';
-import topics from './data/topic.json';
-import tags from './data/tag.json';
-import access from './data/access_type.json';
+
+
+
+
 import {useBrowse,Filters} from './Browse';
 function platform(link){try{const u=new URL(link);let best=null,size=-1;for(const item of Object.values(access))for(const prefix of item.link_prefix||[]){if(!prefix)continue;const v=new URL(prefix);if(u.protocol===v.protocol&&u.hostname.toLowerCase()===v.hostname.toLowerCase()&&u.pathname.startsWith(v.pathname)&&v.pathname.length>size){best=item;size=v.pathname.length}}return best||access.link}catch{return access.link}}
 function ResourceIcon({item}){return item.icon_id && (item.icon_id.startsWith('simple-icons:') || item.icon_id.startsWith('local:')) ? <img className="resource-icon" src={`${import.meta.env.BASE_URL}assets/icons/${item.icon_id.split(':')[1]}.svg`} alt="" aria-hidden="true"/> : <svg className="resource-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg>}

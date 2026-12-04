@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
-const { papers } = JSON.parse(await readFile(new URL('src/data/paper_catalog.json', root), 'utf8'));
+const { papers } = JSON.parse(await readFile(new URL('data/paper_catalog.json', root), 'utf8'));
 const escape = value => String(value ?? '').replace(/[<>&"']/g, c => ({ '<':'&lt;', '>':'&gt;', '&':'&amp;', '"':'&quot;', "'":'&apos;' }[c]));
 const site = 'https://vcc-szu.github.io/';
 const items = [...papers].sort((a,b) => b.year - a.year).map(p => {

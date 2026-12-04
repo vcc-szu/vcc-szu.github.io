@@ -1,5 +1,6 @@
+import {catalog,topics,tags,access} from './data.js';
 import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
-import catalog from './data/paper_catalog.json';import topics from './data/topic.json';import tags from './data/tag.json';
+
 const C=createContext(null);export const useBrowse=()=>useContext(C);
 const empty={q:'',topics:[],tags:[],authors:[],venues:[],years:[]};
 export function BrowseProvider({children}){const [filters,setFilters]=useState(empty),[hash,setHash]=useState(location.hash||'#highlight');useEffect(()=>{const fn=()=>setHash(location.hash||'#highlight');addEventListener('hashchange',fn);return()=>removeEventListener('hashchange',fn)},[]);const filtered=Object.values(filters).some(v=>v.length>0);const groups=[...new Set(catalog.papers.map(p=>p.topic||'unclassified'))];return <C.Provider value={{filters,setFilters,filtered,groups,hash}}>{children}</C.Provider>}
