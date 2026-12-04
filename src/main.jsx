@@ -1,3 +1,4 @@
+import Posts from './Posts';
 import {loadData} from './data.js';
 import React, { useEffect, useRef, useState } from 'react';
 
@@ -77,7 +78,7 @@ function App() {
   <div className="header-actions"><WechatMenu/><a className="github-button repo-link" href="https://vcc.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit VCC laboratory website" title="VCC Home"><LabIcon/><span>VCC Home</span></a><a className="github-button repo-link" href="/feed.xml" aria-label="Subscribe via RSS" title="RSS feed"><RssIcon/><span>RSS</span></a>
   <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a></div>
 
- </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><section id="posts" className="toolchain-section"><h2>Posts</h2><p className="posts-description">Posts including news, announcements, tech manuals, shared tools and so on are coming soon.</p></section></section></main><Footer/>
+ </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><Posts/></section></main><Footer/>
 
  <FloatingBrowse/></>;
 
