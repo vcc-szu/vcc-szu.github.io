@@ -19,6 +19,7 @@ import './footer.css';
 
 
 
+function RssIcon(){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="5" cy="19" r="1" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>}
 function GithubIcon() { return <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.5-.29-5.13-1.25-5.13-5.58 0-1.24.44-2.25 1.17-3.05-.12-.29-.51-1.44.11-3 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.62 1.56.23 2.71.11 3 .73.8 1.17 1.81 1.17 3.05 0 4.34-2.63 5.29-5.14 5.57.4.35.76 1.04.76 2.1v3.08c0 .3.21.65.78.54A11.3 11.3 0 0 0 12 .8Z"/></svg> }
 
 function App() {
@@ -61,9 +62,10 @@ function App() {
 
   <nav id="main-navigation" aria-label="Main navigation"><Navigation/></nav>
 
-  <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a>
+  <div className="header-actions"><a className="github-button repo-link" href="/feed.xml" aria-label="Subscribe via RSS" title="RSS feed"><RssIcon/><span>RSS</span></a>
+  <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a></div>
 
- </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="姝ｆ枃闈㈡澘"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><section id="posts" className="toolchain-section"><h2>Posts</h2><p className="posts-description">Posts including news, announcements, tech manuals, shared tools and so on are coming soon.</p></section></section></main><div style={{textAlign:"center",padding:"16px"}}><a href="/feed.xml" aria-label="Subscribe to VCC papers via RSS">RSS · Subscribe to papers</a></div><Footer/>
+ </div></header><main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><h1 id="highlight" className="i_title"><img src={`${import.meta.env.BASE_URL}assets/tl.png`} alt=""/><span>Welcome to VCC Awesome</span><img src={`${import.meta.env.BASE_URL}assets/tr.png`} alt=""/></h1><Banner/><Papers/><section id="posts" className="toolchain-section"><h2>Posts</h2><p className="posts-description">Posts including news, announcements, tech manuals, shared tools and so on are coming soon.</p></section></section></main><Footer/>
 
  <FloatingBrowse/></>;
 
