@@ -208,3 +208,5 @@ html{scroll-padding-top:100px}
 
 .post-body img{display:block;margin:16px 0;max-width:100%;height:auto}
 @media(max-width:767px){.mobile-content .post-body img{width:100%;height:auto}.mobile-content .post-body pre:has(code.language-plaintext){white-space:pre-wrap;overflow-wrap:anywhere}.mobile-content .post-body pre code.language-plaintext{white-space:pre-wrap}}
+
+.page-window{padding:12px 4px;margin:-12px -4px}.paper-preview>.page-window{padding:0;margin:0}
