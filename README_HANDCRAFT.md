@@ -1,5 +1,5 @@
 <!-- README template: edit prose and headings here.
-{{PAPERS_TABLE}} and {{POSTS_TABLE}} each expand to a generated Markdown table.
+{{AWESOME_TABLE}} and {{POSTS_TABLE}} each expand to a generated Markdown table.
 Place each placeholder exactly once, on its own line. Headings remain editable.
 Generate with node scripts/generate-readme.mjs after syncing posts.
 -->
@@ -11,7 +11,7 @@ Data: data/ (single source). UI: src/. Assets: public/assets/. Scripts: scripts/
 
 Run npm ci then npm run dev. Build: npm run build.
 
-Edit data/paper_catalog.json and dictionaries, preserve paper IDs, and push main to publish. Pages fetches /data/ at runtime. RSS is regenerated from the same data during every build.
+Edit data/awesome.json to maintain Awesome entries in display order. Each entry has an ID, title, short description, tags, and at least one downloadable Code or Dataset resource. Put publication details such as SIGGRAPH 2026 in the description. Give multiple links of the same type distinct labels. Keep existing IDs stable. The website, README, and RSS use the same resource list.
 
 Source repository: https://github.com/vcc-szu/vcc-szu.github.io
 
@@ -24,9 +24,9 @@ Posts may define an optional summary string in data/posts.json. Cards show only 
 
 Run `node scripts/sync-posts.mjs` then `node scripts/generate-readme.mjs` to refresh the tables locally. Edit README_HANDCRAFT.md for README prose and layout. README.md is generated; do not edit it directly.
 
-## Papers
+## Awesome
 
-{{PAPERS_TABLE}}
+{{AWESOME_TABLE}}
 
 ## Posts
 

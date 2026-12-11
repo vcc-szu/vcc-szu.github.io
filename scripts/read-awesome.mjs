@@ -1,0 +1,39 @@
+import {readFile} from 'node:fs/promises';
+import {resourceLabel} from '../src/data.js';
+
+export async function readAwesome() {
+ const entries = JSON.parse(await readFile(new URL('../data/awesome.json', import.meta.url), 'utf8'));
+ if (!Array.isArray(entries)) throw new Error('Awesome data must be an array of resources');
+
+ const ids = new Set();
+ for (const entry of entries) {
+  const {id, title, description, tags, links} = entry;
+  if (!nonempty(id) || ids.has(id)) throw new Error(`Missing or duplicate Awesome ID: ${id}`);
+  ids.add(id);
+
+  if (!nonempty(title) || !nonempty(description)) throw new Error(`Missing title or description for ${id}`);
+  if (!Array.isArray(tags) || !tags.every(nonempty) || new Set(tags.map(tag => tag.toLowerCase())).size !== tags.length) {
+   throw new Error(`Invalid or duplicate tags for ${title}`);
+  }
+  if (!Array.isArray(links) || !links.length) throw new Error(`No Code or Dataset links for ${title}`);
+
+  const urls = new Set();
+  const labels = new Set();
+  for (const link of links) {
+   if (!['code', 'dataset'].includes(link.type) || !nonempty(link.url) || !/^https?:\/\//i.test(link.url)
+     || !URL.canParse(link.url) || (link.label !== undefined && !nonempty(link.label))) {
+    throw new Error(`Invalid Code or Dataset link for ${title}`);
+   }
+   const url = new URL(link.url).href;
+   const label = resourceLabel(link).toLowerCase();
+   if (urls.has(url) || labels.has(label)) throw new Error(`Duplicate URL or resource label for ${title}`);
+   urls.add(url);
+   labels.add(label);
+  }
+ }
+ return entries;
+}
+
+function nonempty(value) {
+ return typeof value === 'string' && value.trim().length > 0;
+}

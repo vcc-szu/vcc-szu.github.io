@@ -1,8 +1,10 @@
-export let catalog,topics,tags,access;
-export async function loadData(){
- [catalog,topics,tags,access]=await Promise.all(['paper_catalog','topic','tag','access_type'].map(async name=>{
- const response=await fetch(`${import.meta.env.BASE_URL}data/${name}.json`);
- if(!response.ok)throw new Error(`Unable to load ${name}`);
+export async function loadData() {
+ const response = await fetch(`${import.meta.env.BASE_URL}data/awesome.json`);
+ if (!response.ok) throw new Error('Unable to load Awesome resources');
  return response.json();
- }));
+}
+
+export function resourceLabel(link) {
+ const type = link.type === 'code' ? 'Code' : 'Dataset';
+ return link.label ? `${type} · ${link.label}` : type;
 }

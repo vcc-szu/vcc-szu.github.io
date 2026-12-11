@@ -11,7 +11,7 @@ import './style.css';
 
 import Footer from './Footer';
 
-import Papers from './Papers';
+import Awesome from './Awesome';
 
 import {BrowseProvider,Navigation} from './Browse';
 
@@ -25,7 +25,19 @@ function GithubIcon() { return <svg viewBox="0 0 24 24" aria-hidden="true"><path
 
 function App(){
  const [hash,setHash]=useState(location.hash);
- useEffect(()=>{const update=()=>{setHash(location.hash);if(location.hash.startsWith('#post/'))window.scrollTo(0,0)};addEventListener('hashchange',update);return()=>removeEventListener('hashchange',update)},[]);
+ useEffect(()=>{
+  const update=()=>{
+   if(location.hash==='#papers'){
+    history.replaceState(history.state,'','#awesome');
+    document.getElementById('awesome')?.scrollIntoView();
+   }
+   setHash(location.hash);
+   if(location.hash.startsWith('#post/'))window.scrollTo(0,0);
+  };
+  update();
+  addEventListener('hashchange',update);
+  return()=>removeEventListener('hashchange',update);
+ },[]);
  return <Home readerId={hash.startsWith('#post/')?hash.slice(6):null}/>;
 }
 function Home({readerId}) {
@@ -69,20 +81,20 @@ function Home({readerId}) {
  if(mobile)return <MobilePage readerId={readerId}/>;
  return <><header ref={headerRef} className={`header smart-header${headerHidden ? ' is-hidden' : ''}`} onFocusCapture={() => setHeaderHidden(false)}><div className="header-inner">
 
-  <a className="brand" href="#papers" aria-label="VCC Awesome home"><img src={`${import.meta.env.BASE_URL}assets/vcc-logo.png`} alt="VCC"/></a>
+  <a className="brand" href="#awesome" aria-label="VCC Awesome home"><img src={`${import.meta.env.BASE_URL}assets/vcc-logo.png`} alt="VCC"/></a>
 
   <nav id="main-navigation" aria-label="Main navigation"><Navigation/></nav>
 
   <div className="header-actions"><a className="github-button repo-link" href="https://vcc.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit VCC laboratory website" title="VCC Home"><LabIcon/><span>VCC Home</span></a><a className="github-button repo-link" href="/feed.xml" aria-label="Subscribe via RSS" title="RSS feed"><RssIcon/><span>RSS</span></a>
   <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a></div>
 
- </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><Papers/><Posts/></section></main>}<Footer/>
+ </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><Awesome/><Posts/></section></main>}<Footer/>
 
  </>;
 
 }
 
-loadData().then(()=>createRoot(document.getElementById('root')).render(<BrowseProvider><App/></BrowseProvider>)).catch(()=>{document.getElementById('root').textContent='Unable to load papers. Please refresh to retry.';});
+loadData().then(entries=>createRoot(document.getElementById('root')).render(<BrowseProvider entries={entries}><App/></BrowseProvider>)).catch(()=>{document.getElementById('root').textContent='Unable to load Awesome resources. Please refresh to retry.';});
 
 
 

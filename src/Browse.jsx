@@ -1,18 +1,16 @@
-import {catalog,topics,tags,access} from './data.js';
-import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
+import React,{createContext,useContext,useEffect,useMemo,useState} from 'react';
 
 const C=createContext(null);export const useBrowse=()=>useContext(C);
-const empty={q:'',topics:[],tags:[],authors:[],venues:[],years:[]};
-export function BrowseProvider({children}){
- const [filters,setFilters]=useState(empty),[hash,setHash]=useState('#papers');
- const filtered=Object.values(filters).some(v=>v.length>0);
- const groups=[...new Set(catalog.papers.map(p=>p.topic||'unclassified'))];
+const emptyFilters={query:'',tags:[]};
+export function BrowseProvider({entries,children}){
+ const [filters,setFilters]=useState(emptyFilters),[hash,setHash]=useState('#awesome');
+ const tagOptions=useMemo(() => [...new Set(entries.flatMap(entry => entry.tags))].sort((a,b) => a.localeCompare(b)), [entries]);
  useEffect(()=>{
   let frame=0;
   const update=()=>{
    frame=0;
    if(location.hash.startsWith('#post/')){setHash('#posts');return;}
-   const targets=[...document.querySelectorAll('#papers,#posts')];
+   const targets=[...document.querySelectorAll('#awesome,#posts')];
    if(!targets.length)return;
    const line=100;
    let active=targets[0];
@@ -29,7 +27,36 @@ export function BrowseProvider({children}){
   schedule();
   return()=>{cancelAnimationFrame(frame);observer.disconnect();mutations.disconnect();removeEventListener('scroll',schedule);removeEventListener('resize',schedule);removeEventListener('hashchange',schedule)};
  },[]);
- return <C.Provider value={{filters,setFilters,filtered,groups,hash}}>{children}</C.Provider>;
+ return <C.Provider value={{entries,filters,setFilters,tagOptions,hash}}>{children}</C.Provider>;
 }
-export function Navigation(){const {hash}=useBrowse();return <>{[['papers','PAPERS'],['posts','POSTS']].map(([id,name])=><a key={id} href={'#'+id} className={hash==='#'+id?'active':''} aria-current={hash==='#'+id?'location':undefined}>{name}</a>)}</>}
-export function Filters(){const {filters:f,setFilters}=useBrowse();const toggle=(key,value)=>setFilters(old=>({...old,[key]:old[key].includes(value)?old[key].filter(x=>x!==value):[...old[key],value]}));const lists={topics:[...Object.entries(topics).map(([id,t])=>[id,t.name]),['unclassified','Unclassified']],tags:Object.entries(tags).map(([id,t])=>[id,t.name]),authors:[...new Set(catalog.papers.flatMap(p=>p.authors))].sort().map(x=>[x,x]),venues:[...new Set(catalog.papers.map(p=>p.venue))].sort().map(x=>[x,x]),years:[...new Set(catalog.papers.map(p=>String(p.year)))].sort().reverse().map(x=>[x,x])};return <div className="browse-filters"><input aria-label="Search papers" type="search" placeholder="Search title, author, venue…" value={f.q} onChange={e=>setFilters({...f,q:e.target.value})}/>{Object.entries(lists).map(([key,items])=><details key={key}><summary>{key} {f[key].length>0&&`(${f[key].length})`}</summary><div className="filter-options">{items.map(([id,name])=><label key={id}><input type="checkbox" checked={f[key].includes(id)} onChange={()=>toggle(key,id)}/>{name}</label>)}</div></details>)}<button onClick={()=>setFilters({...empty})}>Reset</button></div>}
+export function Navigation(){
+ const {hash}=useBrowse();
+ return <>{[['awesome','AWESOME'],['posts','POSTS']].map(([id,name])=>{
+  const active=hash==='#'+id;
+  return <a key={id} href={'#'+id} className={active?'active':''} aria-current={active?'location':undefined}>{name}</a>;
+ })}</>;
+}
+
+export function Filters(){
+ const {filters,setFilters,tagOptions}=useBrowse();
+ const toggle=tag=>setFilters(current=>({
+  ...current,
+  tags:current.tags.includes(tag)?current.tags.filter(value=>value!==tag):[...current.tags,tag]
+ }));
+ const search=event=>{
+  const query=event.target.value;
+  setFilters(current=>({...current,query}));
+ };
+ return <div className="browse-filters">
+  <input aria-label="Search Awesome" type="search" placeholder="Search title, description, tags…" value={filters.query} onChange={search}/>
+  <details>
+   <summary>Tags{filters.tags.length>0&&` (${filters.tags.length})`}</summary>
+   <div className="filter-options">
+    {tagOptions.map(tag=><label key={tag}>
+     <input type="checkbox" checked={filters.tags.includes(tag)} onChange={()=>toggle(tag)}/> {tag}
+    </label>)}
+   </div>
+  </details>
+  <button type="button" onClick={()=>setFilters(emptyFilters)}>Clear filters</button>
+ </div>;
+}
