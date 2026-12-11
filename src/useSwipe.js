@@ -10,7 +10,7 @@ export default function useSwipe(onSwipe){
   const commit=!cancel&&point.horizontal&&Math.abs(dx)>Math.min(70,point.width*.18)&&Math.abs(dx)>Math.abs(dy)*1.4;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(point.horizontal)blocked.current=true;
-  if(commit&&!point.carousel&&!reduced){
+  if(commit&&!reduced){
    const direction=dx<0?1:-1;
    point.visual.style.transition='translate 130ms ease-out, opacity 130ms ease-out';
    point.visual.style.translate=`${-direction*point.width*.18}px 0`;
@@ -23,8 +23,8 @@ export default function useSwipe(onSwipe){
   }
  };
  return {
- onPointerDown:e=>{if(e.button!==0||timer.current||e.target.closest('input,textarea,select'))return;const visual=e.currentTarget.querySelector('.banner-track')||e.currentTarget.querySelector(':scope > img')||e.currentTarget;start.current={x:e.clientX,y:e.clientY,id:e.pointerId,visual,width:e.currentTarget.clientWidth,transition:visual.style.transition,carousel:visual.classList.contains('banner-track'),horizontal:false};blocked.current=false},
- onPointerMove:e=>{const p=start.current;if(!p||p.id!==e.pointerId)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;if(!p.horizontal){if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){reset(p);start.current=null;return}if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy)*1.4)return;p.horizontal=true;e.currentTarget.setPointerCapture(e.pointerId)}p.visual.style.transition='none';p.visual.style.translate=`${dx*(p.carousel?1:.55)}px 0`;},
+ onPointerDown:e=>{if(e.button!==0||timer.current||e.target.closest('input,textarea,select'))return;const visual=e.currentTarget.querySelector(':scope > img')||e.currentTarget;start.current={x:e.clientX,y:e.clientY,id:e.pointerId,visual,width:e.currentTarget.clientWidth,transition:visual.style.transition,horizontal:false};blocked.current=false},
+ onPointerMove:e=>{const p=start.current;if(!p||p.id!==e.pointerId)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;if(!p.horizontal){if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){reset(p);start.current=null;return}if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy)*1.4)return;p.horizontal=true;e.currentTarget.setPointerCapture(e.pointerId)}p.visual.style.transition='none';p.visual.style.translate=`${dx*.55}px 0`;},
  onPointerUp:e=>finish(e),
  onPointerCancel:e=>finish(e,true),
  onPointerLeave:e=>{if(e.pointerType==='mouse'&&start.current&&!e.currentTarget.hasPointerCapture(e.pointerId))finish(e,true)},
