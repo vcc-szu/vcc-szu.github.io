@@ -1,6 +1,6 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {resourceLabel} from './data.js';
-import {Filters, useBrowse} from './Browse';
+import {AwesomeSearch, TagFilters, useBrowse} from './Browse';
 import Pagination from './Pagination';
 import PageTrack from './PageTrack';
 import './awesome.css';
@@ -129,11 +129,12 @@ export default function Awesome({mobile = false}) {
  return <section id="awesome" className="awesome-section" aria-labelledby="awesome-title">
   <div className="awesome-heading">
    <h2 id="awesome-title">Awesome <span>{results.length}</span></h2>
+   <AwesomeSearch/>
    <div className="section-actions">
     <Pagination page={currentPage} total={results.length} pageSize={pageSize} onChange={setPage} label="Awesome"/>
    </div>
   </div>
-  <Filters/>
+  <TagFilters/>
   {hasResults && (mobile
    ? <PageTrack key={JSON.stringify(filters)} page={currentPage} pages={pages} onChange={setPage} renderPage={renderPage}/>
    : renderPage(currentPage))}

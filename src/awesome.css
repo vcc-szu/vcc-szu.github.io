@@ -3,12 +3,11 @@
 }
 
 .awesome-heading {
- display: flex;
- flex-wrap: wrap;
+ display: grid;
+ grid-template-columns: minmax(max-content, 1fr) minmax(0, 248px) auto;
  align-items: center;
- justify-content: space-between;
  gap: 12px;
- margin-bottom: 24px;
+ margin-bottom: 12px;
 }
 
 .awesome-heading h2 {
@@ -26,20 +25,11 @@
  font-weight: 400;
 }
 
-.awesome-filters {
- display: grid;
- grid-template-areas: "tags search";
- grid-template-columns: minmax(0, 1fr) minmax(180px, 248px);
- align-items: start;
- gap: 16px;
- margin-bottom: 18px;
-}
-
 .awesome-search {
- grid-area: search;
+ display: block;
  width: 100%;
- min-height: 38px;
- padding: 7px 11px;
+ min-height: 36px;
+ padding: 6px 10px;
  border: 1px solid #dfd4db;
  border-radius: 8px;
  background: #fff;
@@ -54,28 +44,57 @@
 }
 
 .awesome-tag-filters {
- grid-area: tags;
  display: flex;
  flex-wrap: wrap;
  align-content: flex-start;
- gap: 6px;
- max-block-size: 114px;
+ gap: 4px;
+ max-block-size: 92px;
  overflow: auto;
- padding: 3px 6px 3px 3px;
- scrollbar-width: thin;
- scrollbar-color: #c7b6c0 transparent;
+ margin-bottom: 16px;
+ padding: 3px 8px 3px 3px;
+}
+
+.awesome-tag-filters::-webkit-scrollbar {
+ width: 9px;
+}
+
+.awesome-tag-filters::-webkit-scrollbar-button {
+ display: none;
+}
+
+.awesome-tag-filters::-webkit-scrollbar-track {
+ border-radius: 999px;
+ background: #f4edf1;
+}
+
+.awesome-tag-filters::-webkit-scrollbar-thumb {
+ min-height: 18px;
+ border: 2px solid #f4edf1;
+ border-radius: 999px;
+ background: #b57898;
+}
+
+.awesome-tag-filters::-webkit-scrollbar-thumb:hover {
+ background: #930040;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+ .awesome-tag-filters {
+  scrollbar-width: thin;
+  scrollbar-color: #b57898 #f4edf1;
+ }
 }
 
 .awesome-tag-filters button {
  max-inline-size: 100%;
- min-height: 32px;
- padding: 5px 10px;
+ min-height: 26px;
+ padding: 3px 8px;
  border: 1px solid #e8e0e5;
  border-radius: 999px;
  background: #faf7f9;
  color: #50454c;
  font: inherit;
- font-size: 13px;
+ font-size: 12px;
  line-height: 1.35;
  overflow-wrap: anywhere;
  cursor: pointer;
@@ -278,22 +297,32 @@
  }
 
  .awesome-heading {
-  margin-bottom: 16px;
+  grid-template-columns: max-content minmax(0, 1fr) auto;
+  gap: 8px;
+  margin-bottom: 8px;
  }
 
  .awesome-heading h2 {
-  padding-left: 10px;
-  font-size: 20px;
+  padding-left: 8px;
+  font-size: clamp(16px, 5vw, 20px);
  }
 
- .awesome-filters {
-  grid-template-areas: "search" "tags";
-  grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
+ .awesome-heading h2 span {
+  margin-left: 4px;
+  font-size: 12px;
+ }
+
+ .awesome-tag-filters {
+  max-block-size: 98px;
   margin-bottom: 14px;
  }
 
+ .awesome-tag-filters button {
+  min-height: 28px;
+ }
+
  .awesome-search {
+  padding-inline: 8px;
   font-size: 16px;
  }
 

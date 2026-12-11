@@ -37,23 +37,27 @@ export function Navigation(){
  })}</>;
 }
 
-export function Filters(){
+export function AwesomeSearch(){
+ const {filters,setFilters}=useBrowse();
+ const search=event=>{
+  const query=event.target.value;
+  setFilters(current=>({...current,query}));
+ };
+ return <div role="search" aria-label="Awesome resources">
+  <input className="awesome-search" aria-label="Search Awesome" type="search" placeholder="Search…" value={filters.query} onChange={search}/>
+ </div>;
+}
+
+export function TagFilters(){
  const {filters,setFilters,tagOptions}=useBrowse();
  const toggle=tag=>setFilters(current=>({
   ...current,
   tags:current.tags.includes(tag)?current.tags.filter(value=>value!==tag):[...current.tags,tag]
  }));
- const search=event=>{
-  const query=event.target.value;
-  setFilters(current=>({...current,query}));
- };
- return <div className="awesome-filters" role="search" aria-label="Awesome resources">
-  <input className="awesome-search" aria-label="Search Awesome" type="search" placeholder="Search Awesome…" value={filters.query} onChange={search}/>
-  <div className="awesome-tag-filters" role="group" aria-label="Filter by tag">
-   <button type="button" aria-pressed={filters.tags.length===0}
-    onClick={()=>setFilters(current=>current.tags.length?{...current,tags:[]}:current)}>All tags</button>
-   {tagOptions.map(tag=><button key={tag} type="button" aria-pressed={filters.tags.includes(tag)}
-    onClick={()=>toggle(tag)}>{tag}</button>)}
-  </div>
+ return <div className="awesome-tag-filters" role="group" aria-label="Filter by tag">
+  <button type="button" aria-pressed={filters.tags.length===0}
+   onClick={()=>setFilters(current=>current.tags.length?{...current,tags:[]}:current)}>All tags</button>
+  {tagOptions.map(tag=><button key={tag} type="button" aria-pressed={filters.tags.includes(tag)}
+   onClick={()=>toggle(tag)}>{tag}</button>)}
  </div>;
 }
