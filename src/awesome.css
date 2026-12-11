@@ -33,9 +33,11 @@
 }
 
 .awesome-card {
+ --access-overlap: 8px;
  display: flex;
  min-width: 0;
  flex-direction: column;
+ isolation: isolate;
 }
 
 .awesome-card-panel,
@@ -45,6 +47,8 @@
 }
 
 .awesome-card-panel {
+ position: relative;
+ z-index: 1;
  flex: 1;
  overflow: hidden;
  border: 1px solid #ebe5e8;
@@ -98,7 +102,7 @@
 .awesome-card-actions {
  display: flex;
  justify-content: flex-end;
- padding-block-start: 6px;
+ margin-block-start: calc(-1 * var(--access-overlap));
  padding-inline-end: 12px;
 }
 
@@ -130,8 +134,8 @@
  align-items: center;
  justify-content: center;
  min-width: 76px;
- min-height: 40px;
- padding: 6px 12px;
+ min-height: calc(40px + var(--access-overlap));
+ padding: calc(6px + var(--access-overlap)) 12px 6px;
  border: 0;
  background: #930040;
  color: #fff;
@@ -195,13 +199,6 @@
 
 .awesome-empty {
  margin: 24px 0;
-}
-
-@media (min-width: 768px) {
- .awesome-preview figcaption {
-  -webkit-text-stroke: 1px #fff;
-  paint-order: stroke fill;
- }
 }
 
 @media (max-width: 767px) {
