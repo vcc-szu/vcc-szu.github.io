@@ -1,5 +1,5 @@
 import {readFile, stat} from 'node:fs/promises';
-import {resourceLabel} from '../src/data.js';
+import {awesomeTopics, resourceLabel} from '../src/data.js';
 
 const publicRoot = new URL('../public/', import.meta.url);
 const assetsRoot = new URL('assets/', publicRoot);
@@ -7,14 +7,19 @@ const assetsRoot = new URL('assets/', publicRoot);
 export async function readAwesome() {
  const entries = JSON.parse(await readFile(new URL('../data/awesome.json', import.meta.url), 'utf8'));
  if (!Array.isArray(entries)) throw new Error('Awesome data must be an array of resources');
+ const {pinnedTags, previewTagCount} = JSON.parse(await readFile(new URL('../data/awesome_filters.json', import.meta.url), 'utf8'));
+ if (!Array.isArray(pinnedTags) || !pinnedTags.every(nonempty) || !Number.isSafeInteger(previewTagCount) || previewTagCount < 0) {
+  throw new Error('Expected pinnedTags and a nonnegative previewTagCount in awesome_filters.json');
+ }
 
  const ids = new Set();
  for (const entry of entries) {
-  const {id, title, description, time, image, tags, links} = entry;
+  const {id, title, description, topic, time, image, tags, links} = entry;
   if (!nonempty(id) || ids.has(id)) throw new Error(`Missing or duplicate Awesome ID: ${id}`);
   ids.add(id);
 
   if (!nonempty(title) || !nonempty(description)) throw new Error(`Missing title or description for ${id}`);
+  if (!awesomeTopics.includes(topic)) throw new Error(`Expected one Awesome topic for ${title}`);
   if (!validTime(time)) throw new Error(`Expected a year or ISO date for ${title}`);
   const preview = nonempty(image) && image.startsWith('assets/') ? new URL(image, publicRoot) : null;
   if (!preview?.href.startsWith(assetsRoot.href) || !(await stat(preview).catch(() => null))?.isFile()) {

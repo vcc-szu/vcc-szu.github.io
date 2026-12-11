@@ -50,45 +50,16 @@
 }
 
 .awesome-tag-filters {
+ display: grid;
+ gap: 6px;
+ margin-bottom: 16px;
+ padding: 3px;
+}
+
+.awesome-filter-pills {
  display: flex;
  flex-wrap: wrap;
- align-content: flex-start;
  gap: 4px;
- max-block-size: 92px;
- overflow: auto;
- margin-bottom: 16px;
- padding: 3px 8px 3px 3px;
-}
-
-.awesome-tag-filters::-webkit-scrollbar {
- width: 9px;
-}
-
-.awesome-tag-filters::-webkit-scrollbar-button {
- display: none;
-}
-
-.awesome-tag-filters::-webkit-scrollbar-track {
- border-radius: 999px;
- background: #f4edf1;
-}
-
-.awesome-tag-filters::-webkit-scrollbar-thumb {
- min-height: 18px;
- border: 2px solid #f4edf1;
- border-radius: 999px;
- background: #b57898;
-}
-
-.awesome-tag-filters::-webkit-scrollbar-thumb:hover {
- background: #930040;
-}
-
-@supports not selector(::-webkit-scrollbar) {
- .awesome-tag-filters {
-  scrollbar-width: thin;
-  scrollbar-color: #b57898 #f4edf1;
- }
 }
 
 .awesome-tag-filters button {
@@ -120,6 +91,11 @@
 .awesome-tag-filters button:focus-visible {
  outline: 2px solid #930040;
  outline-offset: 1px;
+}
+
+.awesome-tag-filters .awesome-more-tags {
+ color: #930040;
+ font-weight: 600;
 }
 
 .awesome-grid {
@@ -349,7 +325,6 @@
  }
 
  .awesome-tag-filters {
-  max-block-size: 98px;
   margin-bottom: 14px;
  }
 

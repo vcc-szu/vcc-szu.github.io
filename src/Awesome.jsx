@@ -111,6 +111,7 @@ export default function Awesome({mobile = false}) {
  const gridRef = useRef(null);
  const words = filters.query.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const results = entries.filter(entry => {
+  if (filters.topic && entry.topic !== filters.topic) return false;
   if (filters.tags.length && !entry.tags.some(tag => filters.tags.includes(tag))) return false;
   const text = [entry.title, entry.description, ...entry.tags].join(' ').toLowerCase();
   return words.every(word => text.includes(word));
