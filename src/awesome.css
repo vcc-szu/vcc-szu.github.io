@@ -38,13 +38,17 @@
  flex-direction: column;
 }
 
+.awesome-card-panel,
+.awesome-access {
+ border-radius: 10px;
+ box-shadow: 0 2px 8px #37202c0a;
+}
+
 .awesome-card-panel {
  flex: 1;
  overflow: hidden;
  border: 1px solid #ebe5e8;
- border-radius: 10px;
  background: #fff;
- box-shadow: 0 2px 8px #37202c0a;
 }
 
 .awesome-preview {
@@ -94,6 +98,7 @@
 .awesome-card-actions {
  display: flex;
  justify-content: flex-end;
+ padding-block-start: 6px;
  padding-inline-end: 12px;
 }
 
@@ -121,16 +126,14 @@
 }
 
 .awesome-access {
- position: relative;
- isolation: isolate;
  display: inline-flex;
  align-items: center;
  justify-content: center;
  min-width: 76px;
  min-height: 40px;
- padding: 5px 12px 11px;
+ padding: 6px 12px;
  border: 0;
- background: transparent;
+ background: #930040;
  color: #fff;
  font-family: inherit;
  font-size: 14px;
@@ -140,16 +143,7 @@
  cursor: pointer;
 }
 
-.awesome-access::before {
- content: "";
- position: absolute;
- inset: 0;
- z-index: -1;
- background: #930040;
- clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 6px), 0 100%);
-}
-
-.awesome-access:hover::before {
+.awesome-access:hover {
  background: #740033;
 }
 
