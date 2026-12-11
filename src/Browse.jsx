@@ -4,6 +4,7 @@ const C=createContext(null);export const useBrowse=()=>useContext(C);
 const emptyFilters={query:'',tags:[]};
 export function BrowseProvider({entries,children}){
  const [filters,setFilters]=useState(emptyFilters),[hash,setHash]=useState('#awesome');
+ const [sort,setSort]=useState('newest');
  const tagOptions=useMemo(() => [...new Set(entries.flatMap(entry => entry.tags))].sort((a,b) => a.localeCompare(b)), [entries]);
  useEffect(()=>{
   let frame=0;
@@ -27,7 +28,7 @@ export function BrowseProvider({entries,children}){
   schedule();
   return()=>{cancelAnimationFrame(frame);observer.disconnect();mutations.disconnect();removeEventListener('scroll',schedule);removeEventListener('resize',schedule);removeEventListener('hashchange',schedule)};
  },[]);
- return <C.Provider value={{entries,filters,setFilters,tagOptions,hash}}>{children}</C.Provider>;
+ return <C.Provider value={{entries,filters,setFilters,sort,setSort,tagOptions,hash}}>{children}</C.Provider>;
 }
 export function Navigation(){
  const {hash}=useBrowse();

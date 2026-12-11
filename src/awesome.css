@@ -4,7 +4,7 @@
 
 .awesome-heading {
  display: grid;
- grid-template-columns: minmax(max-content, 1fr) minmax(0, 248px) auto;
+ grid-template-columns: minmax(max-content, 1fr) auto minmax(0, 248px) auto;
  align-items: center;
  gap: 12px;
  margin-bottom: 12px;
@@ -25,7 +25,8 @@
  font-weight: 400;
 }
 
-.awesome-search {
+.awesome-search,
+.awesome-sort select {
  display: block;
  width: 100%;
  min-height: 36px;
@@ -38,7 +39,12 @@
  font-size: 14px;
 }
 
-.awesome-search:focus-visible {
+.awesome-sort > span {
+ display: none;
+}
+
+.awesome-search:focus-visible,
+.awesome-sort select:focus-visible {
  outline: 2px solid #930040;
  outline-offset: 2px;
 }
@@ -297,8 +303,8 @@
  }
 
  .awesome-heading {
-  grid-template-columns: max-content minmax(0, 1fr) auto;
-  gap: 8px;
+  grid-template-columns: max-content auto minmax(0, 1fr) auto;
+  gap: 6px;
   margin-bottom: 8px;
  }
 
@@ -310,6 +316,36 @@
  .awesome-heading h2 span {
   margin-left: 4px;
   font-size: 12px;
+ }
+
+ .awesome-sort {
+  position: relative;
+  display: grid;
+  width: 34px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #dfd4db;
+  border-radius: 8px;
+  background: #fff;
+  color: #930040;
+ }
+
+ .awesome-sort > span {
+  display: block;
+  font-size: 17px;
+ }
+
+ .awesome-sort select {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  font-size: 16px;
+  opacity: 0;
+ }
+
+ .awesome-sort:focus-within {
+  outline: 2px solid #930040;
+  outline-offset: 2px;
  }
 
  .awesome-tag-filters {
@@ -340,5 +376,16 @@
   padding: 16px 8px 7px;
   font-size: 11px;
   font-weight: 400;
+ }
+}
+
+@media (max-width: 360px) {
+ .awesome-heading h2 span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
  }
 }

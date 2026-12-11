@@ -10,11 +10,12 @@ export async function readAwesome() {
 
  const ids = new Set();
  for (const entry of entries) {
-  const {id, title, description, image, tags, links} = entry;
+  const {id, title, description, time, image, tags, links} = entry;
   if (!nonempty(id) || ids.has(id)) throw new Error(`Missing or duplicate Awesome ID: ${id}`);
   ids.add(id);
 
   if (!nonempty(title) || !nonempty(description)) throw new Error(`Missing title or description for ${id}`);
+  if (!validTime(time)) throw new Error(`Expected a year or ISO date for ${title}`);
   const preview = nonempty(image) && image.startsWith('assets/') ? new URL(image, publicRoot) : null;
   if (!preview?.href.startsWith(assetsRoot.href) || !(await stat(preview).catch(() => null))?.isFile()) {
    throw new Error(`Missing or invalid preview image for ${title}`);
@@ -43,4 +44,10 @@ export async function readAwesome() {
 
 function nonempty(value) {
  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function validTime(time) {
+ if (typeof time !== 'string' || !/^\d{4}(?:-\d{2}-\d{2})?$/.test(time)) return false;
+ const date = new Date(time);
+ return Number.isFinite(date.getTime()) && date.toISOString().startsWith(time);
 }

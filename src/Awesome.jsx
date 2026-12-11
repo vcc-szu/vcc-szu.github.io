@@ -5,6 +5,19 @@ import Pagination from './Pagination';
 import PageTrack from './PageTrack';
 import './awesome.css';
 
+const titleOrder = new Intl.Collator('en', {sensitivity: 'base', numeric: true});
+
+function compareTime(a, b, direction) {
+ if (!a.time || !b.time) return Number(Boolean(b.time)) - Number(Boolean(a.time));
+ return direction * a.time.localeCompare(b.time);
+}
+
+const sorters = {
+ title: (a, b) => titleOrder.compare(a.title, b.title),
+ newest: (a, b) => compareTime(a, b, -1),
+ oldest: (a, b) => compareTime(a, b, 1)
+};
+
 function Access({title, links}) {
  const menuId = useId();
  const button = useRef(null);
@@ -92,7 +105,7 @@ function AwesomeCard({entry}) {
 }
 
 export default function Awesome({mobile = false}) {
- const {entries, filters} = useBrowse();
+ const {entries, filters, sort, setSort} = useBrowse();
  const [page, setPage] = useState(1);
  const [desktopPageSize, setDesktopPageSize] = useState(6);
  const gridRef = useRef(null);
@@ -101,7 +114,7 @@ export default function Awesome({mobile = false}) {
   if (filters.tags.length && !entry.tags.some(tag => filters.tags.includes(tag))) return false;
   const text = [entry.title, entry.description, ...entry.tags].join(' ').toLowerCase();
   return words.every(word => text.includes(word));
- });
+ }).sort(sorters[sort]);
  const hasResults = results.length > 0;
  const pageSize = mobile ? 4 : desktopPageSize;
  const pages = Math.max(1, Math.ceil(results.length / pageSize));
@@ -120,7 +133,7 @@ export default function Awesome({mobile = false}) {
   measure();
   return () => observer.disconnect();
  }, [mobile, hasResults]);
- useEffect(() => setPage(1), [filters, pageSize]);
+ useEffect(() => setPage(1), [filters, pageSize, sort]);
 
  const renderPage = n => <div className="awesome-grid" ref={mobile ? undefined : gridRef}>
   {results.slice((n - 1) * pageSize, n * pageSize).map(entry => <AwesomeCard key={entry.id} entry={entry}/>)}
@@ -129,6 +142,14 @@ export default function Awesome({mobile = false}) {
  return <section id="awesome" className="awesome-section" aria-labelledby="awesome-title">
   <div className="awesome-heading">
    <h2 id="awesome-title">Awesome <span>{results.length}</span></h2>
+   <div className="awesome-sort">
+    <span aria-hidden="true">⇅</span>
+    <select aria-label="Sort Awesome" value={sort} onChange={event => setSort(event.target.value)}>
+     <option value="title">A–Z</option>
+     <option value="newest">Newest first</option>
+     <option value="oldest">Oldest first</option>
+    </select>
+   </div>
    <AwesomeSearch/>
    <div className="section-actions">
     <Pagination page={currentPage} total={results.length} pageSize={pageSize} onChange={setPage} label="Awesome"/>
@@ -136,7 +157,7 @@ export default function Awesome({mobile = false}) {
   </div>
   <TagFilters/>
   {hasResults && (mobile
-   ? <PageTrack key={JSON.stringify(filters)} page={currentPage} pages={pages} onChange={setPage} renderPage={renderPage}/>
+   ? <PageTrack key={sort + JSON.stringify(filters)} page={currentPage} pages={pages} onChange={setPage} renderPage={renderPage}/>
    : renderPage(currentPage))}
   {!hasResults && <p className="awesome-empty" role="status">No matching resources. Try a different search or clear the filters.</p>}
  </section>;
