@@ -47,16 +47,13 @@ export function Filters(){
   const query=event.target.value;
   setFilters(current=>({...current,query}));
  };
- return <div className="browse-filters">
-  <input aria-label="Search Awesome" type="search" placeholder="Search title, description, tags…" value={filters.query} onChange={search}/>
-  <details>
-   <summary>Tags{filters.tags.length>0&&` (${filters.tags.length})`}</summary>
-   <div className="filter-options">
-    {tagOptions.map(tag=><label key={tag}>
-     <input type="checkbox" checked={filters.tags.includes(tag)} onChange={()=>toggle(tag)}/> {tag}
-    </label>)}
-   </div>
-  </details>
-  <button type="button" onClick={()=>setFilters(emptyFilters)}>Clear filters</button>
+ return <div className="awesome-filters" role="search" aria-label="Awesome resources">
+  <input className="awesome-search" aria-label="Search Awesome" type="search" placeholder="Search Awesome…" value={filters.query} onChange={search}/>
+  <div className="awesome-tag-filters" role="group" aria-label="Filter by tag">
+   <button type="button" aria-pressed={filters.tags.length===0}
+    onClick={()=>setFilters(current=>current.tags.length?{...current,tags:[]}:current)}>All tags</button>
+   {tagOptions.map(tag=><button key={tag} type="button" aria-pressed={filters.tags.includes(tag)}
+    onClick={()=>toggle(tag)}>{tag}</button>)}
+  </div>
  </div>;
 }

@@ -1,7 +1,6 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {resourceLabel} from './data.js';
 import {Filters, useBrowse} from './Browse';
-import FilterPopover from './FilterPopover';
 import Pagination from './Pagination';
 import PageTrack from './PageTrack';
 import './awesome.css';
@@ -131,13 +130,10 @@ export default function Awesome({mobile = false}) {
   <div className="awesome-heading">
    <h2 id="awesome-title">Awesome <span>{results.length}</span></h2>
    <div className="section-actions">
-    <FilterPopover className="awesome-filter-popover">
-     <summary>Search &amp; Filter{(words.length > 0 || filters.tags.length > 0) && ' ●'}</summary>
-     <Filters/>
-    </FilterPopover>
     <Pagination page={currentPage} total={results.length} pageSize={pageSize} onChange={setPage} label="Awesome"/>
    </div>
   </div>
+  <Filters/>
   {hasResults && (mobile
    ? <PageTrack key={JSON.stringify(filters)} page={currentPage} pages={pages} onChange={setPage} renderPage={renderPage}/>
    : renderPage(currentPage))}
