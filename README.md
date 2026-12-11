@@ -25,6 +25,7 @@ Run `node scripts/sync-posts.mjs` then `node scripts/generate-readme.mjs` to ref
 | Title | Description | Tags | Access |
 | --- | --- | --- | --- |
 | Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation | ICML 2026 | 3D Scene Understanding · 3D Question Answering | [Code](https://github.com/alivecat05/KeyVT) |
+| Tail Cues, Principal Corrections: Plug-and-Play Rectification for Open-Set Test-Time Adaptation | NeurIPS 2026 | Robust Learning &amp; Domain Adaptation · Test-Time Adaptation | [Code](https://github.com/ekyle0522/TALOR) |
 | SynMVCrowd: A Large Synthetic Benchmark for Multi-View Crowd Counting and Localization | IJCV 2026 | Crowd Analysis · Crowd Counting · Crowd Localization · Benchmark · Dataset | [Code](https://github.com/zqyq/SynMVCrowd) |
 | StrokeFusion: Vector Sketch Generation via Joint Stroke-UDF Encoding and Latent Sequence Diffusion | AAAI 2026 | Image Generation &amp; Editing · Sketch Generation · Diffusion Models | [Code](https://github.com/doudin404/StrokeFusion) |
 | SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space | ACM SIGGRAPH Asia 2026 | Image Generation &amp; Editing · Sketch Generation · Zero-Shot Learning | [Code](https://github.com/doudin404/SketchFlow) |

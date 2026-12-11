@@ -15,6 +15,21 @@
     ]
   },
   {
+    "id": "b5a92688-2316-5dbb-8b56-2a6def60c3ba",
+    "title": "Tail Cues, Principal Corrections: Plug-and-Play Rectification for Open-Set Test-Time Adaptation",
+    "description": "NeurIPS 2026",
+    "tags": [
+      "Robust Learning & Domain Adaptation",
+      "Test-Time Adaptation"
+    ],
+    "links": [
+      {
+        "type": "code",
+        "url": "https://github.com/ekyle0522/TALOR"
+      }
+    ]
+  },
+  {
     "id": "acc4f485-e9a5-52ae-83ce-6811ec8a4354",
     "title": "SynMVCrowd: A Large Synthetic Benchmark for Multi-View Crowd Counting and Localization",
     "description": "IJCV 2026",
