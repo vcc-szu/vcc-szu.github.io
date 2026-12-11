@@ -51,13 +51,13 @@ function Access({title, links}) {
 
  if (links.length === 1) {
   return <a className="awesome-access" href={links[0].url} target="_blank" rel="noopener noreferrer" aria-label={accessibleLabel}>
-   Access <span aria-hidden="true">↗</span>
+   Access
   </a>;
  }
 
  return <>
   <button ref={button} type="button" className="awesome-access" popoverTarget={menuId} aria-label={accessibleLabel}>
-   Access <span aria-hidden="true">▴</span>
+   Access
   </button>
   <div ref={menu} id={menuId} popover="auto" className="awesome-access-options" aria-label={accessibleLabel}
    onPointerDown={event => event.stopPropagation()}>

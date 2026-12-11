@@ -56,16 +56,18 @@
  display: block;
  width: 100%;
  height: 100%;
- object-fit: contain;
+ object-fit: cover;
+ object-position: center;
 }
 
 .awesome-preview figcaption {
  position: absolute;
  inset: auto 0 0;
  padding: 18px 12px 8px;
- background: linear-gradient(transparent, #000c);
- color: #fff;
- font-size: 13px;
+ background: linear-gradient(transparent, #fff 76%);
+ color: #930040;
+ font-size: 12px;
+ font-weight: 600;
  line-height: 1.4;
  overflow-wrap: anywhere;
 }
@@ -120,7 +122,6 @@
 .awesome-access {
  display: inline-flex;
  align-items: center;
- gap: 8px;
  min-height: 38px;
  padding: 6px 12px;
  border: 1px solid #e8d5de;
@@ -209,13 +210,12 @@
   aspect-ratio: 4/3;
  }
 
- .awesome-preview img {
-  object-fit: cover;
- }
-
  .awesome-preview figcaption {
   padding: 16px 8px 7px;
-  font-size: 12px;
+  background: linear-gradient(transparent, #000b);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 400;
  }
 
  .awesome-card-body {
