@@ -1,8 +1,8 @@
 [
   {
     "id": "paper-to-mobile-epub",
-    "title": "paper-to-mobile-epub",
-    "description": "将论文 PDF 重排为适合手机连续阅读的单栏 EPUB",
+    "title": "Paper-to-Mobile-EPUB: Reflowing Research PDFs for Mobile Reading",
+    "description": "Codex Skill · PDF to EPUB",
     "image": "assets/skills/paper-to-mobile-epub.jpg",
     "tags": [
       "Skill"

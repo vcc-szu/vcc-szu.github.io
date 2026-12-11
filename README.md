@@ -24,7 +24,7 @@ Run `node scripts/sync-posts.mjs` then `node scripts/generate-readme.mjs` to ref
 
 | Title | Description | Tags | Access |
 | --- | --- | --- | --- |
-| paper-to-mobile-epub | 将论文 PDF 重排为适合手机连续阅读的单栏 EPUB | Skill | [Code](https://github.com/vcc-szu/SKILL-MD/tree/main/paper-to-mobile-epub) |
+| Paper-to-Mobile-EPUB: Reflowing Research PDFs for Mobile Reading | Codex Skill · PDF to EPUB | Skill | [Code](https://github.com/vcc-szu/SKILL-MD/tree/main/paper-to-mobile-epub) |
 | Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation | ICML 2026 | 3D Scene Understanding · 3D Question Answering | [Code](https://github.com/alivecat05/KeyVT) |
 | Tail Cues, Principal Corrections: Plug-and-Play Rectification for Open-Set Test-Time Adaptation | NeurIPS 2026 | Robust Learning &amp; Domain Adaptation · Test-Time Adaptation | [Code](https://github.com/ekyle0522/TALOR) |
 | SynMVCrowd: A Large Synthetic Benchmark for Multi-View Crowd Counting and Localization | IJCV 2026 | Crowd Analysis · Crowd Counting · Crowd Localization · Benchmark · Dataset | [Code](https://github.com/zqyq/SynMVCrowd) |
