@@ -3,6 +3,7 @@
     "id": "dc185460-2389-591d-840c-c2392fd44d80",
     "title": "Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation",
     "description": "ICML 2026",
+    "image": "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "3D Question Answering"
@@ -18,6 +19,7 @@
     "id": "b5a92688-2316-5dbb-8b56-2a6def60c3ba",
     "title": "Tail Cues, Principal Corrections: Plug-and-Play Rectification for Open-Set Test-Time Adaptation",
     "description": "NeurIPS 2026",
+    "image": "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Test-Time Adaptation"
@@ -33,6 +35,7 @@
     "id": "acc4f485-e9a5-52ae-83ce-6811ec8a4354",
     "title": "SynMVCrowd: A Large Synthetic Benchmark for Multi-View Crowd Counting and Localization",
     "description": "IJCV 2026",
+    "image": "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-0.jpg",
     "tags": [
       "Crowd Analysis",
       "Crowd Counting",
@@ -51,6 +54,7 @@
     "id": "7272e466-4577-5368-95a2-dfa516fc4465",
     "title": "StrokeFusion: Vector Sketch Generation via Joint Stroke-UDF Encoding and Latent Sequence Diffusion",
     "description": "AAAI 2026",
+    "image": "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Sketch Generation",
@@ -67,6 +71,7 @@
     "id": "386567e3-d0cf-5b8e-9a09-cc8cea24b2eb",
     "title": "SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space",
     "description": "ACM SIGGRAPH Asia 2026",
+    "image": "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Sketch Generation",
@@ -83,6 +88,7 @@
     "id": "8a75028d-c8e3-56ae-9216-efa365fc10e5",
     "title": "SemPA: Improving Sentence Embeddings of Large Language Models through Semantic Preference Alignment",
     "description": "ACL 2026 Findings",
+    "image": "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-0.jpg",
     "tags": [
       "Large Language Models",
       "Text Embedding"
@@ -98,6 +104,7 @@
     "id": "b0714a8a-b3de-5532-8406-776e2bf9daa2",
     "title": "Segmenting Geometric Textures of 3D Meshes",
     "description": "PG 2026 Best Conference Paper Honorable Mention",
+    "image": "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-0.jpg",
     "tags": [
       "Geometry Processing",
       "Texture Analysis"
@@ -114,6 +121,7 @@
     "id": "6f77d436-dfad-57fe-8b34-8b326ab3f965",
     "title": "PointLLM-R: Enhancing 3D Point Cloud Reasoning via Chain-of-Thought",
     "description": "ACM SIGGRAPH 2026",
+    "image": "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "3D Question Answering",
@@ -130,6 +138,7 @@
     "id": "3b90b08b-fc7c-55be-8f8a-79a7ef56e93d",
     "title": "OBBSeg: Irregular Lesion Segmentation under Oriented Bounding Box Annotations",
     "description": "ECCV 2026",
+    "image": "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-0.jpg",
     "tags": [
       "Visual Recognition",
       "Medical Image Segmentation"
@@ -145,6 +154,7 @@
     "id": "5998f235-a272-5aed-8004-e48af5ae5e95",
     "title": "NILE: Nested Interleaving of Low-Dimensional Elements",
     "description": "ACM TOG & SIGGRAPH 2026",
+    "image": "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-0.jpg",
     "tags": [
       "Geometry Processing",
       "Point Sampling"
@@ -160,6 +170,7 @@
     "id": "91b0fc36-fd12-5f89-9991-c6da24ed649b",
     "title": "Multi-view Optimal Transport for Multi-view Crowd Localization and Tracking",
     "description": "IJCV 2026",
+    "image": "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-0.jpg",
     "tags": [
       "Crowd Analysis",
       "Crowd Localization",
@@ -177,6 +188,7 @@
     "id": "ad27689c-2763-55ba-864c-d5c2510cab47",
     "title": "Multi-view Crowd Tracking Transformer with View-Ground Interactions Under Large Real-World Scenes",
     "description": "CVPR 2026",
+    "image": "assets/papers/ad27689c-2763-55ba-864c-d5c2510cab47-0.jpg",
     "tags": [
       "Crowd Analysis",
       "Crowd Tracking",
@@ -193,6 +205,7 @@
     "id": "c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5",
     "title": "Improving Sparse Autoencoder with Dynamic Attention",
     "description": "CVPR 2026",
+    "image": "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-0.jpg",
     "tags": [
       "Representation Learning",
       "Sparse Autoencoding"
@@ -208,6 +221,7 @@
     "id": "01c49737-2fae-5831-91bb-e9e972a100a8",
     "title": "Iconix: Controlling Semantics and Style in Progressive Icon Grids Generation",
     "description": "ACM CHI 2026",
+    "image": "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Icon Generation"
@@ -223,6 +237,7 @@
     "id": "f5c0f442-6922-5896-8b4d-8145a8c66732",
     "title": "EnvSocial-Diff: A Diffusion-Based Crowd Simulation Model with Environmental Conditioning and Individual-Group Interaction",
     "description": "ICLR 2026",
+    "image": "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-0.jpg",
     "tags": [
       "Human Motion & Crowd Simulation",
       "Crowd Simulation",
@@ -239,6 +254,7 @@
     "id": "f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0",
     "title": "EmoStyle: Emotion-Driven Image Stylization",
     "description": "CVPR 2026",
+    "image": "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Stylization",
@@ -255,6 +271,7 @@
     "id": "573ba555-2de7-59f3-b790-64f1a2f208a3",
     "title": "EmoStory: Emotion-Aware Story Generation",
     "description": "ICME 2026 (Oral)",
+    "image": "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-0.jpg",
     "tags": [
       "Large Language Models"
     ],
@@ -269,6 +286,7 @@
     "id": "13b6e077-c703-5c95-a9d9-b2fa56a4697f",
     "title": "EmoCtrl: Controllable Emotional Image Content Generation",
     "description": "ACM MM 2026",
+    "image": "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Generation",
@@ -285,6 +303,7 @@
     "id": "763be4bd-9b42-5252-82c5-a892f8fe4db7",
     "title": "DySem: Uncovering Dynamic Semantic Components of Large Language Models for Calculating Semantic Textual Similarity",
     "description": "EMNLP 2026 Main Conference",
+    "image": "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-0.jpg",
     "tags": [
       "Large Language Models",
       "Semantic Textual Similarity"
@@ -300,6 +319,7 @@
     "id": "4fca0a0e-00d8-542d-bc2f-f87a64bcd669",
     "title": "Cycle-Consistent Tuning for Layered Image Decomposition",
     "description": "CVPR 2026",
+    "image": "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Decomposition"
@@ -315,6 +335,7 @@
     "id": "5aa43752-b7ce-5ed8-9f11-eae784c4e4db",
     "title": "CRAB: Cuboid-based Representation for As-built BIM from Point Clouds",
     "description": "ACM SIGGRAPH Asia 2026",
+    "image": "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Building Reconstruction",
@@ -331,6 +352,7 @@
     "id": "a6ea338b-0d09-5052-b6f5-10b54c3bd5ae",
     "title": "CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels",
     "description": "ICML 2026",
+    "image": "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Long-Tailed Recognition",
@@ -347,6 +369,7 @@
     "id": "ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73",
     "title": "Beyond Majority Voting: Towards Fine-Grained and More Reliable Reward Signal for Test-Time Reinforcement Learning",
     "description": "ACL 2026 Main Conference",
+    "image": "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-0.jpg",
     "tags": [
       "Large Language Models",
       "LLM Reasoning",
@@ -363,6 +386,7 @@
     "id": "c3412a32-4bd2-503f-aa76-a3b0f4f0becd",
     "title": "Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation",
     "description": "CVPR 2026",
+    "image": "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Continual Test-Time Adaptation"
@@ -378,6 +402,7 @@
     "id": "ab725327-b57b-5d42-b5e1-6abedd89b13a",
     "title": "Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting",
     "description": "ICLR 2026",
+    "image": "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-0.jpg",
     "tags": [
       "Neural Rendering",
       "Radiance Field Modeling",
@@ -394,6 +419,7 @@
     "id": "c8a12d50-d4ab-5b79-9102-7b72c6114fd2",
     "title": "Assessment of Generative Named Entity Recognition in the Era of Large Language Models",
     "description": "EMNLP 2026 Findings",
+    "image": "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-0.jpg",
     "tags": [
       "Large Language Models",
       "Named Entity Recognition",
@@ -410,6 +436,7 @@
     "id": "a806a25a-4054-5a6a-986c-45b255619bcc",
     "title": "AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models",
     "description": "ACL 2026 Findings",
+    "image": "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-0.jpg",
     "tags": [
       "Large Language Models",
       "LLM Memory"
@@ -425,6 +452,7 @@
     "id": "397c061d-da9d-5511-8593-b30434f6169e",
     "title": "Abstraction in Style: Image Style Transfer Beyond Texture and Color",
     "description": "ACM SIGGRAPH 2026",
+    "image": "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Style Transfer"
@@ -440,6 +468,7 @@
     "id": "ac09f1c4-f620-5b78-800a-37e4bb941b25",
     "title": "View Transformation Robustness for Multi-View 3D Object Reconstruction with Reconstruction Error-Guided View Selection",
     "description": "AAAI 2025",
+    "image": "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Surface Reconstruction",
@@ -453,9 +482,27 @@
     ]
   },
   {
+    "id": "ed5100b9-6dd5-5dbd-8598-dc0382356eb7",
+    "title": "StructLayoutFormer: Conditional Structured Layout Generation via Structure Serialization and Disentanglement",
+    "description": "IEEE TVCG 2025",
+    "image": "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-0.jpg",
+    "tags": [
+      "Layout Generation",
+      "Structured Layout Generation",
+      "Representation Disentanglement"
+    ],
+    "links": [
+      {
+        "type": "code",
+        "url": "https://github.com/Teagrus/StructLayoutFormer"
+      }
+    ]
+  },
+  {
     "id": "e783110d-ce82-5fa0-a1df-2c50046e181e",
     "title": "Ranked Voting Based Self-Consistency of Large Language Models",
     "description": "ACL 2025 Findings",
+    "image": "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-0.jpg",
     "tags": [
       "Large Language Models",
       "LLM Reasoning"
@@ -471,6 +518,7 @@
     "id": "5ff88166-29f5-54ba-9947-46cb838623f8",
     "title": "Out-of-Distribution Detection with Prototypical Outlier Proxy",
     "description": "AAAI 2025",
+    "image": "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Out-of-Distribution Detection"
@@ -486,6 +534,7 @@
     "id": "fc0a4d1b-6718-5e17-b5db-f287fc0413ed",
     "title": "LDIR: Low-Dimensional Dense and Interpretable Text Embeddings with Relative Representations",
     "description": "ACL 2025 Findings",
+    "image": "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-0.jpg",
     "tags": [
       "Large Language Models",
       "Text Embedding",
@@ -502,6 +551,7 @@
     "id": "982fbc06-a545-5e6f-8dff-32ff978242de",
     "title": "HoLa: B-Rep Generation Using a Holistic Latent Representation",
     "description": "ACM TOG & SIGGRAPH 2025",
+    "image": "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-0.jpg",
     "tags": [
       "3D Generation",
       "B-Rep Generation"
@@ -517,6 +567,7 @@
     "id": "6f5d9a4e-9d74-5495-9011-bb26b4bb7426",
     "title": "EmoEdit: Evoking Emotions through Image Manipulation",
     "description": "CVPR 2025",
+    "image": "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Editing",
@@ -533,6 +584,7 @@
     "id": "57782b18-7005-5ac6-810c-5a74b3a9d0ae",
     "title": "Creative Blends of Visual Concepts",
     "description": "ACM CHI 2025",
+    "image": "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Visual Concept Blending"
@@ -548,6 +600,7 @@
     "id": "31b9f1ea-0876-556b-84fa-6c577ecd2873",
     "title": "CLR-Wire: Towards Continuous Latent Representations for 3D Curve Wireframe Generation",
     "description": "ACM SIGGRAPH 2025",
+    "image": "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-0.jpg",
     "tags": [
       "3D Generation",
       "Wireframe Generation"
@@ -563,6 +616,7 @@
     "id": "0e5d00c9-f44f-5a1b-a135-15b11eaad183",
     "title": "Attention Distillation: A Unified Approach to Visual Characteristics Transfer",
     "description": "CVPR 2025",
+    "image": "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Style Transfer"
@@ -578,6 +632,7 @@
     "id": "91ee5e34-ed2d-506a-a267-6a43384afcae",
     "title": "Sticky Links: Encoding Quantitative Data of Graph Edges",
     "description": "IEEE TVCG 2024",
+    "image": "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-0.jpg",
     "tags": [
       "Information Visualization",
       "Graph Visualization"
@@ -593,6 +648,7 @@
     "id": "1d9b7573-6db0-55ee-8a6e-85b309b3ba2a",
     "title": "Split-and-Fit: Learning B-Reps via Structure-Aware Voronoi Partitioning",
     "description": "ACM TOG & SIGGRAPH 2024",
+    "image": "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Surface Reconstruction"
@@ -608,6 +664,7 @@
     "id": "207d6dae-60a8-51f7-9373-2ce9c8a00ad7",
     "title": "Point-StyleGAN: Multi-Scale Point Cloud Synthesis with Style Modulation",
     "description": "CAGD & GMP 2024",
+    "image": "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-0.jpg",
     "tags": [
       "3D Generation",
       "Point Cloud Generation",
@@ -624,6 +681,7 @@
     "id": "30d6cbd1-2514-5f7d-bb86-143378fd0066",
     "title": "Multi-View People Detection in Large Scenes via Supervised View-Wise Contribution Weighting",
     "description": "AAAI 2024",
+    "image": "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-0.jpg",
     "tags": [
       "Crowd Analysis",
       "Multi-View People Detection"
@@ -639,6 +697,7 @@
     "id": "fdaed1a3-fe1e-5c4b-a2dd-751bafd684db",
     "title": "Mahalanobis Distance-Based Multi-View Optimal Transport for Multi-View Crowd Localization",
     "description": "ECCV 2024",
+    "image": "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-0.jpg",
     "tags": [
       "Crowd Analysis",
       "Crowd Localization",
@@ -655,6 +714,7 @@
     "id": "72de798a-42a8-5720-b143-03559de2bccb",
     "title": "MATTopo: Topology-Preserving Medial Axis Transform with Restricted Power Diagram",
     "description": "ACM TOG & SIGGRAPH Asia 2024",
+    "image": "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-0.jpg",
     "tags": [
       "Geometry Processing",
       "Skeleton Extraction"
@@ -670,6 +730,7 @@
     "id": "0c1beb10-eac8-5117-8dea-da8705e8c8b3",
     "title": "LGTM: Local-to-Global Text-Driven Human Motion Diffusion Models",
     "description": "ACM TOG & SIGGRAPH 2024",
+    "image": "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-0.jpg",
     "tags": [
       "Human Motion & Crowd Simulation",
       "Human Motion Generation",
@@ -686,6 +747,7 @@
     "id": "a27a2735-1db4-5791-9cc3-5972696827d6",
     "title": "InterFusion: Text-Driven Generation of 3D Human-Object Interaction",
     "description": "ECCV 2024",
+    "image": "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-0.jpg",
     "tags": [
       "Human Motion & Crowd Simulation",
       "Human-Object Interaction Generation"
@@ -701,6 +763,7 @@
     "id": "a6c37170-9adc-5a33-8791-d8e9e2949722",
     "title": "Generating Non-Stationary Textures Using Self-Rectification",
     "description": "CVPR 2024",
+    "image": "assets/papers/a6c37170-9adc-5a33-8791-d8e9e2949722-0.jpg",
     "tags": [
       "Texture & Material",
       "Texture Synthesis"
@@ -716,6 +779,7 @@
     "id": "2469549e-a4a0-5969-8379-8d3fa11ae8fc",
     "title": "Generating 3D House Wireframes with Semantics",
     "description": "ECCV 2024",
+    "image": "assets/papers/2469549e-a4a0-5969-8379-8d3fa11ae8fc-0.jpg",
     "tags": [
       "3D Generation",
       "Wireframe Generation"
@@ -735,6 +799,7 @@
     "id": "c603a09d-5010-5212-830e-31313b881f84",
     "title": "Feature Fusion from Head to Tail for Long-Tailed Visual Recognition",
     "description": "AAAI 2024",
+    "image": "assets/papers/c603a09d-5010-5212-830e-31313b881f84-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Long-Tailed Recognition"
@@ -750,6 +815,7 @@
     "id": "91ed7aa3-4e91-586e-9fab-12b53bc814a8",
     "title": "FRI-Net: Floorplan Reconstruction via Room-Wise Implicit Representation",
     "description": "ECCV 2024",
+    "image": "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Floorplan Reconstruction",
@@ -766,6 +832,7 @@
     "id": "eac33d6f-1596-5093-9d5b-d13208566840",
     "title": "EmoGen: Emotional Image Content Generation with Text-to-Image Diffusion Models",
     "description": "CVPR 2024",
+    "image": "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Generation",
@@ -783,6 +850,7 @@
     "id": "46ab7d22-513d-51f7-aa4a-b29629b487a4",
     "title": "Deformable One-Shot Face Stylization via DINO Semantic Guidance",
     "description": "CVPR 2024",
+    "image": "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Stylization",
@@ -799,6 +867,7 @@
     "id": "c0512142-c900-50ad-abae-b59fbef432ec",
     "title": "Adjusting Logit in Gaussian Form for Long-Tailed Visual Recognition",
     "description": "IEEE Transactions on Artificial Intelligence 2024",
+    "image": "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-0.jpg",
     "tags": [
       "Robust Learning & Domain Adaptation",
       "Long-Tailed Recognition"
@@ -814,6 +883,7 @@
     "id": "7e3ba415-0ec9-5864-8156-cd29168d6b74",
     "title": "Adapt PointFormer: 3D Point Cloud Analysis via Adapting 2D Visual Transformers",
     "description": "ECAI 2024",
+    "image": "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "Transformers"
@@ -829,6 +899,7 @@
     "id": "c8c6b8f0-be43-53d6-af17-2a02509c8248",
     "title": "UrbanBIS: A Large-Scale Benchmark for Fine-Grained Urban Building Instance Segmentation",
     "description": "SIGGRAPH 2023",
+    "image": "assets/papers/c8c6b8f0-be43-53d6-af17-2a02509c8248-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "3D Instance Segmentation",
@@ -846,6 +917,7 @@
     "id": "03f1be7d-d33f-558a-8de2-66330a0b5241",
     "title": "TwinTex: Geometry-Aware Texture Generation for Abstracted 3D Architectural Models",
     "description": "ACM TOG & SIGGRAPH Asia 2023",
+    "image": "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-0.jpg",
     "tags": [
       "Texture & Material",
       "Texture Generation"
@@ -861,6 +933,7 @@
     "id": "1ec4f117-1c3b-5159-b37f-54eaaed2c98f",
     "title": "Semi-Weakly Supervised Object Kinematic Motion Prediction",
     "description": "CVPR 2023",
+    "image": "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "Object Motion Prediction",
@@ -877,6 +950,7 @@
     "id": "c73c2d9a-0e23-5301-95e2-1363391d93ba",
     "title": "ScanBot: Autonomous Reconstruction via Deep Reinforcement Learning",
     "description": "SIGGRAPH 2023",
+    "image": "assets/papers/c73c2d9a-0e23-5301-95e2-1363391d93ba-0.jpg",
     "tags": [
       "Robotics",
       "Autonomous Scanning",
@@ -894,6 +968,7 @@
     "id": "d171fad8-f510-57db-afac-bf8ee476c52b",
     "title": "Neural Texture Synthesis with Guided Correspondence",
     "description": "CVPR 2023",
+    "image": "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-0.jpg",
     "tags": [
       "Texture & Material",
       "Texture Synthesis"
@@ -909,6 +984,7 @@
     "id": "8c1e4312-d3e4-566f-9217-b0ea48e0071a",
     "title": "Neural Packing: From Visual Sensing to Reinforcement Learning",
     "description": "ACM TOG & SIGGRAPH Asia 2023",
+    "image": "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-0.jpg",
     "tags": [
       "Robotics",
       "Robotic Packing",
@@ -925,6 +1001,7 @@
     "id": "1cf34bbb-3beb-55ef-963d-7957b41e5db5",
     "title": "NIFT: Neural Interaction Field and Template for Object Manipulation",
     "description": "ICRA 2023",
+    "image": "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-0.jpg",
     "tags": [
       "Robotics",
       "Object Manipulation"
@@ -940,6 +1017,7 @@
     "id": "ed4e3d18-85e8-5311-8ed9-4ea4510d0248",
     "title": "Interaction-Driven Active 3D Reconstruction with Object Interiors",
     "description": "ACM TOG & SIGGRAPH Asia 2023",
+    "image": "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Active Reconstruction"
@@ -955,6 +1033,7 @@
     "id": "c9ee126d-e5d0-59de-8bfd-e68a198c362c",
     "title": "EmoSet: A Large-Scale Visual Emotion Dataset with Rich Attributes",
     "description": "ICCV 2023",
+    "image": "assets/papers/c9ee126d-e5d0-59de-8bfd-e68a198c362c-0.jpg",
     "tags": [
       "Visual Recognition",
       "Dataset"
@@ -970,6 +1049,7 @@
     "id": "38e0c46b-0f73-5ae4-a475-bcf70106f1f7",
     "title": "Active Self-Training for Weakly Supervised 3D Scene Semantic Segmentation",
     "description": "CVM 2023",
+    "image": "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "3D Semantic Segmentation",
@@ -986,6 +1066,7 @@
     "id": "2876e2d4-e55f-56cb-b04d-f38231bf4e42",
     "title": "ARO-Net: Learning Implicit Fields from Anchored Radial Observations",
     "description": "CVPR 2023",
+    "image": "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Implicit Neural Representations"
@@ -1001,6 +1082,7 @@
     "id": "d00f381d-7982-5f71-8d60-8b405c676380",
     "title": "Shape Completion with Points in the Shadow",
     "description": "SIGGRAPH Asia 2022",
+    "image": "assets/papers/d00f381d-7982-5f71-8d60-8b405c676380-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Completion"
@@ -1016,6 +1098,7 @@
     "id": "18a39ba9-f8bd-5d18-95bd-ebfe5554e254",
     "title": "Self-Supervised Color-Concept Association via Image Colorization",
     "description": "IEEE TVCG & InfoVis 2022",
+    "image": "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Colorization",
@@ -1032,6 +1115,7 @@
     "id": "d4bd5087-88e4-5a73-bcde-2668c639cf0c",
     "title": "Photo-to-Shape Material Transfer for Diverse Structures",
     "description": "ACM TOG & SIGGRAPH 2022",
+    "image": "assets/papers/d4bd5087-88e4-5a73-bcde-2668c639cf0c-0.jpg",
     "tags": [
       "Texture & Material",
       "Material Transfer"
@@ -1047,6 +1131,7 @@
     "id": "6aa29dce-da12-5303-a7b6-3e21d8323978",
     "title": "Learning High-DOF Reaching-and-Grasping via Dynamic Representation of Gripper-Object Interaction",
     "description": "ACM TOG & SIGGRAPH 2022",
+    "image": "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-0.jpg",
     "tags": [
       "Robotics",
       "Robotic Grasping"
@@ -1062,6 +1147,7 @@
     "id": "05b09c4c-a3c4-52b4-bce6-7aaec115c733",
     "title": "Hierarchical Layout Blending with Recursive Optimal Correspondence",
     "description": "ACM TOG & SIGGRAPH Asia 2022",
+    "image": "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-0.jpg",
     "tags": [
       "Layout Generation",
       "Layout Blending"
@@ -1077,6 +1163,7 @@
     "id": "8589e613-b6e9-5ade-abc3-e573d0f33827",
     "title": "Enhancing Static Charts with Data-Driven Animations",
     "description": "IEEE TVCG 2022",
+    "image": "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-0.jpg",
     "tags": [
       "Information Visualization",
       "Chart Animation"
@@ -1092,6 +1179,7 @@
     "id": "c1ad788c-eb33-553a-9a82-9649252a9988",
     "title": "Consistent Two-Flow Network for Tele-Registration of Point Clouds",
     "description": "IEEE TVCG 2022",
+    "image": "assets/papers/c1ad788c-eb33-553a-9a82-9649252a9988-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Point Cloud Registration"
@@ -1107,6 +1195,7 @@
     "id": "233d26d2-99d8-56d8-97d8-c6b8a2669a59",
     "title": "Capturing, Reconstructing, and Simulating: The UrbanScene3D Dataset",
     "description": "ECCV 2022",
+    "image": "assets/papers/233d26d2-99d8-56d8-97d8-c6b8a2669a59-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Scene Reconstruction",
@@ -1123,6 +1212,7 @@
     "id": "7925666e-cc18-5c66-aee3-180046a921d7",
     "title": "Autonomous Outdoor Scanning via Online Topological and Geometric Path Optimization",
     "description": "IEEE Transactions on Intelligent Transportation Systems 2022",
+    "image": "assets/papers/7925666e-cc18-5c66-aee3-180046a921d7-0.jpg",
     "tags": [
       "Robotics",
       "Autonomous Scanning",
@@ -1139,6 +1229,7 @@
     "id": "c3d8a3b0-b755-51c6-b3ff-ed79b68c3f55",
     "title": "Asynchronous Collaborative Autoscanning with Mode Switching for Multi-Robot Scene Reconstruction",
     "description": "SIGGRAPH Asia 2022",
+    "image": "assets/papers/c3d8a3b0-b755-51c6-b3ff-ed79b68c3f55-0.jpg",
     "tags": [
       "Robotics",
       "Autonomous Scanning",
@@ -1155,6 +1246,7 @@
     "id": "d332e7f3-b105-5fe2-8b90-e40c5bbab64a",
     "title": "UprightRL: Upright Orientation Estimation of 3D Shapes via Reinforcement Learning",
     "description": "CGF & PG 2021",
+    "image": "assets/papers/d332e7f3-b105-5fe2-8b90-e40c5bbab64a-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Orientation",
@@ -1171,6 +1263,7 @@
     "id": "8680fe82-4df3-58e5-9722-126cc6f86db7",
     "title": "TreePartNet: Neural Decomposition of Point Clouds for 3D Tree Reconstruction",
     "description": "ACM TOG & SIGGRAPH Asia 2021",
+    "image": "assets/papers/8680fe82-4df3-58e5-9722-126cc6f86db7-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Decomposition"
@@ -1186,6 +1279,7 @@
     "id": "214c98f0-5989-5e75-838d-c97dbeb1f3e9",
     "title": "Shape-Driven Coordinate Ordering for Star Glyph Sets via Reinforcement Learning",
     "description": "IEEE TVCG 2021",
+    "image": "assets/papers/214c98f0-5989-5e75-838d-c97dbeb1f3e9-0.jpg",
     "tags": [
       "Information Visualization",
       "Glyph Design",
@@ -1202,6 +1296,7 @@
     "id": "106f03a8-1374-5395-accb-1ec8a06e248a",
     "title": "Modeling Just Noticeable Differences in Charts",
     "description": "IEEE TVCG & InfoVis 2021",
+    "image": "assets/papers/106f03a8-1374-5395-accb-1ec8a06e248a-0.jpg",
     "tags": [
       "Information Visualization",
       "Chart Perception"
@@ -1217,6 +1312,7 @@
     "id": "9455f75d-1b68-58b0-956a-ebaef2655f5a",
     "title": "TAP-Net: Transport-and-Pack Using Reinforcement Learning",
     "description": "ACM TOG & SIGGRAPH Asia 2020",
+    "image": "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-0.jpg",
     "tags": [
       "Robotics",
       "Robotic Packing",
@@ -1233,6 +1329,7 @@
     "id": "f3cd735d-cc13-51c7-853e-4453389544c3",
     "title": "Inverse Procedural Modeling of Branching Structures by Inferring L-Systems",
     "description": "ACM Transactions on Graphics (Present at SIGGRAPH 2020)",
+    "image": "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-0.jpg",
     "tags": [
       "3D Generation",
       "Procedural Modeling"
@@ -1248,6 +1345,7 @@
     "id": "2515ca56-be19-5da1-b5f2-ac8a244c2003",
     "title": "Graph2Plan: Learning Floorplan Generation from Layout Graphs",
     "description": "ACM TOG & SIGGRAPH 2020",
+    "image": "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-0.jpg",
     "tags": [
       "Layout Generation",
       "Floorplan Generation"
@@ -1263,6 +1361,7 @@
     "id": "642a2765-b9b0-55a2-8d2a-f31fa4f9cceb",
     "title": "Exploring Visual Information Flows in Infographics",
     "description": "ACM CHI 2020",
+    "image": "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-0.jpg",
     "tags": [
       "Information Visualization",
       "Infographic Analysis"
@@ -1278,6 +1377,7 @@
     "id": "547b7507-ece7-5d6f-99f5-e67ba96828a8",
     "title": "Differentiable Refraction-Tracing for Mesh Reconstruction of Transparent Objects",
     "description": "ACM TOG & SIGGRAPH Asia 2020",
+    "image": "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Transparent Object Reconstruction"
@@ -1298,6 +1398,7 @@
     "id": "e9ce0851-c8f8-58d0-8673-3eeb537715e8",
     "title": "ZigZagNet: Fusing Top-Down and Bottom-Up Context for Object Segmentation",
     "description": "CVPR 2019",
+    "image": "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-0.jpg",
     "tags": [
       "Visual Recognition",
       "Object Segmentation"
@@ -1313,6 +1414,7 @@
     "id": "96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2",
     "title": "Winglets: Visualizing Association with Uncertainty in Multi-Class Scatterplots",
     "description": "IEEE TVCG & InfoVis 2019",
+    "image": "assets/papers/96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2-0.jpg",
     "tags": [
       "Information Visualization",
       "Scatterplot Visualization"
@@ -1328,6 +1430,7 @@
     "id": "1b0f31a1-8eee-5970-b0f9-edfb36faeb2b",
     "title": "SAGNet: Structure-Aware Generative Network for 3D-Shape Modeling",
     "description": "ACM TOG & SIGGRAPH 2019",
+    "image": "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-0.jpg",
     "tags": [
       "3D Generation",
       "3D Shape Generation"
@@ -1343,6 +1446,7 @@
     "id": "d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78",
     "title": "RPM-Net: Recurrent Prediction of Motion and Parts from Point Cloud",
     "description": "ACM TOG & SIGGRAPH Asia 2019",
+    "image": "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "Object Motion Prediction",
@@ -1363,6 +1467,7 @@
     "id": "7b00f880-6878-5443-bfde-21efd831259c",
     "title": "Point Pattern Synthesis via Irregular Convolution",
     "description": "CGF & SGP 2019",
+    "image": "assets/papers/7b00f880-6878-5443-bfde-21efd831259c-0.jpg",
     "tags": [
       "Geometry Processing",
       "Point Sampling"
@@ -1378,6 +1483,7 @@
     "id": "c6591dc3-c6a5-59e4-9057-5e509a497b37",
     "title": "Patch-Based Progressive 3D Point Set Upsampling",
     "description": "CVPR 2019",
+    "image": "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-0.jpg",
     "tags": [
       "Geometry Processing",
       "Point Cloud Upsampling"
@@ -1393,6 +1499,7 @@
     "id": "0d7bb6bb-41ca-5bac-bf09-2375298fc7f7",
     "title": "LOGAN: Unpaired Shape Transform in Latent Overcomplete Space",
     "description": "ACM TOG & SIGGRAPH Asia 2019",
+    "image": "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Transformation"
@@ -1408,6 +1515,7 @@
     "id": "2f91205a-c731-50f0-bfec-149db81572ea",
     "title": "ETNet: Error Transition Network for Arbitrary Style Transfer",
     "description": "NeurIPS 2019",
+    "image": "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Style Transfer"
@@ -1423,6 +1531,7 @@
     "id": "6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9",
     "title": "Specular-to-Diffuse Translation for Multi-View Reconstruction",
     "description": "ECCV 2018",
+    "image": "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Surface Reconstruction"
@@ -1438,6 +1547,7 @@
     "id": "115fcc60-c74a-5845-ba6f-61792309ff35",
     "title": "Semantic Object Reconstruction via Casual Handheld Scanning",
     "description": "ACM TOG & SIGGRAPH Asia 2018",
+    "image": "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Surface Reconstruction"
@@ -1453,6 +1563,7 @@
     "id": "9f126677-b2e6-514a-8b2d-54f5212365a9",
     "title": "Predictive and Generative Neural Networks for Object Functionality",
     "description": "ACM TOG & SIGGRAPH 2018",
+    "image": "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "Object Functionality Prediction"
@@ -1468,6 +1579,7 @@
     "id": "ae492fdb-6154-559b-a518-c71ee5250bfe",
     "title": "P2P-NET: Bidirectional Point Displacement Net for Shape Transform",
     "description": "ACM TOG & SIGGRAPH 2018",
+    "image": "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Transformation"
@@ -1483,6 +1595,7 @@
     "id": "90d8b5bd-c1c4-5844-b269-de1aed52523d",
     "title": "Non-Stationary Texture Synthesis by Adversarial Expansion",
     "description": "ACM TOG & SIGGRAPH 2018",
+    "image": "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-0.jpg",
     "tags": [
       "Texture & Material",
       "Texture Synthesis"
@@ -1498,6 +1611,7 @@
     "id": "71f93a01-8454-5bee-b073-126b7b66dcbe",
     "title": "Global-to-Local Generative Model for 3D Shapes",
     "description": "ACM TOG & SIGGRAPH Asia 2018",
+    "image": "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-0.jpg",
     "tags": [
       "3D Generation",
       "3D Shape Generation"
@@ -1513,6 +1627,7 @@
     "id": "decfa3e0-8d66-5260-9c8f-9587f35aa5e5",
     "title": "Full 3D Reconstruction of Transparent Objects",
     "description": "ACM TOG & SIGGRAPH 2018",
+    "image": "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Transparent Object Reconstruction"
@@ -1528,6 +1643,7 @@
     "id": "e6ddfdbc-c732-57eb-91e2-02f3621b8c32",
     "title": "Group Representation of Global Intrinsic Symmetries",
     "description": "CGF & PG 2017",
+    "image": "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Symmetry"
@@ -1543,6 +1659,7 @@
     "id": "bfa6f835-47a1-5f89-a87d-3c3887d90613",
     "title": "Co-Locating Style-Defining Elements on 3D Shapes",
     "description": "ACM Transactions on Graphics (Presented at SIGGRAPH 2017)",
+    "image": "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Correspondence"
@@ -1558,6 +1675,7 @@
     "id": "63a193b8-f531-5c59-924f-0d83c8d3e19c",
     "title": "Analysis and Controlled Synthesis of Inhomogeneous Textures",
     "description": "CGF & EUROGRAPHICS 2017",
+    "image": "assets/papers/63a193b8-f531-5c59-924f-0d83c8d3e19c-0.jpg",
     "tags": [
       "Texture & Material",
       "Texture Synthesis",
@@ -1590,6 +1708,7 @@
     "id": "a33a2f33-1b78-5417-b6aa-056206960edf",
     "title": "An Adaptive Point Sampler on a Regular Lattice",
     "description": "ACM TOG & SIGGRAPH 2017",
+    "image": "assets/papers/a33a2f33-1b78-5417-b6aa-056206960edf-0.jpg",
     "tags": [
       "Geometry Processing",
       "Point Sampling"
@@ -1605,6 +1724,7 @@
     "id": "6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3",
     "title": "Low-Discrepancy Blue Noise Sampling",
     "description": "ACM TOG & SIGGRAPH Asia 2016",
+    "image": "assets/papers/6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3-0.jpg",
     "tags": [
       "Geometry Processing",
       "Point Sampling"
@@ -1620,6 +1740,7 @@
     "id": "9e27329c-d8d3-5d5e-9c92-92d42ba0056a",
     "title": "Learning How Objects Function via Co-Analysis of Interactions",
     "description": "ACM TOG & SIGGRAPH 2016",
+    "image": "assets/papers/9e27329c-d8d3-5d5e-9c92-92d42ba0056a-0.jpg",
     "tags": [
       "3D Scene Understanding",
       "Object Functionality Prediction"
@@ -1635,6 +1756,7 @@
     "id": "4423520a-fb4f-5440-a88e-8f265491b02b",
     "title": "3D Attention-Driven Depth Acquisition for Object Identification",
     "description": "ACM TOG & SIGGRAPH Asia 2016",
+    "image": "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Active Reconstruction"
@@ -1650,6 +1772,7 @@
     "id": "7b3c7d0f-7d51-50e8-af26-16dc4f1552bd",
     "title": "Generalized Cylinder Decomposition",
     "description": "ACM TOG & SIGGRAPH Asia 2015",
+    "image": "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Decomposition"
@@ -1665,6 +1788,7 @@
     "id": "e6377a65-e63f-5ea7-b7de-9e79477334a9",
     "title": "Foldabilizing Furniture",
     "description": "ACM TOG & SIGGRAPH 2015",
+    "image": "assets/papers/e6377a65-e63f-5ea7-b7de-9e79477334a9-0.jpg",
     "tags": [
       "Geometry Processing",
       "Shape Transformation"
@@ -1680,6 +1804,7 @@
     "id": "124a13e2-6415-5344-93ae-709ccfb7d59e",
     "title": "Quality-Driven Poisson-Guided Autoscanning",
     "description": "ACM TOG & SIGGRAPH Asia 2014",
+    "image": "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Autonomous Scanning",
@@ -1696,6 +1821,7 @@
     "id": "28e5e09e-b388-5057-a30d-dcfbef76cf56",
     "title": "“Mind the Gap”: Tele-Registration for Structure-Driven Image Completion",
     "description": "ACM TOG & SIGGRAPH Asia 2013",
+    "image": "assets/papers/28e5e09e-b388-5057-a30d-dcfbef76cf56-0.jpg",
     "tags": [
       "Image Generation & Editing",
       "Image Completion"
@@ -1711,6 +1837,7 @@
     "id": "965fa848-ab6e-507f-a38b-16524fcf8c39",
     "title": "L1-Medial Skeleton of Point Cloud",
     "description": "ACM TOG & SIGGRAPH 2013",
+    "image": "assets/papers/965fa848-ab6e-507f-a38b-16524fcf8c39-0.jpg",
     "tags": [
       "Geometry Processing",
       "Skeleton Extraction"
@@ -1726,6 +1853,7 @@
     "id": "dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa",
     "title": "Consolidation of Unorganized Point Clouds for Surface Reconstruction",
     "description": "ACM TOG & SIGGRAPH Asia 2009",
+    "image": "assets/papers/dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa-0.jpg",
     "tags": [
       "3D Reconstruction",
       "Surface Reconstruction"

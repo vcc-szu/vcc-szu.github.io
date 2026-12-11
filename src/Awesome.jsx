@@ -74,13 +74,18 @@ function Access({title, links}) {
 
 function AwesomeCard({entry}) {
  return <article className="awesome-card">
-  <h3>{entry.title}</h3>
-  <p>{entry.description}</p>
-  <div className="awesome-card-footer">
-   <ul className="awesome-tags" aria-label="Tags">
-    {entry.tags.map(tag => <li key={tag}>{tag}</li>)}
-   </ul>
-   <Access title={entry.title} links={entry.links}/>
+  <figure className="awesome-preview">
+   {entry.image && <img src={`${import.meta.env.BASE_URL}${entry.image}`} alt="" loading="lazy" draggable={false}/>}
+   <figcaption>{entry.description}</figcaption>
+  </figure>
+  <div className="awesome-card-body">
+   <h3>{entry.title}</h3>
+   <div className="awesome-card-footer">
+    <ul className="awesome-tags" aria-label="Tags">
+     {entry.tags.map(tag => <li key={tag}>{tag}</li>)}
+    </ul>
+    <Access title={entry.title} links={entry.links}/>
+   </div>
   </div>
  </article>;
 }

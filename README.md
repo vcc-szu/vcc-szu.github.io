@@ -7,7 +7,7 @@ Data: data/ (single source). UI: src/. Assets: public/assets/. Scripts: scripts/
 
 Run npm ci then npm run dev. Build: npm run build.
 
-Edit data/awesome.json to maintain Awesome entries in display order. Each entry has an ID, title, short description, tags, and at least one downloadable Code or Dataset resource. Put publication details such as SIGGRAPH 2026 in the description. Give multiple links of the same type distinct labels. Keep existing IDs stable. The website, README, and RSS use the same resource list.
+Edit data/awesome.json to maintain Awesome entries in display order. Each entry has an ID, title, short description, a single preview image path relative to public/, tags, and at least one downloadable Code or Dataset resource. Put publication details such as SIGGRAPH 2026 in the description. Give multiple links of the same type distinct labels. Keep existing IDs stable. The website, README, and RSS use the same resource list.
 
 Source repository: https://github.com/vcc-szu/vcc-szu.github.io
 
@@ -53,6 +53,7 @@ Run `node scripts/sync-posts.mjs` then `node scripts/generate-readme.mjs` to ref
 | AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models | ACL 2026 Findings | Large Language Models · LLM Memory | [Code](https://github.com/szu-tera/AnchorMem) |
 | Abstraction in Style: Image Style Transfer Beyond Texture and Color | ACM SIGGRAPH 2026 | Image Generation &amp; Editing · Style Transfer | [Code](https://github.com/SCII-HKUST/abstraction-in-style) |
 | View Transformation Robustness for Multi-View 3D Object Reconstruction with Reconstruction Error-Guided View Selection | AAAI 2025 | 3D Reconstruction · Surface Reconstruction · Multi-View Learning | [Code](https://github.com/zqyq/VTR) |
+| StructLayoutFormer: Conditional Structured Layout Generation via Structure Serialization and Disentanglement | IEEE TVCG 2025 | Layout Generation · Structured Layout Generation · Representation Disentanglement | [Code](https://github.com/Teagrus/StructLayoutFormer) |
 | Ranked Voting Based Self-Consistency of Large Language Models | ACL 2025 Findings | Large Language Models · LLM Reasoning | [Code](https://github.com/szu-tera/RankedVotingSC) |
 | Out-of-Distribution Detection with Prototypical Outlier Proxy | AAAI 2025 | Robust Learning &amp; Domain Adaptation · Out-of-Distribution Detection | [Code](https://github.com/GMR523/POP) |
 | LDIR: Low-Dimensional Dense and Interpretable Text Embeddings with Relative Representations | ACL 2025 Findings | Large Language Models · Text Embedding · Representation Compression | [Code](https://github.com/szu-tera/LDIR) |

@@ -1,5 +1,8 @@
-import {readFile} from 'node:fs/promises';
+import {readFile, stat} from 'node:fs/promises';
 import {resourceLabel} from '../src/data.js';
+
+const publicRoot = new URL('../public/', import.meta.url);
+const assetsRoot = new URL('assets/', publicRoot);
 
 export async function readAwesome() {
  const entries = JSON.parse(await readFile(new URL('../data/awesome.json', import.meta.url), 'utf8'));
@@ -7,11 +10,15 @@ export async function readAwesome() {
 
  const ids = new Set();
  for (const entry of entries) {
-  const {id, title, description, tags, links} = entry;
+  const {id, title, description, image, tags, links} = entry;
   if (!nonempty(id) || ids.has(id)) throw new Error(`Missing or duplicate Awesome ID: ${id}`);
   ids.add(id);
 
   if (!nonempty(title) || !nonempty(description)) throw new Error(`Missing title or description for ${id}`);
+  const preview = nonempty(image) && image.startsWith('assets/') ? new URL(image, publicRoot) : null;
+  if (!preview?.href.startsWith(assetsRoot.href) || !(await stat(preview).catch(() => null))?.isFile()) {
+   throw new Error(`Missing or invalid preview image for ${title}`);
+  }
   if (!Array.isArray(tags) || !tags.every(nonempty) || new Set(tags.map(tag => tag.toLowerCase())).size !== tags.length) {
    throw new Error(`Invalid or duplicate tags for ${title}`);
   }
