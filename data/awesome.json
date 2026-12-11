@@ -1,5 +1,20 @@
 [
   {
+    "id": "paper-to-mobile-epub",
+    "title": "paper-to-mobile-epub",
+    "description": "将论文 PDF 重排为适合手机连续阅读的单栏 EPUB",
+    "image": "assets/skills/paper-to-mobile-epub.jpg",
+    "tags": [
+      "Skill"
+    ],
+    "links": [
+      {
+        "type": "code",
+        "url": "https://github.com/vcc-szu/SKILL-MD/tree/main/paper-to-mobile-epub"
+      }
+    ]
+  },
+  {
     "id": "dc185460-2389-591d-840c-c2392fd44d80",
     "title": "Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation",
     "description": "ICML 2026",
