@@ -1,6 +1,6 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {resourceLabel} from './data.js';
-import {AwesomeSearch, TagFilters, useBrowse} from './Browse';
+import {AwesomeSearch, ClearFilters, TagFilters, useBrowse} from './Browse';
 import Pagination from './Pagination';
 import PageTrack from './PageTrack';
 import './awesome.css';
@@ -12,11 +12,12 @@ function compareTime(a, b, direction) {
  return direction * a.time.localeCompare(b.time);
 }
 
-const sorters = {
- title: (a, b) => titleOrder.compare(a.title, b.title),
- newest: (a, b) => compareTime(a, b, -1),
- oldest: (a, b) => compareTime(a, b, 1)
+const sortOptions = {
+ title: {label: 'A–Z', compare: (a, b) => titleOrder.compare(a.title, b.title)},
+ newest: {label: 'Newest first', compare: (a, b) => compareTime(a, b, -1)},
+ oldest: {label: 'Oldest first', compare: (a, b) => compareTime(a, b, 1)}
 };
+const sortOrder = Object.keys(sortOptions);
 
 function Access({title, links}) {
  const menuId = useId();
@@ -106,16 +107,20 @@ function AwesomeCard({entry}) {
 
 export default function Awesome({mobile = false}) {
  const {entries, filters, sort, setSort} = useBrowse();
+ const currentSort = sortOptions[sort];
+ const nextSort = sortOrder[(sortOrder.indexOf(sort) + 1) % sortOrder.length];
  const [page, setPage] = useState(1);
  const [desktopPageSize, setDesktopPageSize] = useState(6);
  const gridRef = useRef(null);
  const words = filters.query.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ const selectedTags = [...filters.requiredTags, ...filters.anyTags];
  const results = entries.filter(entry => {
-  if (filters.topic && entry.topic !== filters.topic) return false;
-  if (filters.tags.length && !entry.tags.some(tag => filters.tags.includes(tag))) return false;
+  if (filters.topics.length && !filters.topics.includes(entry.topic)) return false;
+  if (!filters.requiredTags.every(tag => entry.tags.includes(tag))) return false;
+  if (selectedTags.length && !entry.tags.some(tag => selectedTags.includes(tag))) return false;
   const text = [entry.title, entry.description, ...entry.tags].join(' ').toLowerCase();
   return words.every(word => text.includes(word));
- }).sort(sorters[sort]);
+ }).sort(currentSort.compare);
  const hasResults = results.length > 0;
  const pageSize = mobile ? 4 : desktopPageSize;
  const pages = Math.max(1, Math.ceil(results.length / pageSize));
@@ -143,13 +148,11 @@ export default function Awesome({mobile = false}) {
  return <section id="awesome" className="awesome-section" aria-labelledby="awesome-title">
   <div className="awesome-heading">
    <h2 id="awesome-title">Awesome <span>{results.length}</span></h2>
-   <div className="awesome-sort">
-    <span aria-hidden="true">⇅</span>
-    <select aria-label="Sort Awesome" value={sort} onChange={event => setSort(event.target.value)}>
-     <option value="title">A–Z</option>
-     <option value="newest">Newest first</option>
-     <option value="oldest">Oldest first</option>
-    </select>
+   <div className="awesome-heading-actions">
+    <ClearFilters/>
+    <button type="button" className="awesome-text-button awesome-sort-button"
+     aria-label={`Sort Awesome: ${currentSort.label}`} aria-description={`Next order: ${sortOptions[nextSort].label}.`}
+     onClick={() => setSort(nextSort)}>{currentSort.label}</button>
    </div>
    <AwesomeSearch/>
    <div className="section-actions">

@@ -7,10 +7,15 @@ const assetsRoot = new URL('assets/', publicRoot);
 export async function readAwesome() {
  const entries = JSON.parse(await readFile(new URL('../data/awesome.json', import.meta.url), 'utf8'));
  if (!Array.isArray(entries)) throw new Error('Awesome data must be an array of resources');
- const {pinnedTags, previewTagCount} = JSON.parse(await readFile(new URL('../data/awesome_filters.json', import.meta.url), 'utf8'));
- if (!Array.isArray(pinnedTags) || !pinnedTags.every(nonempty) || !Number.isSafeInteger(previewTagCount) || previewTagCount < 0) {
-  throw new Error('Expected pinnedTags and a nonnegative previewTagCount in awesome_filters.json');
+ const {pinnedTags, ordinaryTags, previewTagCount} = JSON.parse(await readFile(new URL('../data/awesome_filters.json', import.meta.url), 'utf8'));
+ if (!Array.isArray(pinnedTags) || !Array.isArray(ordinaryTags) || !Number.isSafeInteger(previewTagCount) || previewTagCount < 0) {
+  throw new Error('Expected pinnedTags, ordinaryTags, and a nonnegative previewTagCount in awesome_filters.json');
  }
+ const configuredTags = [...pinnedTags, ...ordinaryTags];
+ if (!configuredTags.every(nonempty) || new Set(configuredTags.map(tag => tag.toLowerCase())).size !== configuredTags.length) {
+  throw new Error('Expected unique, nonempty tag names in awesome_filters.json');
+ }
+ const allowedTags = new Set(configuredTags);
 
  const ids = new Set();
  for (const entry of entries) {
@@ -25,7 +30,7 @@ export async function readAwesome() {
   if (!preview?.href.startsWith(assetsRoot.href) || !(await stat(preview).catch(() => null))?.isFile()) {
    throw new Error(`Missing or invalid preview image for ${title}`);
   }
-  if (!Array.isArray(tags) || !tags.every(nonempty) || new Set(tags.map(tag => tag.toLowerCase())).size !== tags.length) {
+  if (!Array.isArray(tags) || !tags.every(tag => allowedTags.has(tag)) || new Set(tags).size !== tags.length) {
    throw new Error(`Invalid or duplicate tags for ${title}`);
   }
   if (!Array.isArray(links) || !links.length) throw new Error(`No Code or Dataset links for ${title}`);

@@ -1,4 +1,18 @@
 {
   "pinnedTags": ["Dataset"],
-  "previewTagCount": 12
+  "ordinaryTags": [
+    "2D",
+    "3D",
+    "Generation & Editing",
+    "Geometry",
+    "Learning Methods",
+    "LLM",
+    "Reconstruction",
+    "Rendering & Materials",
+    "Robotics",
+    "Segmentation",
+    "Visual Understanding",
+    "Visualization"
+  ],
+  "previewTagCount": 24
 }

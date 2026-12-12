@@ -6,9 +6,7 @@
     "time": "2026-12-11",
     "topic": "Toykit",
     "image": "assets/skills/paper-to-mobile-epub.jpg",
-    "tags": [
-      "Skill"
-    ],
+    "tags": [],
     "links": [
       {
         "type": "code",
@@ -24,8 +22,8 @@
     "topic": "Research Work",
     "image": "assets/papers/dc185460-2389-591d-840c-c2392fd44d80-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "3D Question Answering"
+      "3D",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -42,8 +40,7 @@
     "topic": "Research Work",
     "image": "assets/papers/b5a92688-2316-5dbb-8b56-2a6def60c3ba-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Test-Time Adaptation"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -60,10 +57,7 @@
     "topic": "Research Work",
     "image": "assets/papers/acc4f485-e9a5-52ae-83ce-6811ec8a4354-0.jpg",
     "tags": [
-      "Crowd Analysis",
-      "Crowd Counting",
-      "Crowd Localization",
-      "Benchmark",
+      "Visual Understanding",
       "Dataset"
     ],
     "links": [
@@ -81,9 +75,8 @@
     "topic": "Research Work",
     "image": "assets/papers/7272e466-4577-5368-95a2-dfa516fc4465-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Sketch Generation",
-      "Diffusion Models"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -100,9 +93,8 @@
     "topic": "Research Work",
     "image": "assets/papers/386567e3-d0cf-5b8e-9a09-cc8cea24b2eb-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Sketch Generation",
-      "Zero-Shot Learning"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -119,8 +111,7 @@
     "topic": "Research Work",
     "image": "assets/papers/8a75028d-c8e3-56ae-9216-efa365fc10e5-0.jpg",
     "tags": [
-      "Large Language Models",
-      "Text Embedding"
+      "LLM"
     ],
     "links": [
       {
@@ -137,8 +128,10 @@
     "topic": "Research Work",
     "image": "assets/papers/b0714a8a-b3de-5532-8406-776e2bf9daa2-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Texture Analysis"
+      "3D",
+      "Geometry",
+      "Segmentation",
+      "Dataset"
     ],
     "links": [
       {
@@ -156,9 +149,9 @@
     "topic": "Research Work",
     "image": "assets/papers/6f77d436-dfad-57fe-8b34-8b326ab3f965-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "3D Question Answering",
-      "LLM Reasoning"
+      "3D",
+      "LLM",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -175,8 +168,8 @@
     "topic": "Research Work",
     "image": "assets/papers/3b90b08b-fc7c-55be-8f8a-79a7ef56e93d-0.jpg",
     "tags": [
-      "Visual Recognition",
-      "Medical Image Segmentation"
+      "2D",
+      "Segmentation"
     ],
     "links": [
       {
@@ -193,8 +186,7 @@
     "topic": "Research Work",
     "image": "assets/papers/5998f235-a272-5aed-8004-e48af5ae5e95-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Point Sampling"
+      "Geometry"
     ],
     "links": [
       {
@@ -211,10 +203,7 @@
     "topic": "Research Work",
     "image": "assets/papers/91b0fc36-fd12-5f89-9991-c6da24ed649b-0.jpg",
     "tags": [
-      "Crowd Analysis",
-      "Crowd Localization",
-      "Crowd Tracking",
-      "Optimal Transport"
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -231,9 +220,7 @@
     "topic": "Research Work",
     "image": "assets/papers/ad27689c-2763-55ba-864c-d5c2510cab47-0.jpg",
     "tags": [
-      "Crowd Analysis",
-      "Crowd Tracking",
-      "Transformers"
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -250,8 +237,7 @@
     "topic": "Research Work",
     "image": "assets/papers/c50cfbe1-bc41-5ccf-b647-6b9ac8f0bfe5-0.jpg",
     "tags": [
-      "Representation Learning",
-      "Sparse Autoencoding"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -268,8 +254,8 @@
     "topic": "Research Work",
     "image": "assets/papers/01c49737-2fae-5831-91bb-e9e972a100a8-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Icon Generation"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -286,9 +272,7 @@
     "topic": "Research Work",
     "image": "assets/papers/f5c0f442-6922-5896-8b4d-8145a8c66732-0.jpg",
     "tags": [
-      "Human Motion & Crowd Simulation",
-      "Crowd Simulation",
-      "Diffusion Models"
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -305,9 +289,8 @@
     "topic": "Research Work",
     "image": "assets/papers/f3b1e91b-ea39-5a0a-9852-a74b2aa10ee0-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Stylization",
-      "Visual Emotion Generation"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -324,7 +307,8 @@
     "topic": "Research Work",
     "image": "assets/papers/573ba555-2de7-59f3-b790-64f1a2f208a3-0.jpg",
     "tags": [
-      "Large Language Models"
+      "Generation & Editing",
+      "LLM"
     ],
     "links": [
       {
@@ -341,9 +325,8 @@
     "topic": "Research Work",
     "image": "assets/papers/13b6e077-c703-5c95-a9d9-b2fa56a4697f-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Generation",
-      "Visual Emotion Generation"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -360,8 +343,7 @@
     "topic": "Research Work",
     "image": "assets/papers/763be4bd-9b42-5252-82c5-a892f8fe4db7-0.jpg",
     "tags": [
-      "Large Language Models",
-      "Semantic Textual Similarity"
+      "LLM"
     ],
     "links": [
       {
@@ -378,8 +360,8 @@
     "topic": "Research Work",
     "image": "assets/papers/4fca0a0e-00d8-542d-bc2f-f87a64bcd669-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Decomposition"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -396,9 +378,10 @@
     "topic": "Research Work",
     "image": "assets/papers/5aa43752-b7ce-5ed8-9f11-eae784c4e4db-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Building Reconstruction",
-      "Shape Abstraction"
+      "3D",
+      "Geometry",
+      "Reconstruction",
+      "Dataset"
     ],
     "links": [
       {
@@ -415,9 +398,7 @@
     "topic": "Research Work",
     "image": "assets/papers/a6ea338b-0d09-5052-b6f5-10b54c3bd5ae-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Long-Tailed Recognition",
-      "Learning with Noisy Labels"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -434,9 +415,7 @@
     "topic": "Research Work",
     "image": "assets/papers/ca2e05bc-ee34-5423-adfd-8e5ea5cd0d73-0.jpg",
     "tags": [
-      "Large Language Models",
-      "LLM Reasoning",
-      "Reinforcement Learning"
+      "LLM"
     ],
     "links": [
       {
@@ -453,8 +432,7 @@
     "topic": "Research Work",
     "image": "assets/papers/c3412a32-4bd2-503f-aa76-a3b0f4f0becd-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Continual Test-Time Adaptation"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -471,9 +449,8 @@
     "topic": "Research Work",
     "image": "assets/papers/ab725327-b57b-5d42-b5e1-6abedd89b13a-0.jpg",
     "tags": [
-      "Neural Rendering",
-      "Radiance Field Modeling",
-      "Gaussian Splatting"
+      "3D",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -490,9 +467,7 @@
     "topic": "Research Work",
     "image": "assets/papers/c8a12d50-d4ab-5b79-9102-7b72c6114fd2-0.jpg",
     "tags": [
-      "Large Language Models",
-      "Named Entity Recognition",
-      "Empirical Study"
+      "LLM"
     ],
     "links": [
       {
@@ -509,8 +484,7 @@
     "topic": "Research Work",
     "image": "assets/papers/a806a25a-4054-5a6a-986c-45b255619bcc-0.jpg",
     "tags": [
-      "Large Language Models",
-      "LLM Memory"
+      "LLM"
     ],
     "links": [
       {
@@ -527,8 +501,8 @@
     "topic": "Research Work",
     "image": "assets/papers/397c061d-da9d-5511-8593-b30434f6169e-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Style Transfer"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -545,9 +519,8 @@
     "topic": "Research Work",
     "image": "assets/papers/ac09f1c4-f620-5b78-800a-37e4bb941b25-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Surface Reconstruction",
-      "Multi-View Learning"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -564,9 +537,8 @@
     "topic": "Research Work",
     "image": "assets/papers/ed5100b9-6dd5-5dbd-8598-dc0382356eb7-0.jpg",
     "tags": [
-      "Layout Generation",
-      "Structured Layout Generation",
-      "Representation Disentanglement"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -583,8 +555,7 @@
     "topic": "Research Work",
     "image": "assets/papers/e783110d-ce82-5fa0-a1df-2c50046e181e-0.jpg",
     "tags": [
-      "Large Language Models",
-      "LLM Reasoning"
+      "LLM"
     ],
     "links": [
       {
@@ -601,8 +572,7 @@
     "topic": "Research Work",
     "image": "assets/papers/5ff88166-29f5-54ba-9947-46cb838623f8-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Out-of-Distribution Detection"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -619,9 +589,7 @@
     "topic": "Research Work",
     "image": "assets/papers/fc0a4d1b-6718-5e17-b5db-f287fc0413ed-0.jpg",
     "tags": [
-      "Large Language Models",
-      "Text Embedding",
-      "Representation Compression"
+      "LLM"
     ],
     "links": [
       {
@@ -638,8 +606,9 @@
     "topic": "Research Work",
     "image": "assets/papers/982fbc06-a545-5e6f-8dff-32ff978242de-0.jpg",
     "tags": [
-      "3D Generation",
-      "B-Rep Generation"
+      "3D",
+      "Generation & Editing",
+      "Geometry"
     ],
     "links": [
       {
@@ -656,9 +625,8 @@
     "topic": "Research Work",
     "image": "assets/papers/6f5d9a4e-9d74-5495-9011-bb26b4bb7426-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Editing",
-      "Visual Emotion Generation"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -675,8 +643,8 @@
     "topic": "Research Work",
     "image": "assets/papers/57782b18-7005-5ac6-810c-5a74b3a9d0ae-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Visual Concept Blending"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -693,8 +661,9 @@
     "topic": "Research Work",
     "image": "assets/papers/31b9f1ea-0876-556b-84fa-6c577ecd2873-0.jpg",
     "tags": [
-      "3D Generation",
-      "Wireframe Generation"
+      "3D",
+      "Generation & Editing",
+      "Geometry"
     ],
     "links": [
       {
@@ -711,8 +680,8 @@
     "topic": "Research Work",
     "image": "assets/papers/0e5d00c9-f44f-5a1b-a135-15b11eaad183-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Style Transfer"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -729,8 +698,7 @@
     "topic": "Research Work",
     "image": "assets/papers/91ee5e34-ed2d-506a-a267-6a43384afcae-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Graph Visualization"
+      "Visualization"
     ],
     "links": [
       {
@@ -747,8 +715,9 @@
     "topic": "Research Work",
     "image": "assets/papers/1d9b7573-6db0-55ee-8a6e-85b309b3ba2a-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Surface Reconstruction"
+      "3D",
+      "Geometry",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -765,9 +734,8 @@
     "topic": "Research Work",
     "image": "assets/papers/207d6dae-60a8-51f7-9373-2ce9c8a00ad7-0.jpg",
     "tags": [
-      "3D Generation",
-      "Point Cloud Generation",
-      "GANs"
+      "3D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -784,8 +752,7 @@
     "topic": "Research Work",
     "image": "assets/papers/30d6cbd1-2514-5f7d-bb86-143378fd0066-0.jpg",
     "tags": [
-      "Crowd Analysis",
-      "Multi-View People Detection"
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -802,9 +769,7 @@
     "topic": "Research Work",
     "image": "assets/papers/fdaed1a3-fe1e-5c4b-a2dd-751bafd684db-0.jpg",
     "tags": [
-      "Crowd Analysis",
-      "Crowd Localization",
-      "Optimal Transport"
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -821,8 +786,8 @@
     "topic": "Research Work",
     "image": "assets/papers/72de798a-42a8-5720-b143-03559de2bccb-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Skeleton Extraction"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -839,9 +804,8 @@
     "topic": "Research Work",
     "image": "assets/papers/0c1beb10-eac8-5117-8dea-da8705e8c8b3-0.jpg",
     "tags": [
-      "Human Motion & Crowd Simulation",
-      "Human Motion Generation",
-      "Diffusion Models"
+      "3D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -858,8 +822,8 @@
     "topic": "Research Work",
     "image": "assets/papers/a27a2735-1db4-5791-9cc3-5972696827d6-0.jpg",
     "tags": [
-      "Human Motion & Crowd Simulation",
-      "Human-Object Interaction Generation"
+      "3D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -876,8 +840,9 @@
     "topic": "Research Work",
     "image": "assets/papers/a6c37170-9adc-5a33-8791-d8e9e2949722-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Texture Synthesis"
+      "2D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -894,8 +859,10 @@
     "topic": "Research Work",
     "image": "assets/papers/2469549e-a4a0-5969-8379-8d3fa11ae8fc-0.jpg",
     "tags": [
-      "3D Generation",
-      "Wireframe Generation"
+      "3D",
+      "Generation & Editing",
+      "Geometry",
+      "Dataset"
     ],
     "links": [
       {
@@ -916,8 +883,7 @@
     "topic": "Research Work",
     "image": "assets/papers/c603a09d-5010-5212-830e-31313b881f84-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Long-Tailed Recognition"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -934,9 +900,8 @@
     "topic": "Research Work",
     "image": "assets/papers/91ed7aa3-4e91-586e-9fab-12b53bc814a8-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Floorplan Reconstruction",
-      "Implicit Neural Representations"
+      "2D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -953,10 +918,8 @@
     "topic": "Research Work",
     "image": "assets/papers/eac33d6f-1596-5093-9d5b-d13208566840-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Generation",
-      "Visual Emotion Generation",
-      "Diffusion Models"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -973,9 +936,8 @@
     "topic": "Research Work",
     "image": "assets/papers/46ab7d22-513d-51f7-aa4a-b29629b487a4-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Stylization",
-      "One-Shot Learning"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -992,8 +954,7 @@
     "topic": "Research Work",
     "image": "assets/papers/c0512142-c900-50ad-abae-b59fbef432ec-0.jpg",
     "tags": [
-      "Robust Learning & Domain Adaptation",
-      "Long-Tailed Recognition"
+      "Learning Methods"
     ],
     "links": [
       {
@@ -1010,8 +971,8 @@
     "topic": "Research Work",
     "image": "assets/papers/7e3ba415-0ec9-5864-8156-cd29168d6b74-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "Transformers"
+      "3D",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -1028,10 +989,9 @@
     "topic": "Research Work",
     "image": "assets/papers/c8c6b8f0-be43-53d6-af17-2a02509c8248-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "3D Instance Segmentation",
-      "Dataset",
-      "Benchmark"
+      "3D",
+      "Segmentation",
+      "Dataset"
     ],
     "links": [
       {
@@ -1048,8 +1008,9 @@
     "topic": "Research Work",
     "image": "assets/papers/03f1be7d-d33f-558a-8de2-66330a0b5241-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Texture Generation"
+      "3D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -1066,9 +1027,8 @@
     "topic": "Research Work",
     "image": "assets/papers/1ec4f117-1c3b-5159-b37f-54eaaed2c98f-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "Object Motion Prediction",
-      "Weakly Supervised Learning"
+      "3D",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -1085,10 +1045,9 @@
     "topic": "Research Work",
     "image": "assets/papers/c73c2d9a-0e23-5301-95e2-1363391d93ba-0.jpg",
     "tags": [
-      "Robotics",
-      "Autonomous Scanning",
-      "Active Reconstruction",
-      "Reinforcement Learning"
+      "3D",
+      "Reconstruction",
+      "Robotics"
     ],
     "links": [
       {
@@ -1105,8 +1064,9 @@
     "topic": "Research Work",
     "image": "assets/papers/d171fad8-f510-57db-afac-bf8ee476c52b-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Texture Synthesis"
+      "2D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -1123,9 +1083,7 @@
     "topic": "Research Work",
     "image": "assets/papers/8c1e4312-d3e4-566f-9217-b0ea48e0071a-0.jpg",
     "tags": [
-      "Robotics",
-      "Robotic Packing",
-      "Reinforcement Learning"
+      "Robotics"
     ],
     "links": [
       {
@@ -1142,8 +1100,8 @@
     "topic": "Research Work",
     "image": "assets/papers/1cf34bbb-3beb-55ef-963d-7957b41e5db5-0.jpg",
     "tags": [
-      "Robotics",
-      "Object Manipulation"
+      "3D",
+      "Robotics"
     ],
     "links": [
       {
@@ -1160,8 +1118,8 @@
     "topic": "Research Work",
     "image": "assets/papers/ed4e3d18-85e8-5311-8ed9-4ea4510d0248-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Active Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1178,7 +1136,8 @@
     "topic": "Research Work",
     "image": "assets/papers/c9ee126d-e5d0-59de-8bfd-e68a198c362c-0.jpg",
     "tags": [
-      "Visual Recognition",
+      "2D",
+      "Visual Understanding",
       "Dataset"
     ],
     "links": [
@@ -1196,9 +1155,8 @@
     "topic": "Research Work",
     "image": "assets/papers/38e0c46b-0f73-5ae4-a475-bcf70106f1f7-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "3D Semantic Segmentation",
-      "Weakly Supervised Learning"
+      "3D",
+      "Segmentation"
     ],
     "links": [
       {
@@ -1215,8 +1173,8 @@
     "topic": "Research Work",
     "image": "assets/papers/2876e2d4-e55f-56cb-b04d-f38231bf4e42-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Implicit Neural Representations"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1233,8 +1191,9 @@
     "topic": "Research Work",
     "image": "assets/papers/d00f381d-7982-5f71-8d60-8b405c676380-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Completion"
+      "3D",
+      "Geometry",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1251,9 +1210,8 @@
     "topic": "Research Work",
     "image": "assets/papers/18a39ba9-f8bd-5d18-95bd-ebfe5554e254-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Colorization",
-      "Self-Supervised Learning"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1270,8 +1228,9 @@
     "topic": "Research Work",
     "image": "assets/papers/d4bd5087-88e4-5a73-bcde-2668c639cf0c-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Material Transfer"
+      "3D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -1288,8 +1247,7 @@
     "topic": "Research Work",
     "image": "assets/papers/6aa29dce-da12-5303-a7b6-3e21d8323978-0.jpg",
     "tags": [
-      "Robotics",
-      "Robotic Grasping"
+      "Robotics"
     ],
     "links": [
       {
@@ -1306,8 +1264,8 @@
     "topic": "Research Work",
     "image": "assets/papers/05b09c4c-a3c4-52b4-bce6-7aaec115c733-0.jpg",
     "tags": [
-      "Layout Generation",
-      "Layout Blending"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1324,8 +1282,7 @@
     "topic": "Research Work",
     "image": "assets/papers/8589e613-b6e9-5ade-abc3-e573d0f33827-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Chart Animation"
+      "Visualization"
     ],
     "links": [
       {
@@ -1342,8 +1299,9 @@
     "topic": "Research Work",
     "image": "assets/papers/c1ad788c-eb33-553a-9a82-9649252a9988-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Point Cloud Registration"
+      "3D",
+      "Geometry",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1360,8 +1318,8 @@
     "topic": "Research Work",
     "image": "assets/papers/233d26d2-99d8-56d8-97d8-c6b8a2669a59-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Scene Reconstruction",
+      "3D",
+      "Reconstruction",
       "Dataset"
     ],
     "links": [
@@ -1379,9 +1337,8 @@
     "topic": "Research Work",
     "image": "assets/papers/7925666e-cc18-5c66-aee3-180046a921d7-0.jpg",
     "tags": [
-      "Robotics",
-      "Autonomous Scanning",
-      "Path Planning"
+      "3D",
+      "Robotics"
     ],
     "links": [
       {
@@ -1398,9 +1355,9 @@
     "topic": "Research Work",
     "image": "assets/papers/c3d8a3b0-b755-51c6-b3ff-ed79b68c3f55-0.jpg",
     "tags": [
-      "Robotics",
-      "Autonomous Scanning",
-      "Scene Reconstruction"
+      "3D",
+      "Reconstruction",
+      "Robotics"
     ],
     "links": [
       {
@@ -1417,9 +1374,8 @@
     "topic": "Research Work",
     "image": "assets/papers/d332e7f3-b105-5fe2-8b90-e40c5bbab64a-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Orientation",
-      "Reinforcement Learning"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1436,8 +1392,9 @@
     "topic": "Research Work",
     "image": "assets/papers/8680fe82-4df3-58e5-9722-126cc6f86db7-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Decomposition"
+      "3D",
+      "Geometry",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1454,9 +1411,7 @@
     "topic": "Research Work",
     "image": "assets/papers/214c98f0-5989-5e75-838d-c97dbeb1f3e9-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Glyph Design",
-      "Reinforcement Learning"
+      "Visualization"
     ],
     "links": [
       {
@@ -1473,8 +1428,7 @@
     "topic": "Research Work",
     "image": "assets/papers/106f03a8-1374-5395-accb-1ec8a06e248a-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Chart Perception"
+      "Visualization"
     ],
     "links": [
       {
@@ -1491,9 +1445,7 @@
     "topic": "Research Work",
     "image": "assets/papers/9455f75d-1b68-58b0-956a-ebaef2655f5a-0.jpg",
     "tags": [
-      "Robotics",
-      "Robotic Packing",
-      "Reinforcement Learning"
+      "Robotics"
     ],
     "links": [
       {
@@ -1510,8 +1462,9 @@
     "topic": "Research Work",
     "image": "assets/papers/f3cd735d-cc13-51c7-853e-4453389544c3-0.jpg",
     "tags": [
-      "3D Generation",
-      "Procedural Modeling"
+      "3D",
+      "Generation & Editing",
+      "Geometry"
     ],
     "links": [
       {
@@ -1528,8 +1481,8 @@
     "topic": "Research Work",
     "image": "assets/papers/2515ca56-be19-5da1-b5f2-ac8a244c2003-0.jpg",
     "tags": [
-      "Layout Generation",
-      "Floorplan Generation"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1546,8 +1499,7 @@
     "topic": "Research Work",
     "image": "assets/papers/642a2765-b9b0-55a2-8d2a-f31fa4f9cceb-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Infographic Analysis"
+      "Visualization"
     ],
     "links": [
       {
@@ -1564,8 +1516,9 @@
     "topic": "Research Work",
     "image": "assets/papers/547b7507-ece7-5d6f-99f5-e67ba96828a8-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Transparent Object Reconstruction"
+      "3D",
+      "Reconstruction",
+      "Dataset"
     ],
     "links": [
       {
@@ -1587,8 +1540,8 @@
     "topic": "Research Work",
     "image": "assets/papers/e9ce0851-c8f8-58d0-8673-3eeb537715e8-0.jpg",
     "tags": [
-      "Visual Recognition",
-      "Object Segmentation"
+      "2D",
+      "Segmentation"
     ],
     "links": [
       {
@@ -1605,8 +1558,7 @@
     "topic": "Research Work",
     "image": "assets/papers/96d9c0da-2795-5fa2-9630-ffbd9f3ae5d2-0.jpg",
     "tags": [
-      "Information Visualization",
-      "Scatterplot Visualization"
+      "Visualization"
     ],
     "links": [
       {
@@ -1623,8 +1575,8 @@
     "topic": "Research Work",
     "image": "assets/papers/1b0f31a1-8eee-5970-b0f9-edfb36faeb2b-0.jpg",
     "tags": [
-      "3D Generation",
-      "3D Shape Generation"
+      "3D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1641,9 +1593,10 @@
     "topic": "Research Work",
     "image": "assets/papers/d94ca5d3-5c79-539b-ac5e-f6aacfd7ae78-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "Object Motion Prediction",
-      "Object Part Segmentation"
+      "3D",
+      "Segmentation",
+      "Visual Understanding",
+      "Dataset"
     ],
     "links": [
       {
@@ -1664,8 +1617,7 @@
     "topic": "Research Work",
     "image": "assets/papers/7b00f880-6878-5443-bfde-21efd831259c-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Point Sampling"
+      "Geometry"
     ],
     "links": [
       {
@@ -1682,8 +1634,8 @@
     "topic": "Research Work",
     "image": "assets/papers/c6591dc3-c6a5-59e4-9057-5e509a497b37-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Point Cloud Upsampling"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1700,8 +1652,8 @@
     "topic": "Research Work",
     "image": "assets/papers/0d7bb6bb-41ca-5bac-bf09-2375298fc7f7-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Transformation"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1718,8 +1670,8 @@
     "topic": "Research Work",
     "image": "assets/papers/2f91205a-c731-50f0-bfec-149db81572ea-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Style Transfer"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1736,8 +1688,8 @@
     "topic": "Research Work",
     "image": "assets/papers/6086f87a-e3a2-55ea-8f5e-2bbf5e2ff4b9-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Surface Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1754,8 +1706,8 @@
     "topic": "Research Work",
     "image": "assets/papers/115fcc60-c74a-5845-ba6f-61792309ff35-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Surface Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -1772,8 +1724,8 @@
     "topic": "Research Work",
     "image": "assets/papers/9f126677-b2e6-514a-8b2d-54f5212365a9-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "Object Functionality Prediction"
+      "3D",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -1790,8 +1742,8 @@
     "topic": "Research Work",
     "image": "assets/papers/ae492fdb-6154-559b-a518-c71ee5250bfe-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Transformation"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1808,8 +1760,9 @@
     "topic": "Research Work",
     "image": "assets/papers/90d8b5bd-c1c4-5844-b269-de1aed52523d-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Texture Synthesis"
+      "2D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -1826,8 +1779,8 @@
     "topic": "Research Work",
     "image": "assets/papers/71f93a01-8454-5bee-b073-126b7b66dcbe-0.jpg",
     "tags": [
-      "3D Generation",
-      "3D Shape Generation"
+      "3D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -1844,8 +1797,9 @@
     "topic": "Research Work",
     "image": "assets/papers/decfa3e0-8d66-5260-9c8f-9587f35aa5e5-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Transparent Object Reconstruction"
+      "3D",
+      "Reconstruction",
+      "Dataset"
     ],
     "links": [
       {
@@ -1862,8 +1816,8 @@
     "topic": "Research Work",
     "image": "assets/papers/e6ddfdbc-c732-57eb-91e2-02f3621b8c32-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Symmetry"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1880,8 +1834,8 @@
     "topic": "Research Work",
     "image": "assets/papers/bfa6f835-47a1-5f89-a87d-3c3887d90613-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Correspondence"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -1898,9 +1852,9 @@
     "topic": "Research Work",
     "image": "assets/papers/63a193b8-f531-5c59-924f-0d83c8d3e19c-0.jpg",
     "tags": [
-      "Texture & Material",
-      "Texture Synthesis",
-      "Texture Analysis"
+      "2D",
+      "Generation & Editing",
+      "Rendering & Materials"
     ],
     "links": [
       {
@@ -1933,8 +1887,7 @@
     "topic": "Research Work",
     "image": "assets/papers/a33a2f33-1b78-5417-b6aa-056206960edf-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Point Sampling"
+      "Geometry"
     ],
     "links": [
       {
@@ -1951,8 +1904,7 @@
     "topic": "Research Work",
     "image": "assets/papers/6c1fadc0-7269-5a1d-8103-1c9b9d03a2d3-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Point Sampling"
+      "Geometry"
     ],
     "links": [
       {
@@ -1969,8 +1921,8 @@
     "topic": "Research Work",
     "image": "assets/papers/9e27329c-d8d3-5d5e-9c92-92d42ba0056a-0.jpg",
     "tags": [
-      "3D Scene Understanding",
-      "Object Functionality Prediction"
+      "3D",
+      "Visual Understanding"
     ],
     "links": [
       {
@@ -1987,8 +1939,8 @@
     "topic": "Research Work",
     "image": "assets/papers/4423520a-fb4f-5440-a88e-8f265491b02b-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Active Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -2005,8 +1957,8 @@
     "topic": "Research Work",
     "image": "assets/papers/7b3c7d0f-7d51-50e8-af26-16dc4f1552bd-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Decomposition"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -2023,8 +1975,8 @@
     "topic": "Research Work",
     "image": "assets/papers/e6377a65-e63f-5ea7-b7de-9e79477334a9-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Shape Transformation"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -2041,9 +1993,8 @@
     "topic": "Research Work",
     "image": "assets/papers/124a13e2-6415-5344-93ae-709ccfb7d59e-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Autonomous Scanning",
-      "Active Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {
@@ -2060,8 +2011,8 @@
     "topic": "Research Work",
     "image": "assets/papers/28e5e09e-b388-5057-a30d-dcfbef76cf56-0.jpg",
     "tags": [
-      "Image Generation & Editing",
-      "Image Completion"
+      "2D",
+      "Generation & Editing"
     ],
     "links": [
       {
@@ -2078,8 +2029,8 @@
     "topic": "Research Work",
     "image": "assets/papers/965fa848-ab6e-507f-a38b-16524fcf8c39-0.jpg",
     "tags": [
-      "Geometry Processing",
-      "Skeleton Extraction"
+      "3D",
+      "Geometry"
     ],
     "links": [
       {
@@ -2096,8 +2047,8 @@
     "topic": "Research Work",
     "image": "assets/papers/dc36a8f2-2093-5ce1-ad5a-0086f7eac7fa-0.jpg",
     "tags": [
-      "3D Reconstruction",
-      "Surface Reconstruction"
+      "3D",
+      "Reconstruction"
     ],
     "links": [
       {

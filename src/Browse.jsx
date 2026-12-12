@@ -3,8 +3,13 @@ import filterConfig from '../data/awesome_filters.json';
 import {awesomeTopics} from './data.js';
 
 const C=createContext(null);export const useBrowse=()=>useContext(C);
-const emptyFilters={query:'',topic:'',tags:[]};
+const emptyFilters={query:'',topics:[],requiredTags:[],anyTags:[]};
 const dictionaryOrder=new Intl.Collator('en',{sensitivity:'base'}).compare;
+const tagDescriptions={
+ neutral:'Not selected. Activate to require this tag.',
+ required:'Required tag. Activate to switch to match any.',
+ any:'Match-any tag. Activate to clear.'
+};
 
 function getTagOptions(entries){
  const counts=new Map();
@@ -68,31 +73,47 @@ export function AwesomeSearch(){
  </div>;
 }
 
+export function ClearFilters(){
+ const {filters,setFilters}=useBrowse();
+ const hasSelection=filters.topics.length||filters.requiredTags.length||filters.anyTags.length;
+ return <button type="button" className="awesome-text-button" aria-label="Clear topics and tags" disabled={!hasSelection}
+  onClick={()=>setFilters(current=>({...emptyFilters,query:current.query}))}>Clear</button>;
+}
+
 export function TagFilters(){
  const {filters,setFilters,tagOptions}=useBrowse();
  const [expanded,setExpanded]=useState(false);
  const {pinned,ordinary,preview}=tagOptions;
- const setTopic=topic=>setFilters(current=>current.topic===topic?current:{...current,topic});
- const toggle=tag=>setFilters(current=>({
+ const toggleTopic=topic=>setFilters(current=>({
   ...current,
-  tags:current.tags.includes(tag)?current.tags.filter(value=>value!==tag):[...current.tags,tag]
+  topics:current.topics.includes(topic)?current.topics.filter(item=>item!==topic):[...current.topics,topic]
  }));
- const renderTag=tag=><button key={tag} type="button" aria-pressed={filters.tags.includes(tag)}
-  onClick={()=>toggle(tag)}>{tag}</button>;
+ const cycleTag=tag=>setFilters(current=>{
+  if(current.requiredTags.includes(tag))return {
+   ...current,
+   requiredTags:current.requiredTags.filter(item=>item!==tag),
+   anyTags:[...current.anyTags,tag]
+  };
+  if(current.anyTags.includes(tag))return {
+   ...current,
+   anyTags:current.anyTags.filter(item=>item!==tag)
+  };
+  return {...current,requiredTags:[...current.requiredTags,tag]};
+ });
+ const renderTag=tag=>{
+  const state=filters.requiredTags.includes(tag)?'required':filters.anyTags.includes(tag)?'any':'neutral';
+  return <button key={tag} type="button" data-filter-state={state} aria-description={tagDescriptions[state]}
+   onClick={()=>cycleTag(tag)}>{tag}</button>;
+ };
 
- return <div className="awesome-tag-filters">
-  <div className="awesome-filter-pills" role="group" aria-label="Filter by topic">
-   <button type="button" aria-pressed={!filters.topic} onClick={()=>setTopic('')}>All topics</button>
-   {awesomeTopics.map(topic=><button key={topic} type="button" aria-pressed={filters.topic===topic}
-    onClick={()=>setTopic(topic)}>{topic}</button>)}
-  </div>
-  <div id="awesome-tag-options" className="awesome-filter-pills" role="group" aria-label="Filter by tag">
-   <button type="button" aria-pressed={filters.tags.length===0}
-    onClick={()=>setFilters(current=>current.tags.length?{...current,tags:[]}:current)}>All tags</button>
-   {pinned.map(renderTag)}
-   {(expanded?ordinary:preview).map(renderTag)}
-   {preview.length<ordinary.length&&<button type="button" className="awesome-more-tags" aria-expanded={expanded}
-    aria-controls="awesome-tag-options" onClick={()=>setExpanded(!expanded)}>{expanded?'Less':'More'}</button>}
-  </div>
+ return <div id="awesome-tag-options" className="awesome-tag-filters" role="group" aria-label="Filter by topic and tags">
+  {awesomeTopics.map(topic=><button key={topic} type="button" aria-label={`Topic: ${topic}`}
+   aria-pressed={filters.topics.includes(topic)} onClick={()=>toggleTopic(topic)}>{topic}</button>)}
+  {pinned.map(renderTag)}
+  {(expanded?ordinary:preview).map(renderTag)}
+  {preview.length<ordinary.length&&<div className="awesome-filter-actions">
+   <button type="button" className="awesome-text-button" aria-expanded={expanded}
+    aria-controls="awesome-tag-options" onClick={()=>setExpanded(!expanded)}>{expanded?'Less':'More'}</button>
+  </div>}
  </div>;
 }
