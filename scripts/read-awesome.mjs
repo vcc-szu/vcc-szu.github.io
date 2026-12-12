@@ -1,12 +1,12 @@
 import {readFile, stat} from 'node:fs/promises';
 import {awesomeTopics, resourceLabel} from '../src/data.js';
+import {readResearchDb} from './research-db.mjs';
 
 const publicRoot = new URL('../public/', import.meta.url);
 const assetsRoot = new URL('assets/', publicRoot);
 
 export async function readAwesome() {
- const entries = JSON.parse(await readFile(new URL('../data/awesome.json', import.meta.url), 'utf8'));
- if (!Array.isArray(entries)) throw new Error('Awesome data must be an array of resources');
+ const entries = (await readResearchDb()).filter(entry => entry.links.length);
  const {pinnedTags, ordinaryTags, previewTagCount} = JSON.parse(await readFile(new URL('../data/awesome_filters.json', import.meta.url), 'utf8'));
  if (!Array.isArray(pinnedTags) || !Array.isArray(ordinaryTags) || !Number.isSafeInteger(previewTagCount) || previewTagCount < 0) {
   throw new Error('Expected pinnedTags, ordinaryTags, and a nonnegative previewTagCount in awesome_filters.json');
@@ -17,15 +17,9 @@ export async function readAwesome() {
  }
  const allowedTags = new Set(configuredTags);
 
- const ids = new Set();
  for (const entry of entries) {
-  const {id, title, description, topic, time, image, tags, links} = entry;
-  if (!nonempty(id) || ids.has(id)) throw new Error(`Missing or duplicate Awesome ID: ${id}`);
-  ids.add(id);
-
-  if (!nonempty(title) || !nonempty(description)) throw new Error(`Missing title or description for ${id}`);
+  const {title, topic, image, tags, links} = entry;
   if (!awesomeTopics.includes(topic)) throw new Error(`Expected one Awesome topic for ${title}`);
-  if (!validTime(time)) throw new Error(`Expected a year or ISO date for ${title}`);
   const preview = nonempty(image) && image.startsWith('assets/') ? new URL(image, publicRoot) : null;
   if (!preview?.href.startsWith(assetsRoot.href) || !(await stat(preview).catch(() => null))?.isFile()) {
    throw new Error(`Missing or invalid preview image for ${title}`);
@@ -33,8 +27,6 @@ export async function readAwesome() {
   if (!Array.isArray(tags) || !tags.every(tag => allowedTags.has(tag)) || new Set(tags).size !== tags.length) {
    throw new Error(`Invalid or duplicate tags for ${title}`);
   }
-  if (!Array.isArray(links) || !links.length) throw new Error(`No Code or Dataset links for ${title}`);
-
   const urls = new Set();
   const labels = new Set();
   for (const link of links) {
@@ -54,10 +46,4 @@ export async function readAwesome() {
 
 function nonempty(value) {
  return typeof value === 'string' && value.trim().length > 0;
-}
-
-function validTime(time) {
- if (typeof time !== 'string' || !/^\d{4}(?:-\d{2}-\d{2})?$/.test(time)) return false;
- const date = new Date(time);
- return Number.isFinite(date.getTime()) && date.toISOString().startsWith(time);
 }

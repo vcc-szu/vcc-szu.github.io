@@ -1,9 +1,10 @@
 import React,{createContext,useContext,useEffect,useMemo,useState} from 'react';
 import filterConfig from '../data/awesome_filters.json';
-import {awesomeTopics} from './data.js';
 
 const C=createContext(null);export const useBrowse=()=>useContext(C);
-const emptyFilters={query:'',topics:[],requiredTags:[],anyTags:[]};
+export const keywordSearchPrefix='keywords:';
+const emptyFilters={query:'',domains:[],venues:[],yearFrom:'',yearTo:'',requiredTags:[],anyTags:[]};
+const navigationItems=[['work','WORKS'],['posts','POSTS']];
 const dictionaryOrder=new Intl.Collator('en',{sensitivity:'base'}).compare;
 const tagDescriptions={
  neutral:'Not selected. Activate to require this tag.',
@@ -26,16 +27,19 @@ function getTagOptions(entries){
  return {pinned,ordinary,preview};
 }
 
-export function BrowseProvider({entries,children}){
- const [filters,setFilters]=useState(emptyFilters),[hash,setHash]=useState('#awesome');
+export function BrowseProvider({entries,papers,children}){
+ const [filters,setFilters]=useState(emptyFilters),[hash,setHash]=useState('#work');
+ const [searchOptions,setSearchOptions]=useState({scope:'card',match:'all'});
  const [sort,setSort]=useState('newest');
+ const [showAllWorks,setShowAllWorks]=useState(false);
  const tagOptions=useMemo(()=>getTagOptions(entries),[entries]);
+ const clearFilters=query=>setFilters(current=>({...emptyFilters,query:query??current.query}));
  useEffect(()=>{
   let frame=0;
   const update=()=>{
    frame=0;
    if(location.hash.startsWith('#post/')){setHash('#posts');return;}
-   const targets=[...document.querySelectorAll('#awesome,#posts')];
+   const targets=navigationItems.map(([id])=>document.getElementById(id)).filter(Boolean);
    if(!targets.length)return;
    const line=100;
    let active=targets[0];
@@ -52,13 +56,13 @@ export function BrowseProvider({entries,children}){
   schedule();
   return()=>{cancelAnimationFrame(frame);observer.disconnect();mutations.disconnect();removeEventListener('scroll',schedule);removeEventListener('resize',schedule);removeEventListener('hashchange',schedule)};
  },[]);
- return <C.Provider value={{entries,filters,setFilters,sort,setSort,tagOptions,hash}}>{children}</C.Provider>;
+ return <C.Provider value={{entries,papers,filters,setFilters,clearFilters,searchOptions,setSearchOptions,sort,setSort,tagOptions,hash,showAllWorks,setShowAllWorks}}>{children}</C.Provider>;
 }
-export function Navigation(){
+export function Navigation({onNavigate}){
  const {hash}=useBrowse();
- return <>{[['awesome','AWESOME'],['posts','POSTS']].map(([id,name])=>{
+ return <>{navigationItems.map(([id,name])=>{
   const active=hash==='#'+id;
-  return <a key={id} href={'#'+id} className={active?'active':''} aria-current={active?'location':undefined}>{name}</a>;
+  return <a key={id} href={'#'+id} className={active?'active':''} aria-current={active?'location':undefined} onClick={onNavigate}>{name}</a>;
  })}</>;
 }
 
@@ -68,26 +72,24 @@ export function AwesomeSearch(){
   const query=event.target.value;
   setFilters(current=>({...current,query}));
  };
- return <div role="search" aria-label="Awesome resources">
-  <input className="awesome-search" aria-label="Search Awesome" type="search" placeholder="Search…" value={filters.query} onChange={search}/>
+ return <div role="search" aria-label="Work sharing resources">
+  <input className="awesome-search" aria-label="Search Work sharing" type="search" placeholder="Search…" value={filters.query} onChange={search}/>
  </div>;
 }
 
 export function ClearFilters(){
- const {filters,setFilters}=useBrowse();
- const hasSelection=filters.topics.length||filters.requiredTags.length||filters.anyTags.length;
- return <button type="button" className="awesome-text-button" aria-label="Clear topics and tags" disabled={!hasSelection}
-  onClick={()=>setFilters(current=>({...emptyFilters,query:current.query}))}>Clear</button>;
+ const {filters,clearFilters}=useBrowse();
+ const hasSelection=filters.domains.length||filters.venues.length||filters.yearFrom||filters.yearTo||
+  filters.requiredTags.length||filters.anyTags.length;
+ return <button type="button" className="awesome-text-button" aria-label="Clear filters" disabled={!hasSelection}
+  onClick={()=>clearFilters()}>Clear</button>;
 }
 
 export function TagFilters(){
  const {filters,setFilters,tagOptions}=useBrowse();
  const [expanded,setExpanded]=useState(false);
  const {pinned,ordinary,preview}=tagOptions;
- const toggleTopic=topic=>setFilters(current=>({
-  ...current,
-  topics:current.topics.includes(topic)?current.topics.filter(item=>item!==topic):[...current.topics,topic]
- }));
+ if(!pinned.length&&!ordinary.length)return null;
  const cycleTag=tag=>setFilters(current=>{
   if(current.requiredTags.includes(tag))return {
    ...current,
@@ -106,9 +108,7 @@ export function TagFilters(){
    onClick={()=>cycleTag(tag)}>{tag}</button>;
  };
 
- return <div id="awesome-tag-options" className="awesome-tag-filters" role="group" aria-label="Filter by topic and tags">
-  {awesomeTopics.map(topic=><button key={topic} type="button" aria-label={`Topic: ${topic}`}
-   aria-pressed={filters.topics.includes(topic)} onClick={()=>toggleTopic(topic)}>{topic}</button>)}
+ return <div id="awesome-tag-options" className="awesome-tag-filters" role="group" aria-label="Filter by tags">
   {pinned.map(renderTag)}
   {(expanded?ordinary:preview).map(renderTag)}
   {preview.length<ordinary.length&&<div className="awesome-filter-actions">

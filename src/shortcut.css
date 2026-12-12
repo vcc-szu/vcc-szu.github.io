@@ -1,0 +1,288 @@
+.shortcut-layout {
+ display: grid;
+ /* Align the card with the illustrated ring inside the SVG's transparent margins. */
+ grid-template-columns: minmax(0, 4fr) minmax(0, 5.4fr) minmax(0, 2.6fr);
+ align-items: center;
+}
+
+.shortcut-ring {
+ position: relative;
+}
+
+.shortcut-ring img {
+ display: block;
+ width: 100%;
+ height: auto;
+}
+
+.shortcut-ring-controls {
+ position: absolute;
+ inset: 0;
+ width: 100%;
+ height: 100%;
+ pointer-events: none;
+}
+
+.shortcut-petal {
+ fill: transparent;
+ pointer-events: fill;
+ cursor: pointer;
+}
+
+.shortcut-petal[aria-checked="true"] {
+ fill: #40041b80;
+}
+
+@media (hover: hover) {
+ .shortcut-petal[aria-checked="false"]:hover {
+  fill: #ffe0e753;
+ }
+
+ .shortcut-petal[aria-checked="true"]:hover {
+  fill: #40041b9c;
+ }
+}
+
+.shortcut-petal:focus {
+ outline: none;
+}
+
+:where(.shortcut-ring-controls[data-keyboard-focus="true"]) .shortcut-petal[aria-checked]:focus {
+ fill: #29050bd9;
+}
+
+.shortcut-petal[aria-checked]:active {
+ fill: #40041bbb;
+}
+
+.shortcut-projects {
+ display: flex;
+ flex-direction: column;
+ min-width: 0;
+ min-height: 0;
+ /* The 5.4fr middle and 2.6fr card share a height derived from the card's 3:4 ratio. */
+ aspect-ratio: 81 / 52;
+ padding-inline: clamp(16px, 2.4vw, 40px);
+}
+
+.shortcut-capsules,
+.shortcut-title-list {
+ flex: 1;
+ min-height: 0;
+ margin: 0;
+ list-style: none;
+ overflow: auto;
+ scrollbar-width: thin;
+ scrollbar-color: #d6b7c6 transparent;
+}
+
+.shortcut-capsules {
+ --capsule-density: 1;
+ --capsule-spacing: max(.55, calc(2 * var(--capsule-density) - 1));
+ display: flex;
+ align-items: center;
+ align-content: safe center;
+ flex-wrap: wrap;
+ row-gap: 8px;
+ column-gap: clamp(6px, calc(8px * var(--capsule-spacing)), 12px);
+ /* Leave room for the shadows inside the scroll area while keeping the capsule positions. */
+ margin: -10px -12px -14px;
+ padding: 13px 15px 17px;
+}
+
+.shortcut-capsules > li {
+ max-width: 100%;
+}
+
+.shortcut-capsules :is(.shortcut-project-link, .shortcut-view-all) {
+ display: inline-flex;
+ align-items: center;
+ min-height: calc(36px * var(--capsule-spacing));
+ max-width: 100%;
+ padding: calc(5px * var(--capsule-spacing)) calc(12px * var(--capsule-spacing));
+ border: 1px solid #b77594;
+ border-radius: 999px;
+ background: #f8eff3;
+ box-shadow: var(--work-card-shadow);
+ color: #573d49;
+ font: inherit;
+ font-size: calc(13px * var(--capsule-density));
+ font-weight: 600;
+ line-height: 1.28;
+ text-decoration: none;
+ overflow-wrap: anywhere;
+ cursor: pointer;
+}
+
+.shortcut-capsules .shortcut-view-all {
+ border-color: #930040;
+ background: #930040;
+ color: #fff;
+}
+
+@media (pointer: coarse) {
+ .shortcut-capsules :is(.shortcut-project-link, .shortcut-view-all) {
+  min-height: max(26px, calc(36px * var(--capsule-spacing)));
+ }
+}
+
+.shortcut-capsules .shortcut-project-link:hover {
+ border-color: #e5d8df;
+ background: #fff;
+}
+
+.shortcut-capsules .shortcut-view-all:hover {
+ border-color: #720032;
+ background: #720032;
+}
+
+.shortcut-projects :is(.shortcut-project-link, .shortcut-view-all):focus-visible {
+ outline: 2px solid #930040;
+ outline-offset: 2px;
+}
+
+.shortcut-title-list {
+ padding: 0;
+ scrollbar-gutter: stable;
+}
+
+.shortcut-title-list > li + li {
+ border-top: 1px solid #eee4e9;
+}
+
+.shortcut-title-list .shortcut-project-link {
+ display: block;
+ width: 100%;
+ overflow: hidden;
+ padding: 8px 6px;
+ border: 0;
+ border-radius: 4px;
+ background: transparent;
+ color: #414042;
+ font: inherit;
+ font-size: 13px;
+ line-height: 1.45;
+ text-align: start;
+ text-decoration: none;
+ text-overflow: ellipsis;
+ white-space: nowrap;
+ cursor: pointer;
+}
+
+.shortcut-title-list .shortcut-project-link:hover {
+ background: #faf3f6;
+ color: #930040;
+}
+
+.shortcut-projects span.shortcut-project-link {
+ cursor: default;
+}
+
+.shortcut-list-venue {
+ margin-inline-end: .35em;
+ color: #930040;
+ font-weight: 600;
+}
+
+.shortcut-card-column {
+ min-width: 0;
+}
+
+.shortcut-information {
+ display: flex;
+ flex-direction: column;
+ gap: 6px;
+ min-width: 0;
+ min-height: 0;
+ aspect-ratio: 3 / 4;
+ padding: clamp(12px, 1.5vw, 24px);
+ border: 1px solid #ebdfe5;
+ border-radius: 12px;
+ background: #fcf8fa;
+ box-shadow: var(--work-card-shadow);
+ overflow: auto;
+ overflow-wrap: anywhere;
+ scrollbar-width: thin;
+ scrollbar-color: #d6b7c6 transparent;
+}
+
+@media (hover: hover) {
+ .shortcut-capsules :is(.shortcut-project-link, .shortcut-view-all):hover,
+ .shortcut-information:hover {
+  box-shadow: var(--work-card-hover-shadow);
+ }
+}
+
+.shortcut-information h3 {
+ flex: none;
+ margin: 0;
+ color: #414042;
+ font-size: clamp(14px, 1.1vw, 17px);
+ line-height: 1.2;
+}
+
+.shortcut-information p {
+ flex: none;
+ margin: 0;
+ color: #645860;
+ font-size: 13px;
+ line-height: 1.4;
+}
+
+.shortcut-information .shortcut-paper-venue {
+ color: #930040;
+ font-weight: 600;
+}
+
+.shortcut-information .shortcut-paper-time {
+ color: #7c4a63;
+ font-variant-numeric: tabular-nums;
+}
+
+.shortcut-paper-excerpt {
+ flex: 1;
+ min-height: 0;
+ overflow: hidden;
+}
+
+.shortcut-paper-excerpt p {
+ display: -webkit-box;
+ overflow: hidden;
+ font-size: 12px;
+ line-height: 1.5;
+ -webkit-box-orient: vertical;
+ -webkit-line-clamp: var(--excerpt-lines, 1);
+}
+
+@media (max-width: 900px) {
+ .shortcut-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+ }
+
+ .shortcut-projects {
+  aspect-ratio: 15 / 13;
+  padding-inline: 0;
+ }
+
+ .shortcut-card-column {
+  grid-column: 1 / -1;
+  justify-self: start;
+  width: min(100%, 285px);
+ }
+}
+
+@media (max-width: 540px) {
+ .shortcut-layout {
+  grid-template-columns: minmax(0, 1fr);
+ }
+
+ .shortcut-ring {
+  width: min(100%, 420px);
+ }
+
+ .shortcut-projects {
+  block-size: clamp(180px, 34dvh, 300px);
+  aspect-ratio: auto;
+ }
+}

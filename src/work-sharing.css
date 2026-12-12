@@ -1,0 +1,67 @@
+.work-sharing {
+ --work-card-shadow: 0 2px 8px #37202c0a;
+ --work-card-hover-shadow: 0 4px 14px #37202c18;
+ padding: 42px 28px 24px;
+}
+
+.work-sharing-heading {
+ display: grid;
+ grid-template-columns: max-content minmax(0, 1fr);
+ align-items: baseline;
+ gap: 12px;
+ margin: 0 0 12px;
+}
+
+#work-sharing-title {
+ margin: 0;
+ padding-left: 16px;
+ border-left: 4px solid #930040;
+ color: #414042;
+ font-size: 26px;
+}
+
+.work-sharing-explore {
+ justify-self: end;
+ max-width: 100%;
+ padding: 4px 0;
+ border: 0;
+ background: transparent;
+ color: #930040;
+ font: inherit;
+ font-size: 14px;
+ font-weight: 600;
+ text-align: right;
+ text-decoration: underline;
+ text-underline-offset: 3px;
+ transform: translateY(2px);
+ cursor: pointer;
+}
+
+.work-sharing-explore:hover {
+ color: #65002c;
+}
+
+.work-sharing-explore:focus-visible {
+ outline: 2px solid #930040;
+ outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+ .work-sharing {
+  padding: 6px 0 20px;
+ }
+
+ #work-sharing-title {
+  padding-left: 8px;
+  font-size: clamp(16px, 5vw, 20px);
+ }
+
+ .work-sharing-explore {
+  font-size: 12px;
+ }
+
+ .mobile-menu > a[aria-current="location"] {
+  color: #930040;
+  font-weight: 600;
+ }
+}

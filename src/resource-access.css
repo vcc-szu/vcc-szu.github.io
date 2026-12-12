@@ -1,0 +1,43 @@
+.anchored-popover {
+ position: fixed;
+ inset: auto;
+ overflow: auto;
+ overscroll-behavior: contain;
+ margin: 0;
+ border: 1px solid #e8d5de;
+ border-radius: 8px;
+ background: #fff;
+ box-shadow: 0 6px 24px #37202c26;
+}
+
+.resource-access-options {
+ padding: 4px;
+}
+
+.resource-access-options ul {
+ margin: 0;
+ padding: 0;
+ list-style: none;
+}
+
+.resource-access-options a {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 12px;
+ padding: 10px;
+ border-radius: 4px;
+ color: #930040;
+ font-size: 14px;
+ line-height: 1.4;
+ text-decoration: none;
+}
+
+.resource-access-options a:hover,
+.resource-access-options a:focus-visible {
+ background: #fbf4f7;
+}
+
+.resource-access-options a:focus-visible {
+ outline-offset: -2px;
+}

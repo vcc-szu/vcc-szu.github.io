@@ -11,9 +11,7 @@ Data: data/ (single source). UI: src/. Assets: public/assets/. Scripts: scripts/
 
 Run npm ci then npm run dev. Build: npm run build.
 
-Edit data/awesome.json to maintain Awesome entries. Each entry has an ID, title, short description, time, a single preview image path relative to public/, one topic, tags, and at least one downloadable Code or Dataset resource. Use Research Work for papers, research code, and datasets. Use Toykit for skills and tools. Use YYYY-MM-DD for a known publication or release date, or YYYY when only the year is known. Put display text such as SIGGRAPH 2026 in the description. Give multiple links of the same type distinct labels. Keep existing IDs stable. The website, README, and RSS use the same resource list.
-
-Use the pinned and ordinary tags listed in data/awesome_filters.json. Start with the main research task or area and add 2D or 3D when it describes the work itself. The filter shows pinned tags first and selects ordinary tags for the collapsed list by frequency across the full catalog.
+Maintain research papers in `data/vcc_research_db.csv`. Keep existing IDs stable and use a four-digit meeting or publication year. Put preview images in `public/assets/` and enter paths relative to `public/`. Separate multiple images or links with semicolons. Awesome includes papers with a code or dataset link and uses the first image. Its captions use the abbreviated venue and year. Shortcut, Awesome, the README and RSS all use the same CSV.
 
 Source repository: https://github.com/vcc-szu/vcc-szu.github.io
 

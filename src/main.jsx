@@ -11,7 +11,7 @@ import './style.css';
 
 import Footer from './Footer';
 
-import Awesome from './Awesome';
+import WorkSharing from './WorkSharing';
 
 import {BrowseProvider,Navigation} from './Browse';
 
@@ -43,7 +43,13 @@ function App(){
 function Home({readerId}) {
  const [mobile,setMobile]=useState(()=>matchMedia('(max-width:767px)').matches);
  useEffect(()=>{const media=matchMedia('(max-width:767px)');const change=()=>setMobile(media.matches);media.addEventListener('change',change);return()=>media.removeEventListener('change',change)},[]);
- useEffect(()=>{if(readerId){window.scrollTo({top:0,behavior:'instant'});return;}if(matchMedia('(max-width:767px)').matches){window.scrollTo({top:0,behavior:'instant'});return;}const id=location.hash.slice(1);const frame=requestAnimationFrame(()=>{if(id)document.getElementById(id)?.scrollIntoView()});return()=>cancelAnimationFrame(frame)},[readerId]);
+ useEffect(()=>{
+  if(readerId){window.scrollTo({top:0,behavior:'instant'});return;}
+  const id=location.hash.slice(1);
+  if(!id)return;
+  const frame=requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView());
+  return()=>cancelAnimationFrame(frame);
+ },[readerId]);
 
  const [headerHidden,setHeaderHidden]=useState(false);
 
@@ -81,20 +87,36 @@ function Home({readerId}) {
  if(mobile)return <MobilePage readerId={readerId}/>;
  return <><header ref={headerRef} className={`header smart-header${headerHidden ? ' is-hidden' : ''}`} onFocusCapture={() => setHeaderHidden(false)}><div className="header-inner">
 
-  <a className="brand" href="#awesome" aria-label="VCC Awesome home"><img src={`${import.meta.env.BASE_URL}assets/vcc-logo.png`} alt="VCC"/></a>
+  <a className="brand" href="#work" aria-label="VCC home"><img src={`${import.meta.env.BASE_URL}assets/vcc-logo.png`} alt="VCC"/></a>
 
   <nav id="main-navigation" aria-label="Main navigation"><Navigation/></nav>
 
   <div className="header-actions"><a className="github-button repo-link" href="https://vcc.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit VCC laboratory website" title="VCC Home"><LabIcon/><span>VCC Home</span></a><a className="github-button repo-link" href="/feed.xml" aria-label="Subscribe via RSS" title="RSS feed"><RssIcon/><span>RSS</span></a>
   <a className="github-button repo-link" href="https://github.com/vcc-szu/vcc-szu.github.io" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><GithubIcon/><span>View on GitHub</span></a></div>
 
- </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><Awesome/><Posts/></section></main>}<Footer/>
+ </div></header>{readerId?<main className="profile-stage" aria-label="Post reader"><section className="content-panel reader-panel"><Posts key={readerId} readerId={readerId}/></section></main>:<main className="profile-stage" aria-label="Page content"><section className="content-panel" aria-label="Page content"><WorkSharing/><Posts/></section></main>}<Footer/>
 
  </>;
 
 }
 
-loadData().then(entries=>createRoot(document.getElementById('root')).render(<BrowseProvider entries={entries}><App/></BrowseProvider>)).catch(()=>{document.getElementById('root').textContent='Unable to load Awesome resources. Please refresh to retry.';});
+function openResearchEditor(event) {
+ if (!event.ctrlKey || event.altKey || event.metaKey || event.shiftKey ||
+     event.key !== '/' || event.repeat || event.isComposing) return;
+ event.preventDefault();
+ location.assign(`${import.meta.env.BASE_URL}research-editor.html`);
+}
+
+addEventListener('keydown', openResearchEditor);
+import.meta.hot?.dispose(() => removeEventListener('keydown', openResearchEditor));
+
+const root = document.getElementById('root');
+loadData().then(papers => {
+ const entries = papers.filter(paper => paper.links.length > 0);
+ createRoot(root).render(<BrowseProvider entries={entries} papers={papers}><App/></BrowseProvider>);
+}).catch(() => {
+ root.textContent = 'Unable to load research resources. Please refresh to retry.';
+});
 
 
 

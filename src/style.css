@@ -95,6 +95,15 @@ html{scroll-padding-top:100px}
 @media(prefers-reduced-motion:reduce){.header.smart-header{transition:none}}
 
 .header-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}.header-actions .github-button{margin-left:0}
+@media (min-width: 768px) and (max-width: 1160px) {
+ .header-inner, #main-navigation { gap: clamp(14px, 2vw, 24px); }
+ .header-inner > .brand img { width: clamp(150px, 19vw, 208px); }
+ #main-navigation a { font-size: 16px; }
+ .header-actions .github-button { padding-inline: 10px; }
+}
+@media (min-width: 768px) and (max-width: 1000px) {
+ .header-actions .github-button span { display: none; }
+}
 @media(max-width:767px){.header-actions{position:relative;grid-column:3;grid-row:1}.header-actions .github-button{width:36px;height:44px;padding:6px}.header-inner>.brand{width:min(226px,calc(100% - 168px))}}
 
 @media(max-width:767px){.header-inner>.brand{left:0;transform:translateY(-50%);width:min(226px,calc(100% - 124px))}}

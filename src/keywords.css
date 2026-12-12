@@ -1,0 +1,31 @@
+.keywords-section {
+ position: relative;
+ margin-block-start: clamp(24px, 3vw, 36px);
+}
+
+.keywords-panel {
+ overflow: hidden;
+ background: radial-gradient(ellipse at center, #faf2f6, transparent 74%);
+}
+
+.keywords-cloud {
+ display: block;
+ width: 100%;
+ height: clamp(210px, 19vw, 270px);
+ mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+
+.keywords-list {
+ position: absolute;
+ width: 1px;
+ height: 1px;
+ overflow: hidden;
+ margin: 0;
+ padding: 0;
+ clip-path: inset(50%);
+}
+
+.keywords-empty {
+ margin: 0;
+ font-size: 14px;
+}
