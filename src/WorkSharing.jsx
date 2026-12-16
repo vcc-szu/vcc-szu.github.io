@@ -3,6 +3,7 @@ import Awesome from './Awesome';
 import {keywordSearchPrefix, useBrowse} from './Browse';
 import Keywords from './Keywords';
 import Shortcut from './Shortcut';
+import WorkBoard from './WorkBoard';
 import './work-sharing.css';
 
 const linksToResults = () => location.hash === '#awesome' || location.hash === '#papers';
@@ -52,7 +53,9 @@ export default function WorkSharing({mobile = false}) {
   setShowAllWorks(true);
  };
 
- return <section id="work" className="work-sharing" aria-labelledby="work-sharing-title">
+ return <div id="work">
+ <WorkBoard/>
+ <section className="work-sharing" aria-labelledby="work-sharing-title">
   <div className="work-sharing-heading">
    <h2 id="work-sharing-title">Work sharing</h2>
    {!showAllWorks && <button type="button" className="work-sharing-explore" onClick={revealResults}>
@@ -62,5 +65,6 @@ export default function WorkSharing({mobile = false}) {
   <Shortcut/>
   {showAllWorks && <Awesome mobile={mobile}/>}
   <Keywords onSelectKeyword={searchKeyword}/>
- </section>;
+ </section>
+ </div>;
 }
