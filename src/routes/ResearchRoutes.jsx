@@ -19,7 +19,7 @@ function PaperImage({paper}) {
   }}/>;
 }
 
-function MapScene({map, highlight, matches, projection, onReady}) {
+function MapScene({map, matches, projection, onReady}) {
  const board = useRef(null);
  const hologram = useRef(null);
  const [scene, setScene] = useState(null);
@@ -69,7 +69,7 @@ function MapScene({map, highlight, matches, projection, onReady}) {
   };
  }, [map, onReady, generation]);
 
- useEffect(() => scene?.diorama.highlight(highlight,matches), [scene,highlight,matches]);
+ useEffect(() => scene?.diorama.filterBySearch(matches), [scene,matches]);
  const margin = map.compact ? 77 : 96;
  const center = projection && Math.max(margin, Math.min(projection.x, map.width-margin));
  // Place the initial scanner in the gap beside the date, keeping the beam on its station.
@@ -144,7 +144,6 @@ function Reader({node, close, step, position, count}) {
 
 function Map({map, selected, matches, select, showing, project, slide}) {
  const [ready, setReady] = useState(false);
- const [highlight, setHighlight] = useState(null);
  const timer = useRef(null);
  const root = useRef(null);
  const cancel = () => clearTimeout(timer.current);
@@ -179,10 +178,6 @@ function Map({map, selected, matches, select, showing, project, slide}) {
   }
   if (next) root.current.querySelector('[data-stop="'+next.id+'"]').focus({preventScroll:!map.compact});
  }
- const routeEvents = id => ({
-  onPointerEnter: e => {if (e.pointerType === 'mouse') setHighlight(id);},
-  onPointerLeave: () => setHighlight(null)
- });
  const visit = n => ({
   href: primary(n).url, target: '_blank', rel: 'noopener noreferrer',
   onPointerEnter: e => hover(e,n),
@@ -192,21 +187,20 @@ function Map({map, selected, matches, select, showing, project, slide}) {
    select(n);
   }
  });
- const showSelected = showing && (!highlight || selected?.route.id === highlight || selected?.other?.id === highlight);
  return <div ref={root} className={'routes-map' + (ready ? ' rendered' : '')}
-  style={{'--artboard':map.width+' / '+map.height}} onPointerLeave={() => setHighlight(null)}>
-  <MapScene map={map} highlight={highlight} matches={matches} projection={showSelected ? selected : null} onReady={setReady}/>
+  style={{'--artboard':map.width+' / '+map.height}}>
+  <MapScene map={map} matches={matches} projection={showing ? selected : null} onReady={setReady}/>
   {!map.compact && <div className="route-years">
    {timeline.map(([start,end,from,to]) => <span key={from}
     style={{left:percent(start/map.width),width:percent((end-start)/map.width)}}>
     {from}{Math.min(to,map.latest)>from ? '–'+Math.min(to,map.latest) : ''}
    </span>)}
   </div>}
-  <svg viewBox={'0 0 '+map.width+' '+map.height} preserveAspectRatio="none" aria-hidden="true" className="routes-tracks">
-   {map.tracks.map(track => <g key={track.id} stroke={track.color} fill="none" {...routeEvents(track.id)}>
+  {!ready && <svg viewBox={'0 0 '+map.width+' '+map.height} preserveAspectRatio="none" aria-hidden="true" className="routes-tracks">
+   {map.tracks.map(track => <g key={track.id} stroke={track.color} fill="none">
     {track.paths.map((points,i) => <path key={i} d={trackPath(points)}/>)}
    </g>)}
-  </svg>
+  </svg>}
   {ready && !map.compact && exhibits.map(exhibit => {
    const n = map.nodes.find(node => node.name === exhibit.station);
    if (!n || matches && !matches.has(n.id)) return null;
@@ -215,8 +209,8 @@ function Map({map, selected, matches, select, showing, project, slide}) {
     {...visit(n)}/>;
   })}
   {map.tracks.map(track => <div key={track.id} className="route-name"
-   data-dimmed={!!(highlight && highlight !== track.id || matches && !track.stops.some(n => matches.has(n.id)))}
-   style={{top:percent(track.y/map.height),'--line':track.color}} {...routeEvents(track.id)}>
+   data-dimmed={!!matches && !track.stops.some(n => matches.has(n.id))}
+   style={{top:percent(track.y/map.height),'--line':track.color}}>
    {track.name}
    {map.compact && <span>{track.stops.length} works</span>}
   </div>)}
@@ -228,7 +222,7 @@ function Map({map, selected, matches, select, showing, project, slide}) {
   })}
   {map.nodes.map(n => {
    const active = selected?.id === n.id;
-   const dimmed = matches ? !matches.has(n.id) : !!highlight && n.route.id !== highlight && n.other?.id !== highlight;
+   const dimmed = !!matches && !matches.has(n.id);
    return <a key={n.id} className="route-stop" data-stop={n.id} data-active={active} data-dimmed={dimmed}
     data-terminal={terminals.has(n) || undefined}
     data-edge={n.x > map.width-90 || undefined} data-bottom={n.y > map.height-50 || undefined}

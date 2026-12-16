@@ -238,13 +238,12 @@ export function createMap(canvas, map) {
  observer.observe(canvas);
  resize();
  return {
-  highlight(selected, matches) {
+  filterBySearch(matches) {
    const fade = (mesh, hide) => {
     if (mesh) mesh.material.emissive.setScalar(hide ? .66 : 0);
    };
-   map.tracks.forEach((r,i) => fade(rails[i], selected && r.id !== selected || matches && !r.stops.some(n => matches.has(n.id))));
-   const dim = n => matches ? !matches.has(n?.id) :
-    selected && n?.route.id !== selected && n?.other?.id !== selected;
+   map.tracks.forEach((r,i) => fade(rails[i], matches && !r.stops.some(n => matches.has(n.id))));
+   const dim = n => matches && !matches.has(n?.id);
    map.nodes.forEach((n,i) => fade(hubs[i], dim(n)));
    for (const {mesh,node} of features) fade(mesh, dim(node));
    draw();

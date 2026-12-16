@@ -60,8 +60,6 @@
  pointer-events: none;
 }
 .routes-tracks { stroke-width: 5; }
-.routes-tracks path { pointer-events: stroke; }
-.rendered .routes-tracks { stroke-width: 16; opacity: 0; }
 .routes-map:not(.rendered) canvas { visibility: hidden; }
 .routes-map:not(.rendered) [data-terminal]::before {
  content: "";
