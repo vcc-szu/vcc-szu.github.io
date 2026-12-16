@@ -4,6 +4,7 @@ import {keywordSearchPrefix, useBrowse} from './Browse';
 import Keywords from './Keywords';
 import Shortcut from './Shortcut';
 import WorkBoard from './WorkBoard';
+import ResearchRoutes from './routes/ResearchRoutes';
 import './work-sharing.css';
 
 const linksToResults = () => location.hash === '#awesome' || location.hash === '#papers';
@@ -54,6 +55,7 @@ export default function WorkSharing({mobile = false}) {
  };
 
  return <div id="work">
+ <ResearchRoutes/>
  <WorkBoard/>
  <section className="work-sharing" aria-labelledby="work-sharing-title">
   <div className="work-sharing-heading">
