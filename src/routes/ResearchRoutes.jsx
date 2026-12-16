@@ -72,7 +72,7 @@ function MapScene({map, matches, projection, onReady}) {
  useEffect(() => scene?.diorama.filterBySearch(matches), [scene,matches]);
  const margin = map.compact ? 77 : 96;
  const center = projection && Math.max(margin, Math.min(projection.x, map.width-margin));
- // Place the initial scanner in the gap beside the date, keeping the beam on its station.
+ // Place the scanner in the gap beside the date, keeping the beam on its station.
  const shift = !map.compact && projection?.name === 'ScanBot' ? -.30 :
   projection ? Math.max(-.36, Math.min(.36, (projection.x-center)/(2*margin))) : 0;
  useEffect(() => scene?.projector.show(projection,shift), [scene,projection,shift]);
@@ -223,17 +223,17 @@ function Map({map, selected, matches, select, showing, project, slide}) {
   {map.nodes.map(n => {
    const active = selected?.id === n.id;
    const dimmed = !!matches && !matches.has(n.id);
-   return <a key={n.id} className="route-stop" data-stop={n.id} data-active={active} data-dimmed={dimmed}
+   return <a key={n.id} className="route-stop" data-stop={n.id} aria-current={active || undefined} data-dimmed={dimmed}
     data-terminal={terminals.has(n) || undefined}
-    data-edge={n.x > map.width-90 || undefined} data-bottom={n.y > map.height-50 || undefined}
+    data-edge={n.x > map.width-90 || undefined}
     style={{...xy(n),'--line':n.route.color,'--second':n.other?.color}}
     {...visit(n)} aria-label={n.paper.title+', '+n.paper.description+'. '+accessLabel(n)}
     tabIndex={active ? 0 : -1}
     onFocus={e => {if (e.target.matches(':focus-visible')) {cancel(); select(n);}}}
     onKeyDown={e => move(e,n)}>
     <span className="route-dot"/>
-    {!map.compact && posters.has(n.name) && <span className="route-poster"><PaperImage paper={n.paper}/></span>}
-    {(n.label || active || (matches && !dimmed && matches.size <= 5)) && <span className={'route-tag' + (n.label < 0 ? ' above' : '') + (!n.label ? ' floating' : '')}>
+    {!map.compact && posters.has(n.name) && <span className="route-poster" data-projecting={ready && showing && active || undefined}><PaperImage paper={n.paper}/></span>}
+    {(n.label || (matches && !dimmed && matches.size <= 5)) && <span className={'route-tag' + (n.label < 0 ? ' above' : '') + (!n.label ? ' floating' : '')}>
      {n.name}
     </span>}
    </a>;
@@ -248,7 +248,7 @@ export default function ResearchRoutes() {
  const [smallWidth,setSmallWidth] = useState(null);
  const [query,setQuery] = useState('');
  const [id,setId] = useState(() => base.nodes.find(n => n.name === 'ScanBot')?.id);
- const [showing,project] = useState(true);
+ const [showing,project] = useState(false);
  const [touched,setTouched] = useState(false);
  useEffect(() => {
   const observer = new ResizeObserver(([entry]) => {

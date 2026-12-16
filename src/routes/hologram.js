@@ -97,11 +97,12 @@ function projector(scene) {
  beam.renderOrder = -2;
  scene.add(beam);
  const rings = [];
- for (const [r,h,color] of [[10,0,'#960048'],[16,0,'#0dbbd0'],[45,45,'#11bcd7'],[50,45,'#4fcddd']]) {
-  const ring = new T.Mesh(new T.TorusGeometry(r, r > 20 ? .58 : 1.4, 6, 80, r === 50 ? 4.4 : Math.PI*2),
-   new T.MeshBasicMaterial({color, transparent:true, opacity:r > 20 ? .74 : 1}));
+ // Only the floating platform glows. The station's hover ring is drawn in CSS.
+ for (const [r,color] of [[45,'#11bcd7'],[50,'#4fcddd']]) {
+  const ring = new T.Mesh(new T.TorusGeometry(r, .58, 6, 80, r === 50 ? 4.4 : Math.PI*2),
+   new T.MeshBasicMaterial({color, transparent:true, opacity:.74}));
   ring.rotation.x = -Math.PI/2;
-  ring.position.y = h;
+  ring.position.y = 45;
   ring.renderOrder = -1;
   scene.add(ring);
   rings.push(ring);
@@ -109,9 +110,8 @@ function projector(scene) {
  const baseVertices = beam.geometry.attributes.position.clone();
  return (seconds,offset) => {
   const f = Math.min(seconds*3,1);
-  rings[3].rotation.z = seconds*.96;
-  for (const ring of rings.slice(0,2)) ring.position.x = offset;
-  for (const ring of rings.slice(2)) ring.scale.setScalar(f);
+  rings[1].rotation.z = seconds*.96;
+  for (const ring of rings) ring.scale.setScalar(f);
   const pos = beam.geometry.attributes.position;
   for (let i = 0; i < pos.count; i++) {
    pos.setX(i,baseVertices.getX(i)*f+(pos.getY(i)<0 ? offset : 0));

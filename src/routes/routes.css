@@ -124,15 +124,15 @@
  border-radius: 50%;
 }
 .rendered .route-dot { visibility: hidden; }
-.route-stop:is(:hover,:focus-visible,[data-active=true]) {
- z-index: 4;
- outline: none;
-}
-.route-stop:is(:hover,:focus-visible,[data-active=true]) .route-dot {
- visibility: visible;
+.route-stop:is(:hover,:focus-visible) { z-index: 4; }
+.route-stop:hover::after {
+ content: "";
+ position: absolute;
+ pointer-events: none;
+ box-sizing: border-box;
  width: 115%;
  aspect-ratio: 1.48;
- background: transparent;
+ border-radius: 50%;
  border: 2px solid #930040;
  box-shadow: 0 0 0 3px #ffffffb0, 0 0 12px #93004042;
 }
@@ -151,14 +151,6 @@
 }
 .route-tag.above { top: auto; bottom: 95%; }
 .route-stop[data-edge] .route-tag { left: auto; right: -1.3cqw; transform:none; }
-.route-stop[data-bottom][data-active=true] .route-tag { top:auto; bottom:94%; }
-.route-stop[data-active=true] .route-tag {
- background: #930040;
- color: white;
- padding: 4px 7px;
- text-shadow: none;
- box-shadow: 0 2px 5px #62173826;
-}
 .route-stop .floating { pointer-events: none; }
 .routes-hologram {
  position: absolute;
@@ -190,7 +182,7 @@
  background:#8593a3;
  height:4px;
 }
-.route-stop[data-active=true] .route-poster { opacity: 0; }
+.route-poster[data-projecting] { opacity: 0; }
 .route-reader {
  display: flex;
  flex-direction: column;
@@ -408,7 +400,7 @@
  .routes-hologram { width: 159px; }
  .route-tag { display: none; }
  .route-dot { width: 57%; }
- .route-stop:is(:hover,:focus-visible,[data-active=true]) .route-dot { width: 85%; }
+ .route-stop:hover::after { width: 85%; }
 }
 @media (max-width: 767px) {
  .research-routes { padding: 6px 0 24px; }
