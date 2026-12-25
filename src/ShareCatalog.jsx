@@ -1,7 +1,7 @@
 import React, {useEffect, useMemo, useState} from 'react';
 import LinkChooser from './LinkChooser';
 import {openMobilePaper} from './open-paper.js';
-import {asset, cardLinks, mobileTargets} from './share-links.js';
+import {asset, cardLinks, hasDataset, mobileTargets} from './share-links.js';
 import useMobile from './useMobile';
 
 const domainOrder = [
@@ -19,12 +19,22 @@ const slug = domain => domain.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]
 function CatalogCard({paper, mobile, onChoose}) {
   const links = cardLinks(paper);
   const targets = mobileTargets(paper);
+  const venue = paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ');
+  const preview = paper.image ? (
+    mobile ? (
+      <figure className="share-card-preview">
+        <img src={asset(paper.image)} alt={paper.title} />
+        {hasDataset(paper) ? <span className="share-card-dataset">Dataset</span> : null}
+        {venue ? <figcaption>{venue}</figcaption> : null}
+      </figure>
+    ) : <img src={asset(paper.image)} alt={paper.title} />
+  ) : null;
   const body = (
     <>
-      {paper.image ? <img src={asset(paper.image)} alt={paper.title} /> : null}
+      {preview}
       <div className="share-card-content">
         <div className="share-card-title">{paper.title}</div>
-        <div className="share-card-info">{paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ')}</div>
+        {mobile ? null : <div className="share-card-info">{venue}</div>}
         {mobile ? null : (
           <div className="share-card-links">
             {links.map(link => (
@@ -40,16 +50,29 @@ function CatalogCard({paper, mobile, onChoose}) {
 
   if (targets.length === 1) {
     return (
-      <a className="share-card share-card-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
-        {body}
-      </a>
+      <article className="share-card">
+        <a className="share-card-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
+          {body}
+        </a>
+      </article>
     );
   }
 
   return (
-    <button type="button" className="share-card share-card-mobile" onClick={() => openMobilePaper(paper, onChoose)}>
+    <article
+      className="share-card share-card-mobile"
+      role="button"
+      tabIndex={0}
+      onClick={() => openMobilePaper(paper, onChoose)}
+      onKeyDown={event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openMobilePaper(paper, onChoose);
+        }
+      }}
+    >
       {body}
-    </button>
+    </article>
   );
 }
 

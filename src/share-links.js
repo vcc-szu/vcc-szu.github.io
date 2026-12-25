@@ -8,14 +8,13 @@ export function namedLinks(label, value) {
   return urls.map((url, index) => ({label: `${label} ${index + 1}`, url}));
 }
 
-export function cardLinks(paper) {
+function resourceLinks(paper) {
   return [
-    ...namedLinks('Paper', paper.paper_link),
-    ...paper.links.filter(link => link.type === 'code').map(link => ({
+    ...(paper.links ?? []).filter(link => link.type === 'code').map(link => ({
       label: link.label ? `Code · ${link.label}` : 'Code',
       url: link.url
     })),
-    ...paper.links.filter(link => link.type === 'dataset').map(link => ({
+    ...(paper.links ?? []).filter(link => link.type === 'dataset').map(link => ({
       label: link.label ? `Dataset · ${link.label}` : 'Dataset',
       url: link.url
     })),
@@ -23,16 +22,20 @@ export function cardLinks(paper) {
   ];
 }
 
-export function codeLinks(paper) {
-  return (paper.links ?? []).filter(link => link.type === 'code').map(link => ({
-    label: link.label ? `Code · ${link.label}` : 'Code',
-    url: link.url
-  }));
+export function cardLinks(paper) {
+  return [
+    ...namedLinks('Paper', paper.paper_link),
+    ...resourceLinks(paper)
+  ];
 }
 
 export function mobileTargets(paper) {
-  const codes = codeLinks(paper);
-  return codes.length ? codes : cardLinks(paper);
+  const links = resourceLinks(paper);
+  return links.length ? links : namedLinks('Paper', paper.paper_link);
+}
+
+export function hasDataset(paper) {
+  return (paper.links ?? []).some(link => link.type === 'dataset');
 }
 
 export function formatAuthors(authors) {

@@ -184,12 +184,17 @@
 }
 
 .search-capsule-mobile {
+  display: flex;
+  flex: 1;
+  gap: inherit;
   width: 100%;
   color: inherit;
   font: inherit;
   text-align: left;
   text-decoration: none;
   cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
 }
 
 .search-capsule-mobile:hover,
@@ -211,11 +216,16 @@
   }
 
   .search-capsule,
-  .search-capsule:hover {
+  .search-capsule:hover,
+  .search-capsule-mobile {
     flex-direction: column;
     gap: 12px;
-    padding: 12px;
     transform: none;
+  }
+
+  .search-capsule,
+  .search-capsule:hover {
+    padding: 12px;
   }
 
   .search-capsule-preview {

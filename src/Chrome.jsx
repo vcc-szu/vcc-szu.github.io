@@ -131,30 +131,36 @@ export default function Chrome({children, sharedCount = 0, catalogSearch = false
     <div className="min_bar" style={{height: menuOpen ? '100%' : 0}}>
       <nav className="min_navbar">
         <a className="min_bar_item" href="https://vcc.tech/index">HOME</a>
-        <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('people');}}>
-          PEOPLE
-          <img className={`bar_more${openSub === 'people' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+        <div className="min_bar_group">
+          <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('people');}}>
+            PEOPLE
+            <img className={`bar_more${openSub === 'people' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+          </a>
           <div className="sub_ct peo_sub" style={{display: openSub === 'people' ? 'block' : 'none'}}>
             {people.map(name => <a key={name} className="sub_bar min_bar_item" href={`https://vcc.tech/people?type=${encodeURIComponent(name)}`}>{name}</a>)}
           </div>
-        </a>
+        </div>
         <a className="min_bar_item" href="https://vcc.tech/research">RESEARCH</a>
-        <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('education');}}>
-          EDUCATION
-          <img className={`bar_more${openSub === 'education' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+        <div className="min_bar_group">
+          <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('education');}}>
+            EDUCATION
+            <img className={`bar_more${openSub === 'education' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+          </a>
           <div className="sub_ct edu_sub" style={{display: openSub === 'education' ? 'block' : 'none'}}>
             {education.map(name => <a key={name} className="sub_bar min_bar_item" href={`https://vcc.tech/education?type=${encodeURIComponent(name)}`}>{name}</a>)}
           </div>
-        </a>
+        </div>
         <a className="min_bar_item" href="https://vcc.tech/technology">TECHNOLOGY</a>
         <a className="min_bar_item" href="./">DOWNLOAD</a>
-        <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('position');}}>
-          POSITION
-          <img className={`bar_more${openSub === 'position' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+        <div className="min_bar_group">
+          <a className="min_bar_item" href="javascript:void(0)" onClick={event => {event.preventDefault(); toggleSub('position');}}>
+            POSITION
+            <img className={`bar_more${openSub === 'position' ? ' rotate' : ''}`} src={asset('assets/vcc/bot_active.png')} alt="" />
+          </a>
           <div className="sub_ct pos_sub" style={{display: openSub === 'position' ? 'block' : 'none'}}>
             {position.map(name => <a key={name} className="sub_bar min_bar_item" href={`https://vcc.tech/position?type=${encodeURIComponent(name)}`}>{name}</a>)}
           </div>
-        </a>
+        </div>
         <a className="min_bar_item" href="https://vcc.tech/contact">CONTACT</a>
       </nav>
     </div>

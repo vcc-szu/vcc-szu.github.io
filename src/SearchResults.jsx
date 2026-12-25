@@ -44,16 +44,29 @@ function SearchCapsule({paper, words, mobile, onChoose}) {
 
   if (targets.length === 1) {
     return (
-      <a className="search-capsule search-capsule-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
-        {content}
-      </a>
+      <article className="search-capsule">
+        <a className="search-capsule-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
+          {content}
+        </a>
+      </article>
     );
   }
 
   return (
-    <button type="button" className="search-capsule search-capsule-mobile" onClick={() => openMobilePaper(paper, onChoose)}>
+    <article
+      className="search-capsule search-capsule-mobile"
+      role="button"
+      tabIndex={0}
+      onClick={() => openMobilePaper(paper, onChoose)}
+      onKeyDown={event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openMobilePaper(paper, onChoose);
+        }
+      }}
+    >
       {content}
-    </button>
+    </article>
   );
 }
 
