@@ -26,7 +26,7 @@ async function loadClassify(url) {
   }
 }
 
-export default function Chrome({children, sharedCount = 0}) {
+export default function Chrome({children, sharedCount = 0, catalogSearch = false}) {
   const [fixed, setFixed] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [openSub, setOpenSub] = useState('');
@@ -112,6 +112,11 @@ export default function Chrome({children, sharedCount = 0}) {
         <div className="d_ct">
           <div className="share-toolbar">
             <p className="share-toolbar-summary">Up to now, we've shared {sharedCount} {sharedCount === 1 ? 'work' : 'works'}</p>
+            {catalogSearch ? (
+              <form className="share-toolbar-search" action={`${BASE}search.html`} method="get" role="search">
+                <input type="search" name="q" placeholder="Search works…" aria-label="Search shared works" autoComplete="off" />
+              </form>
+            ) : null}
             <div className="share-toolbar-actions">
               <a className="share-capsule-btn" href="https://github.com/vcc-szu#we-share" target="_blank" rel="noopener noreferrer">View on GitHub</a>
               <a className="share-capsule-btn" href={`${BASE}feed.xml`}>RSS</a>

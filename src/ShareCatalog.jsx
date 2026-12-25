@@ -1,5 +1,8 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {asset, cardLinks} from './share-links.js';
+import LinkChooser from './LinkChooser';
+import {openMobilePaper} from './open-paper.js';
+import {asset, cardLinks, mobileTargets} from './share-links.js';
+import useMobile from './useMobile';
 
 const domainOrder = [
   'Computer Graphics',
@@ -13,7 +16,46 @@ const domainOrder = [
 
 const slug = domain => domain.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+function CatalogCard({paper, mobile, onChoose}) {
+  const links = cardLinks(paper);
+  const targets = mobileTargets(paper);
+  const body = (
+    <>
+      {paper.image ? <img src={asset(paper.image)} alt={paper.title} /> : null}
+      <div className="share-card-content">
+        <div className="share-card-title">{paper.title}</div>
+        <div className="share-card-info">{paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ')}</div>
+        {mobile ? null : (
+          <div className="share-card-links">
+            {links.map(link => (
+              <a key={`${link.label}-${link.url}`} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+            ))}
+          </div>
+        )}
+      </div>
+    </>
+  );
+
+  if (!mobile) return <article className="share-card">{body}</article>;
+
+  if (targets.length === 1) {
+    return (
+      <a className="share-card share-card-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
+        {body}
+      </a>
+    );
+  }
+
+  return (
+    <button type="button" className="share-card share-card-mobile" onClick={() => openMobilePaper(paper, onChoose)}>
+      {body}
+    </button>
+  );
+}
+
 export default function ShareCatalog({papers}) {
+  const mobile = useMobile();
+  const [chooser, setChooser] = useState(null);
   const groups = useMemo(() => {
     const byDomain = new Map(domainOrder.map(domain => [domain, []]));
     for (const paper of papers) {
@@ -81,23 +123,13 @@ export default function ShareCatalog({papers}) {
             <h2 className="share-section-title">{group.domain}</h2>
             <div className="share-cards">
               {group.papers.map(paper => (
-                <article key={paper.id} className="share-card">
-                  {paper.image ? <img src={asset(paper.image)} alt={paper.title} /> : null}
-                  <div className="share-card-content">
-                    <div className="share-card-title">{paper.title}</div>
-                    <div className="share-card-info">{paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ')}</div>
-                    <div className="share-card-links">
-                      {cardLinks(paper).map(link => (
-                        <a key={`${link.label}-${link.url}`} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
-                      ))}
-                    </div>
-                  </div>
-                </article>
+                <CatalogCard key={paper.id} paper={paper} mobile={mobile} onChoose={setChooser} />
               ))}
             </div>
           </section>
         ))}
       </div>
+      {chooser ? <LinkChooser paper={chooser.paper} links={chooser.links} onClose={() => setChooser(null)} /> : null}
     </div>
   );
 }

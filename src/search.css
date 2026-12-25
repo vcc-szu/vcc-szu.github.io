@@ -182,3 +182,57 @@
   background: #f8d7e4;
   color: inherit;
 }
+
+.search-capsule-mobile {
+  width: 100%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.search-capsule-mobile:hover,
+.search-capsule-mobile:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 1000px) {
+  .search-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .search-summary h2 {
+    font-size: 18px;
+    padding-left: 10px;
+  }
+
+  .search-capsule,
+  .search-capsule:hover {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    transform: none;
+  }
+
+  .search-capsule-preview {
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .search-capsule h3 {
+    font-size: 16px;
+  }
+
+  .search-capsule-abstract {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+  }
+}

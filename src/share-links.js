@@ -23,6 +23,18 @@ export function cardLinks(paper) {
   ];
 }
 
+export function codeLinks(paper) {
+  return (paper.links ?? []).filter(link => link.type === 'code').map(link => ({
+    label: link.label ? `Code · ${link.label}` : 'Code',
+    url: link.url
+  }));
+}
+
+export function mobileTargets(paper) {
+  const codes = codeLinks(paper);
+  return codes.length ? codes : cardLinks(paper);
+}
+
 export function formatAuthors(authors) {
   return split(authors).join(', ');
 }

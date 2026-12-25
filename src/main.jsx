@@ -20,7 +20,7 @@ import.meta.hot?.dispose(() => removeEventListener('keydown', openResearchEditor
 const root = document.getElementById('root');
 loadData().then(papers => {
   const entries = papers.filter(paper => paper.image);
-  createRoot(root).render(<Chrome sharedCount={entries.length}><ShareCatalog papers={entries} /></Chrome>);
+  createRoot(root).render(<Chrome sharedCount={entries.length} catalogSearch><ShareCatalog papers={entries} /></Chrome>);
 }).catch(() => {
   root.textContent = 'Unable to load research resources. Please refresh to retry.';
 });

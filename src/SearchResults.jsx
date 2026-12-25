@@ -1,6 +1,9 @@
-import React, {useMemo} from 'react';
-import {asset, cardLinks, formatAuthors} from './share-links.js';
+import React, {useMemo, useState} from 'react';
+import LinkChooser from './LinkChooser';
+import {openMobilePaper} from './open-paper.js';
+import {asset, cardLinks, formatAuthors, mobileTargets} from './share-links.js';
 import {parseSearchQuery, searchPapers} from './search-engine.js';
+import useMobile from './useMobile';
 
 function highlight(text, words) {
   const value = String(text ?? '');
@@ -11,7 +14,52 @@ function highlight(text, words) {
   );
 }
 
+function SearchCapsule({paper, words, mobile, onChoose}) {
+  const targets = mobileTargets(paper);
+  const content = (
+    <>
+      <div className="search-capsule-preview">
+        {paper.image ? <img src={asset(paper.image)} alt="" /> : null}
+      </div>
+      <div className="search-capsule-body">
+        <div className="search-capsule-meta">
+          <span className="search-capsule-domain">{paper.domain}</span>
+          <span>{paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ')}</span>
+        </div>
+        <h3>{highlight(paper.title, words)}</h3>
+        {paper.authors ? <p className="search-capsule-authors">{highlight(formatAuthors(paper.authors), words)}</p> : null}
+        {paper.abstract ? <p className="search-capsule-abstract">{highlight(paper.abstract, words)}</p> : null}
+        {mobile ? null : (
+          <div className="search-capsule-links">
+            {cardLinks(paper).map(link => (
+              <a key={`${link.label}-${link.url}`} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+            ))}
+          </div>
+        )}
+      </div>
+    </>
+  );
+
+  if (!mobile) return <article className="search-capsule">{content}</article>;
+
+  if (targets.length === 1) {
+    return (
+      <a className="search-capsule search-capsule-mobile" href={targets[0].url} target="_blank" rel="noopener noreferrer">
+        {content}
+      </a>
+    );
+  }
+
+  return (
+    <button type="button" className="search-capsule search-capsule-mobile" onClick={() => openMobilePaper(paper, onChoose)}>
+      {content}
+    </button>
+  );
+}
+
 export default function SearchResults({papers, query}) {
+  const mobile = useMobile();
+  const [chooser, setChooser] = useState(null);
   const parsed = parseSearchQuery(query);
   const results = useMemo(
     () => searchPapers(papers, query).sort((a, b) => Number(b.year) - Number(a.year) || a.title.localeCompare(b.title)),
@@ -35,28 +83,11 @@ export default function SearchResults({papers, query}) {
       ) : (
         <div className="search-capsules">
           {results.map(paper => (
-            <article key={paper.id} className="search-capsule">
-              <div className="search-capsule-preview">
-                {paper.image ? <img src={asset(paper.image)} alt="" /> : null}
-              </div>
-              <div className="search-capsule-body">
-                <div className="search-capsule-meta">
-                  <span className="search-capsule-domain">{paper.domain}</span>
-                  <span>{paper.description || [paper.venueAbbreviation, paper.year].filter(Boolean).join(' ')}</span>
-                </div>
-                <h3>{highlight(paper.title, parsed.words)}</h3>
-                {paper.authors ? <p className="search-capsule-authors">{highlight(formatAuthors(paper.authors), parsed.words)}</p> : null}
-                {paper.abstract ? <p className="search-capsule-abstract">{highlight(paper.abstract, parsed.words)}</p> : null}
-                <div className="search-capsule-links">
-                  {cardLinks(paper).map(link => (
-                    <a key={`${link.label}-${link.url}`} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
-                  ))}
-                </div>
-              </div>
-            </article>
+            <SearchCapsule key={paper.id} paper={paper} words={parsed.words} mobile={mobile} onChoose={setChooser} />
           ))}
         </div>
       )}
+      {chooser ? <LinkChooser paper={chooser.paper} links={chooser.links} onClose={() => setChooser(null)} /> : null}
     </div>
   );
 }
