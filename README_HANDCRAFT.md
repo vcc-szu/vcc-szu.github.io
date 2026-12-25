@@ -1,5 +1,5 @@
 <!-- README template: edit prose and headings here.
-{{AWESOME_TABLE}} expands to a domain table of contents and one preview table per domain.
+{{AWESOME_TABLE}} expands to one preview table per domain, with shared column widths.
 {{POSTS_TABLE}} expands to a generated Markdown table.
 Place each placeholder exactly once, on its own line. Headings remain editable.
 Generate with node scripts/generate-readme.mjs after syncing posts.
