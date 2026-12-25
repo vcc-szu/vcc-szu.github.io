@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 const csvAsset = 'data/vcc_research_db.csv';
 const jsonAsset = 'data/vcc_research_db.json';
 const sourceFile = new URL('../data/vcc_research_db.csv', import.meta.url);
-const fields = ['id', 'title', 'abstract', 'year', 'authors', 'venue', 'abbreviation', 'domain', 'images', 'code_link', 'dataset_link'];
+const fields = ['id', 'title', 'abstract', 'year', 'authors', 'venue', 'abbreviation', 'domain', 'images', 'code_link', 'dataset_link', 'demo_link', 'paper_link'];
 const venueNames = new Map([
  ['ACM Transactions on Graphics', 'ACM TOG'],
  ['Annual Meeting of the Association for Computational Linguistics', 'ACL'],

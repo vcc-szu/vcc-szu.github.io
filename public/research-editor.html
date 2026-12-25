@@ -199,6 +199,7 @@
               <option>Visualization</option>
               <option>Human Computer Interaction</option>
               <option>Robotics</option>
+              <option>System & Control</option>
               <option>Machine Learning</option>
             </select>
           </label>
@@ -367,7 +368,7 @@
         }
         if (!validYear(record[yearIndex])) throw new Error(`第 ${i + 1} 篇的年份需为空或四位数。`);
         if (record[domainIndex] && !domains.has(record[domainIndex])) {
-          throw new Error(`第 ${i + 1} 篇的领域须填写六个英文全称之一。`);
+          throw new Error(`第 ${i + 1} 篇的领域须填写七个英文全称之一。`);
         }
         if (expected !== columns) {
           record[idIndex] = record[imageIndex].match(/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}/i)?.[0] ?? crypto.randomUUID();

@@ -1,5 +1,6 @@
 <!-- README template: edit prose and headings here.
-{{AWESOME_TABLE}} and {{POSTS_TABLE}} each expand to a generated Markdown table.
+{{AWESOME_TABLE}} expands to a domain table of contents and one preview table per domain.
+{{POSTS_TABLE}} expands to a generated Markdown table.
 Place each placeholder exactly once, on its own line. Headings remain editable.
 Generate with node scripts/generate-readme.mjs after syncing posts.
 -->
@@ -11,7 +12,7 @@ Data: data/ (single source). UI: src/. Assets: public/assets/. Scripts: scripts/
 
 Run npm ci then npm run dev. Build: npm run build.
 
-Maintain research papers in `data/vcc_research_db.csv`. Keep existing IDs stable and use a four-digit meeting or publication year. Put preview images in `public/assets/` and enter paths relative to `public/`. Separate multiple images or links with semicolons. Awesome includes papers with a code or dataset link and uses the first image. Its captions use the abbreviated venue and year. Shortcut, Awesome, the README and RSS all use the same CSV.
+Maintain research papers in `data/vcc_research_db.csv`. Keep existing IDs stable and use a four-digit meeting or publication year. Put preview images in `public/assets/` and enter paths relative to `public/`. Separate multiple images or links with semicolons. Awesome includes papers with a code or dataset link and uses the first image. README tables show that preview, the abbreviated venue and year, and Paper, Code, Dataset, and Demo links when present. Shortcut, Awesome, the README and RSS all use the same CSV.
 
 Source repository: https://github.com/vcc-szu/vcc-szu.github.io
 
